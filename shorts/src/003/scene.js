@@ -11,6 +11,10 @@ function glow(x,y,r,a){const g=c.createRadialGradient(x,y,r*.9,x,y,r*2.6);g.addC
 function beach(t,sea,light,sky2){night();fade(.18*light,()=>{c.fillStyle='#9fc0ff';c.fillRect(0,0,W,H)});if(sky2)sky2();
  const w=(o,col)=>{c.fillStyle=col;c.beginPath();c.moveTo(0,H);for(let x=0;x<=W;x+=30)c.lineTo(x,sea+o+Math.sin(x*.012+t*3+o)*16);c.lineTo(W,H);c.fill()};
  w(-34,'#2b78d6');return()=>{w(60,'#1f62b8');w(190,'#174f9a')}}
+// 沈んでいる間の泡と、浮上の水しぶき
+function bubbles(t){const d=t-TM.beat2;if(d<1.3||d>3.3)return;c.lineWidth=6;c.strokeStyle='#dff1ff';
+ if(d<2.55)for(let i=0;i<9;i++){const u=((d*1.1+hash(i))%1),x=CX+(hash(i+3)-.5)*130+Math.sin(d*6+i)*8,y=1270-190*u;c.globalAlpha=Math.min(1,(d-1.3)*4)*(1-u*u);c.beginPath();c.arc(x,y,8+13*hash(i+7),0,7);c.stroke()}
+ const s=d-2.5;if(s>0&&s<.75){c.globalAlpha=1-s/.75;c.fillStyle='#bfe3ff';for(let i=0;i<18;i++){const a=-Math.PI*(.12+.76*hash(i+11)),v=480+420*hash(i+13);c.beginPath();c.arc(CX+Math.cos(a)*v*s,1060+Math.sin(a)*v*s+1300*s*s,8+13*hash(i+17),0,7);c.fill()}}c.globalAlpha=1}
 function sand(){c.fillStyle=`#c9a86a`;c.strokeStyle=INK;c.lineWidth=9;c.beginPath();c.ellipse(CX,1330,390,150,0,0,7);c.fill();c.stroke()}
 function pop(s,x,y,z,a,b,t,col=YE,r=-.05){if(t>=a&&t<b)at(x,y,back(pr(t,a,a+.28)),()=>tx(s,0,0,z,col),r)}
 // 宇宙から見た図
@@ -22,20 +26,22 @@ function frags(t,u,back_){const d=t-TM.brk;for(let i=0;i<170;i++){const f=frag(i
  const x=QX+Math.cos(a)*mix(RL,f.r,u)+(hash(i+31)-.5)*330*burst,y=QY+Math.sin(a)*mix(RL,f.r,u)*ti+(hash(i+77)-.5)*330*burst;if((Math.sin(a)<0)!=back_)continue;
  c.fillStyle=i%4?'#ffe08a':'#e6bd57';c.strokeStyle=INK;c.lineWidth=3;c.save();c.translate(x,y);c.rotate(i+d*2);const z=f.z*mix(1.25,.75,u);c.beginPath();c.moveTo(-z,-z*.4);c.lineTo(z*.2,-z);c.lineTo(z,z*.1);c.lineTo(z*.1,z*.9);c.closePath();c.fill();c.stroke();c.restore()}}
 function dist(km){box(110,246,860,150,36,INK,'#6f83c4',5);tx('2個目の月まで',150,324,44,'#b8c7e6',{sw:0,al:'left'});const m=Math.round(km/1000)/10;tx((m>=10?m.toFixed(0):m.toFixed(1))+'万km',930,323,96,YE,{sw:0,al:'right'})}
+// 無言の浮き沈み。0 浮いている → 1 頭まで沈む
+function sink(t){const d=t-TM.beat2,k=[[0,0],[.55,.42],[1.05,.02],[1.65,1],[2.5,1],[2.78,-.16],[3.1,0]];if(d<=0||d>=3.1)return 0;for(let i=1;i<k.length;i++)if(d<k[i][0])return mix(k[i-1][1],k[i][1],easeIO(pr(d,k[i-1][0],k[i][0])));return 0}
 window.render=t=>{c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;
  if(t<S[2])intro(t);
  else if(t<S[7]){ // 海辺: 2個目を置く → 近づける → 海が来る
   const on=pr(t,TM.sw-.18,TM.sw),near=out(pr(t,TM.half+.1,TM.half+.8)),surge=out(pr(t,TM.x8,TM.x8+1.3)),k=t>=TM.sw&&t<TM.sw+.3?14*(1-pr(t,TM.sw,TM.sw+.3)):0;
   c.save();c.translate(Math.sin(t*95)*k,Math.cos(t*80)*k);
   const r2=mix(88,176,near),sea=mix(1330,1040,surge),x2=mix(790,745,near),y2=mix(500,600,near);
-  const front=beach(t,sea,on,()=>{const l=.35+.35*(t>=TM.b2?1:0);glow(270,500,88,l);moon(270,500,88,t>=TM.sw&&t<TM.sw+1?'wow':'zz');if(on>0){const y=mix(-150,y2,on);glow(x2,y,r2,l);moon(x2,y,r2,t<S[3]||t>=TM.half&&t<TM.pull?'wow':'ok')}});
+  const front=beach(t,sea,on,()=>{const l=.35+.35*(t>=TM.b2?1:0);glow(270,500,88,l);moon(270,500,88,t>=TM.sw&&t<TM.sw+1||t>=TM.beat2+1.5&&t<TM.beat2+2.6?'wow':'zz');if(on>0){const y=mix(-150,y2,on);glow(x2,y,r2,l);moon(x2,y,r2,t<S[3]||t>=TM.half&&t<TM.pull?'wow':'ok')}});
   sand();const wet=t>=TM.x8+.3,hap=t>=S[4]&&t<S[5]||t>=TM.again||t>=TM.sw&&t<S[4];
   const up=t>=S[4]&&t<S[5]||t>=TM.again||t>=S[6]&&t<TM.beat2?.75+.25*Math.sin(t*16):0;
-  client(CX,985+(wet?Math.sin(t*5)*12-60*surge:up?-Math.abs(Math.sin(t*8))*22:0),1.05,t>=S[6]&&t<TM.beat2||wet&&t<S[6]?'wow':'ok',up);
-  front();c.restore();header();
+  client(CX,985+(wet?(1-Math.abs(sink(t)))*Math.sin(t*5)*12-60*surge+345*sink(t):up?-Math.abs(Math.sin(t*8))*22:0),1.05,t>=S[6]&&t<TM.beat2+2.5||wet&&t<S[6]?'wow':'ok',up);
+  front();bubbles(t);c.restore();header();
   if(t<S[5]){pop('ドン！',540,420,130,TM.sw,TM.sw+.95,t);pop('明るさ 約2倍',CX,335,104,TM.b2,E[3],t,YE,-.03)}
   else if(t<S[6]){dist(mix(384400,192200,near));pop('引っぱる力 8倍',640,1195,92,TM.x8,E[5],t,YE,-.04)}
-  if(t>=TM.beat2+.2&&t<TM.again)at(270,800,back(pr(t,TM.beat2+.2,TM.beat2+.4)),()=>tx('……',0,0,120,WH,{f:DG}));
+  if(t>=TM.beat2+1.75&&t<TM.beat2+2.5)at(CX,930,back(pr(t,TM.beat2+1.75,TM.beat2+1.95)),()=>tx('……',0,0,120,WH,{f:DG}));
   if(t<S[6]&&!(t>=S[4]&&t<S[5]))cl0(t,150,1130,.4,true);
   if(t>=S[5]&&t<S[6])tx('※1個目の月が海を引っぱる力（潮汐力）との比較',CX,1560,36,WH,{sw:9});
  }else if(t<S[8]||t>=S[9]&&t<S[10]){ // 宇宙: 引きのばされて砕ける → 輪
@@ -54,5 +60,5 @@ window.render=t=>{c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;
    else for(let i=0;i<34;i++){const a=hash(i)*6.28,r=(40+170*hash(i+4))*(1+.12*(t-S[8])),z=9+26*hash(i+8);c.save();c.translate(740+Math.cos(a)*r,570+Math.sin(a)*r);c.rotate(i+t*.6);c.fillStyle=i%4?'#ffe08a':'#e6bd57';c.strokeStyle=INK;c.lineWidth=4;c.beginPath();c.moveTo(-z,-z*.4);c.lineTo(z*.2,-z);c.lineTo(z,z*.1);c.lineTo(z*.1,z*.9);c.closePath();c.fill();c.stroke();c.restore()}});
   client(CX,930+Math.sin(t*5)*10,1.15,ring&&t<TM.hush?'ok':ring?'ok':'wow',ring?.75+.25*Math.sin(t*16)*(t<TM.hush?1:0):0);front();header();
  }else outro(t);
- sub(t)};
+ if(t<TM.beat2+1.3||t>=TM.again)sub(t)};
 function easeIO(u){return u*u*(3-2*u)}
