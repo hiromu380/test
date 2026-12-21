@@ -1,17 +1,24 @@
 """台本から音声・効果音・BGM を作り build/audio.wav と build/timing.json を出力する。
-音はすべて合成（外部音源なし）。声: pyopenjtalk 同梱の HTS voice "Mei" (CC BY 3.0)"""
-import json, os, wave
+音はすべて合成（外部音源なし）。声: VOICEVOX:ずんだもん。事前に VOICEVOX エンジンを http://127.0.0.1:50021 で起動しておく"""
+import io, json, os, urllib.parse, urllib.request, wave
 import numpy as np
-os.environ.setdefault("OPEN_JTALK_DICT_DIR", "/var/lib/mecab/dic/open-jtalk/naist-jdic")
-import pyopenjtalk
+HOST, SPEAKER = os.environ.get("VOICEVOX_URL", "http://127.0.0.1:50021"), 3  # 3 = ずんだもん（ノーマル）
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SR = 48000
 lines = json.load(open(f"{ROOT}/src/script.json", encoding="utf-8"))["lines"]
+def post(path, body=b""):
+    r = urllib.request.Request(HOST + path, data=body, headers={"Content-Type": "application/json"})
+    return urllib.request.urlopen(r, timeout=60).read()
+def tts(text):
+    q = json.loads(post(f"/audio_query?speaker={SPEAKER}&text={urllib.parse.quote(text)}"))
+    print(q["kana"])
+    q.update(speedScale=1.15, intonationScale=1.15, outputSamplingRate=SR, outputStereo=False)
+    with wave.open(io.BytesIO(post(f"/synthesis?speaker={SPEAKER}", json.dumps(q).encode()))) as w:
+        assert w.getframerate() == SR
+        return np.frombuffer(w.readframes(w.getnframes()), "<i2") / 32768
 S, E, voices, t = [], [], [], 0.0
 for i, l in enumerate(lines):
-    x, sr = pyopenjtalk.tts(l["voice"], speed=1.12, half_tone=0.5)
-    assert sr == SR
-    x = x / max(1, np.abs(x).max())
+    x = tts(l["voice"]); x = x / np.abs(x).max()
     on = np.where(np.abs(x) > 0.01)[0]
     x = x[max(0, on[0] - 1500): on[-1] + 3000]
     voices.append(x); S.append(t)

@@ -107,7 +107,7 @@ window.render=t=>{c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;
  }else{ // 傘 → ループ
   const n=pr(t,S[11]+.3,T-.1);sky(400);rain(t,1000+(n>0?1500:0),60+170*n,true);const b=1240;c.fillStyle='#5cc26a';c.fillRect(0,b,W,H);c.fillStyle='#48a957';c.fillRect(0,b,W,22);
   c.save();if(n)c.translate(Math.sin(t*60)*7*n,0);person(490,930,1.12);c.restore();header();
-  tx('音声: HTS Voice "Mei"（名古屋工業大学 / CC BY 3.0）',CX,1570,32,INK,{sw:0});
+  tx('VOICEVOX:ずんだもん',CX,1570,40,INK,{sw:0});
   if(t>=S[11])at(CX,330,back(pr(t,S[11]+.2,S[11]+.5)),()=>tx('もし空気が消えたら…',0,0,88,YE));}
  sub(t)};
 // サムネイル
