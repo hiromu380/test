@@ -53,3 +53,5 @@ function outro(t){const n=S.length-1,h=S[n-1]+.1,k=t>=h&&t<h+.35?18*(1-pr(t,h,h+
   if(t>=h-.12)stampC(CX,1165,mix(2.6,1.25,pr(t,h-.12,h)),M.stamp);
   if(nx){const u=back(pr(t,S[n]+.1,S[n]+.4));at(CX,1480,u,()=>{box(-440,-120,880,240,30,G,K,10);tx('着信中… 次の苦情 No.'+M.next[0],0,-58,50,P,{sw:0,f:SM});tx('「'+M.next[1]+'」',0,40,78,YE,{sw:0,f:DG})})}
   tx(CR,CX,1660,38,K,{sw:0});c.restore()}
+function night(){const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0c1238');g.addColorStop(1,'#26326e');c.fillStyle=g;c.fillRect(0,0,W,H);c.fillStyle='#fff';for(let i=0;i<70;i++){c.globalAlpha=.4+.6*hash(i+40);c.beginPath();c.arc(hash(i)*W,hash(i+9)*H,2+3*hash(i+70),0,7);c.fill()}c.globalAlpha=1}
+function tag(s,x,y,k,col=WH){at(x,y,k,()=>{c.font=`800 50px ${F}`;const w=c.measureText(s).width+56;box(-w/2,-42,w,84,42,col);tx(s,0,2,50,INK,{sw:0})})}

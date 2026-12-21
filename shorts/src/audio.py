@@ -14,6 +14,7 @@ def post(path, body=b""):
 def tts(text, sp, o):
     """1区切りを合成。強さは区切りごとに v で決める（全体を同じ音量にそろえない）"""
     q = json.loads(post(f"/audio_query?speaker={sp}&text={urllib.parse.quote(text)}"))
+    if "k" in o: q["accent_phrases"] = json.loads(post(f"/accent_phrases?speaker={sp}&is_kana=true&text={urllib.parse.quote(o['k'])}"))   # k: 読みとアクセントを直接指定
     q.update(speedScale=o.get("s", 1.1), intonationScale=o.get("i", 1.2), pitchScale=o.get("p", 0), outputSamplingRate=SR, outputStereo=False)
     with wave.open(io.BytesIO(post(f"/synthesis?speaker={sp}", json.dumps(q).encode()))) as w:
         assert w.getframerate() == SR

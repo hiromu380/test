@@ -5,7 +5,6 @@ const PXK=1.1,PY=760;
 function mins(t){const k=[[S[5],1.5],[TM.ctr,21.1],[E[5],22],[E[6],24.5],[TM.arr,HALF],[TM.back,HALF],[E[8],52]];if(t<=k[0][0])return 1.5;
  for(let i=1;i<k.length;i++)if(t<k[i][0])return mix(k[i-1][1],k[i][1],pr(t,k[i-1][0],k[i][0]));return 52}
 const LAY=[[40,2890,'#e0743b','マントル'],[2890,5150,'#f59b3a','外核'],[5150,7592,'#ffd95a','内核'],[7592,9852,'#f59b3a','外核'],[9852,RK-40,'#e0743b','マントル']];
-function night(){const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0c1238');g.addColorStop(1,'#26326e');c.fillStyle=g;c.fillRect(0,0,W,H);c.fillStyle='#fff';for(let i=0;i<70;i++){c.globalAlpha=.4+.6*hash(i+40);c.beginPath();c.arc(hash(i)*W,hash(i+9)*H,2+3*hash(i+70),0,7);c.fill()}c.globalAlpha=1}
 const NOTE='※地球の密度は一様、空気抵抗と熱はなしで計算';
 function note(){tx(NOTE,CX,1560,36,WH,{sw:9})}
 // 穴の中をカメラが追いかける
@@ -30,7 +29,6 @@ function earthX(t,h,w){night();for(const[r,col]of[[ER,BL],[ER-22,'#e0743b'],[ER*
  const y0=EY-ER-8,l=(2*ER+16)*h;if(h>0){c.fillStyle='#241a33';c.fillRect(EX-36,y0,72,l);c.fillStyle=INK;c.fillRect(EX-42,y0,7,l);c.fillRect(EX+35,y0,7,l)}
  if(w>0){const y=mix(EY+ER+8,EY-ER*.1,w);c.fillStyle='#39a0ff';c.beginPath();c.moveTo(EX-35,EY+ER+8);for(let i=0;i<=8;i++)c.lineTo(EX-35+i*8.75,y+Math.sin(t*14+i)*6);c.lineTo(EX+35,EY+ER+8);c.fill()}
  return y0+l}
-function tag(s,x,y,k,col=WH){at(x,y,k,()=>{c.font=`800 50px ${F}`;const w=c.measureText(s).width+56;box(-w/2,-42,w,84,42,col);tx(s,0,2,50,INK,{sw:0})})}
 // 地上。客は落とし穴の上に立っている
 function yard(t){sky(300);cloud(190,520,.7,.8);cloud(860,640,.6,.8);city(1200);const f=TM.fall,o=out(pr(t,f-.05,f+.08));
  if(o>0){c.fillStyle='#241a33';c.fillRect(CX-170,1200,340,H);c.fillStyle=INK;c.fillRect(CX-178,1200,10,H);c.fillRect(CX+168,1200,10,H)}
