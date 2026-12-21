@@ -1,18 +1,21 @@
 <!doctype html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="../node_modules/@fontsource/m-plus-rounded-1c/800.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/dela-gothic-one/400.css"><link rel="stylesheet" href="../node_modules/@fontsource/shippori-mincho/800.css">
 <style>html,body{margin:0}canvas{display:block}</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
-<script>
+<script src="clerk.js"></script><script>
 const W=1080,H=1920,CX=540,F='"M PLUS Rounded 1c",sans-serif';
 const INK='#14213d',WH='#fff',YE='#ffd60a',RE='#ff4d5e',BL='#1f8fff',GY='#5b6b8c';
 const c=document.getElementById('c').getContext('2d');
-let L,S,E,T,IMP;
+let L,S,E,T,IMP,TM,IM={};
+const DG='"Dela Gothic One"',SM='"Shippori Mincho"';
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),pr=(t,a,b)=>cl((t-a)/(b-a)),mix=(a,b,u)=>a+(b-a)*u;
 const out=u=>1-(1-u)**3,back=u=>u<=0?0:1+2.7*(u-1)**3+1.7*(u-1)**2;
 const hash=i=>{const x=Math.sin(i*127.1+11.7)*43758.5453;return x-Math.floor(x)};
-window.setup=async(script,tm)=>{L=script.lines;({S,E,impact:IMP}=tm);T=tm.total;
+window.setup=async(script,tm)=>{L=script.lines;({S,E,impact:IMP}=tm);T=tm.total;TM=tm;
+ for(const[k,l,o]of[['n',0,0],['o',0,1],['ln',34,0],['lo',34,1]]){const i=new Image();i.src='data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1200" viewBox="-350 -250 700 600">${clerk(l,!!o)}</svg>`);await i.decode();IM[k]=i}
  const all=document.documentElement.innerHTML+JSON.stringify(script);
- await document.fonts.load('800 40px '+F,[...new Set(all)].join(''));await document.fonts.ready};
-function tx(s,x,y,z,col=WH,o={}){c.save();c.font=`800 ${z}px ${F}`;c.textAlign=o.al||'center';c.textBaseline='middle';c.lineJoin='round';
+ await document.fonts.load('800 40px '+F,[...new Set(all)].join(''));const ch=[...new Set(all)].join('');await document.fonts.load('40px '+DG,ch);await document.fonts.load('800 40px '+SM,ch);await document.fonts.ready};
+function tx(s,x,y,z,col=WH,o={}){c.save();c.font=`${o.f==DG?400:800} ${z}px ${o.f||F}`;c.textAlign=o.al||'center';c.textBaseline='middle';c.lineJoin='round';
  const sw=o.sw??z*.24;if(sw){c.lineWidth=sw;c.strokeStyle=o.st||INK;c.strokeText(s,x,y)}c.fillStyle=col;c.fillText(s,x,y);c.restore()}
 function box(x,y,w,h,r,fill,st=INK,lw=7){c.beginPath();c.roundRect(x,y,w,h,r);c.fillStyle=fill;c.fill();if(lw){c.lineWidth=lw;c.strokeStyle=st;c.stroke()}}
 function at(x,y,s,f,rot=0){if(s<=0)return;c.save();c.translate(x,y);c.rotate(rot);c.scale(s,s);f();c.restore()}
@@ -31,7 +34,7 @@ function drop(x,y,s,mood,t,sx=1,sy=1){c.save();c.translate(x,y);c.scale(s*sx,s*s
  c.fillStyle='rgba(255,120,140,.6)';for(const e of[-54,54]){c.beginPath();c.ellipse(e,42,11,7,0,0,7);c.fill()}c.restore()}
 function cloud(x,y,s,a=1){fade(a,()=>{c.fillStyle='#fff';c.beginPath();for(const[dx,dy,r]of[[-150,10,70],[-70,-40,95],[40,-55,110],[140,0,80],[0,30,90]]){c.moveTo(x+dx*s+r*s,y+dy*s);c.arc(x+dx*s,y+dy*s,r*s,0,7)}c.fill()})}
 // 落下の経過秒（計算上の時刻）。落下距離 = 1/2 g τ^2
-function tau(t){const k=[[S[3],0],[S[3]+1,3],[E[3],4.6],[S[4]+.9,9],[E[4],11],[IMP,20.2]];if(t<=k[0][0])return 0;
+function tau(t){const k=[[S[4],0],[S[4]+1,3],[E[4],4.6],[S[5]+.9,9],[E[5],11],[IMP,20.2]];if(t<=k[0][0])return 0;
  for(let i=1;i<k.length;i++)if(t<k[i][0])return mix(k[i-1][1],k[i][1],pr(t,k[i-1][0],k[i][0]));return 20.2}
 const PX=8,DY=760; // 1m=8px、雨粒の画面上の高さ
 function sky(alt){const u=alt/2000,g=c.createLinearGradient(0,0,0,H);
@@ -46,70 +49,75 @@ function world(t,alt){sky(alt);const fallen=2000-alt;
  cloud(540,930-fallen*PX,2.6)}
 function streaks(t,k){c.save();c.strokeStyle='#fff';c.lineCap='round';for(let i=0;i<26;i++){const x=hash(i+3)*W,y=((hash(i+80)*H-t*(2500+hash(i)*1800))%(H+400)+H+400)%(H+400)-200;
  c.globalAlpha=.55*k;c.lineWidth=4+hash(i+7)*5;c.beginPath();c.moveTo(x,y);c.lineTo(x,y+90+330*k);c.stroke()}c.restore()}
-function header(){box(110,96,860,104,52,WH);tx('もしも雨に空気抵抗がなかったら？',CX,150,48,INK,{sw:0})}
+function header(){c.fillStyle=G;c.fillRect(0,0,W,206);c.fillStyle=P;c.fillRect(0,206,W,8);tx('No.001',60,150,58,P,{sw:0,al:'left',f:SM});tx('「雨が痛くない」',1020,150,66,P,{sw:0,al:'right',f:DG})}
+// 係の者。k は大きさ、who は今しゃべっている人
+function cl0(t,x,y,k,look){const i=S.findIndex((s,n)=>t>=s&&t<E[n]),me=i>=0&&L[i].speaker==3,o=me&&TM.mouth[Math.floor(t*30)]>.045;at(x,y+(o?-6:0),k,()=>c.drawImage(IM[(look?'l':'')+(o?'o':'n')],-350,-250,700,600))}
+function paper(){c.fillStyle=P;c.fillRect(0,0,W,H);c.fillStyle='rgba(47,111,98,.16)';for(let y=64;y<H;y+=64)c.fillRect(0,y,W,3);c.strokeStyle=G;c.lineWidth=10;c.strokeRect(36,36,1008,1848);c.fillStyle=G;c.fillRect(36,36,1008,170);tx('お問い合わせ票',80,124,64,P,{sw:0,al:'left',f:SM});tx('No.001',1000,124,64,P,{sw:0,al:'right',f:SM})}
+function stampC(x,y,k,s,r=-.14){at(x,y,k,()=>{c.globalAlpha*=.95;box(-330,-105,660,210,24,P,R,20);c.lineWidth=5;c.strokeStyle=R;c.beginPath();c.roundRect(-306,-81,612,162,10);c.stroke();tx(s,0,6,126,R,{sw:0,f:DG})},r)}
+function lever(x,y,k,u){at(x,y,k,()=>{box(-330,-190,660,380,40,'#c9d2cf',K,12);tx('空気抵抗',0,-125,66,K,{sw:0,f:DG});c.lineWidth=12;box(-190,-55,380,150,75,u>.5?'#777':'#36b37e',K,12);c.beginPath();c.arc(mix(-115,115,1-u),20,62,0,7);c.fillStyle='#fff';c.fill();c.stroke();tx(u>.5?'OFF':'ON',mix(75,-75,1-u),24,60,WH,{sw:0});tx(u>.5?'停止中':'運転中',0,140,46,u>.5?R:G,{sw:0,f:DG})})}
 const kmh=q=>9.8*q*3.6;
 function gauge(t,q,a){fade(a,()=>{
- box(110,232,860,150,36,INK,INK,0);tx('時速',160,310,46,'#b8c7e6',{sw:0,al:'left'});tx(String(Math.round(kmh(q)/10)*10),560,309,118,YE,{sw:0,al:'right'});tx('km',585,326,54,WH,{sw:0,al:'left'});
- tx(q.toFixed(1)+'秒',930,310,56,WH,{sw:0,al:'right'});
+ box(110,246,860,150,36,INK,INK,0);tx('時速',160,324,46,'#b8c7e6',{sw:0,al:'left'});tx(String(Math.round(kmh(q)/10)*10),560,323,118,YE,{sw:0,al:'right'});tx('km',585,340,54,WH,{sw:0,al:'left'});
+ tx(q.toFixed(1)+'秒',930,324,56,WH,{sw:0,al:'right'});
  const x=880,y0=470,y1=1120,v=kmh(q)/760;box(x-20,y0,40,y1-y0,20,'rgba(255,255,255,.85)');
  c.save();c.beginPath();c.roundRect(x-16,y0+4,32,y1-y0-8,16);c.clip();c.fillStyle=RE;c.fillRect(x-20,mix(y1,y0,v),40,H);c.restore();
  for(const[k,n]of[[100,'車'],[320,'新幹線'],[710,'？？？']]){const y=mix(y1,y0,k/760),on=kmh(q)>=k-3;tx(k==710&&on?'710km':n,x-38,y,40,on?YE:WH,{al:'right',sw:11});c.fillStyle=INK;c.fillRect(x-20,y-3,40,6)}})}
-const OPT=[['A','自転車','時速 20km',.02],['B','新幹線','時速 320km',.3],['C','旅客機に迫る速さ','時速 700km台',.56]];
-function quiz(t,t0){OPT.forEach((o,i)=>{const k=back(pr(t,t0+(E[1]-S[1])*o[3],t0+(E[1]-S[1])*o[3]+.3));
- at(CX,560+i*225,k,()=>{box(-430,-92,860,184,46,WH);c.beginPath();c.arc(-330,0,62,0,7);c.fillStyle=[BL,'#22b573',RE][i];c.fill();tx(o[0],-330,3,76,WH,{sw:0});
-  tx(o[1],-235,-26,i==2?62:68,INK,{sw:0,al:'left'});tx(o[2],-235,46,40,GY,{sw:0,al:'left'})})})}
-function person(x,y,s){at(x,y,s,()=>{c.lineCap='round';c.strokeStyle=INK;c.lineWidth=12;
+function person(x,y,s,pain){at(x,y,s,()=>{c.lineCap='round';c.strokeStyle=INK;c.lineWidth=12;
  c.beginPath();c.moveTo(75,40);c.lineTo(75,-300);c.stroke();
  c.fillStyle='#ffb703';c.beginPath();c.roundRect(-55,0,110,170,40);c.fill();c.lineWidth=9;c.stroke();
  c.lineWidth=20;c.beginPath();c.moveTo(-24,175);c.lineTo(-24,250);c.moveTo(24,175);c.lineTo(24,250);c.moveTo(45,50);c.lineTo(75,30);c.stroke();
  c.fillStyle='#ffe0c2';c.lineWidth=9;c.beginPath();c.arc(0,-70,68,0,7);c.fill();c.stroke();c.fillStyle=INK;for(const e of[-22,22]){c.beginPath();c.arc(e,-72,8,0,7);c.fill()}
- c.beginPath();c.lineWidth=7;c.arc(0,-52,16,.15*Math.PI,.85*Math.PI);c.stroke();
+ c.beginPath();c.lineWidth=7;if(pain){c.ellipse(0,-36,17,22,0,0,7);c.fill();c.beginPath();c.moveTo(-40,-104);c.lineTo(-12,-92);c.moveTo(40,-104);c.lineTo(12,-92)}else c.arc(0,-52,16,.15*Math.PI,.85*Math.PI);c.stroke();
  c.fillStyle=RE;c.lineWidth=10;c.beginPath();c.arc(60,-220,250,Math.PI,0);for(let i=0;i<4;i++)c.arc(60+187.5-i*125,-220,62.5,0,Math.PI,true);c.closePath();c.fill();c.stroke()})}
 function rain(t,sp,len,cover){c.save();c.strokeStyle='#1f8fff';c.lineWidth=9;c.lineCap='round';for(let i=0;i<44;i++){const x=hash(i)*W,y=(hash(i+20)*1500+t*sp)%1500-60;
  if(cover&&x>265&&x<835&&y>640)continue;c.globalAlpha=.75;c.beginPath();c.moveTo(x,y);c.lineTo(x,y+len);c.stroke()}c.restore()}
-function sub(t){const i=S.findIndex((s,k)=>t>=s&&t<E[k]);if(i<0)return;const u=i==0?1:pr(t,S[i],S[i]+.14);
+function sub(t){const i=S.findIndex((s,k)=>t>=s&&t<E[k]);if(i<0||!L[i].sub.length)return;const u=i==0?1:pr(t,S[i],S[i]+.14);
  at(CX,1390,mix(.88,1,out(u)),()=>L[i].sub.forEach((l,k)=>rich(l,(k-.5)*102,l.length>16?66:74)))}
 window.render=t=>{c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;
- const q=tau(t),alt=2000-4.9*q*q*(2000/(4.9*20.2*20.2));
- if(t<S[7]){ // 前半: クイズ → 落下 → 答え
+ const q=tau(t),alt=2000*(1-(q/20.2)**2);
+ if(t<S[3]){ // 受付
+  paper();const rg=t<.65?Math.sin(t*140)*9:0,a=t<S[2];
+  if(a){tx('雨が',CX,340,215,K,{sw:0,f:DG});tx('痛くない',CX,570,t>=S[1]?225+8*Math.sin(t*22):215,R,{sw:0,f:DG})}
+  else{const u=out(pr(t,TM.sw-.08,TM.sw+.08));at(0,0,1,()=>lever(CX,500,back(pr(t,S[2],S[2]+.3))*1.15,u));if(u>.5)tx('カチッ',870,790,70,R,{f:DG,st:P})}
+  cl0(t,CX+rg,955,.95,false);
+  if(t<.75){tx('プルルル',220,745,72,K,{f:DG,st:P});tx('プルルル',860,745,72,K,{f:DG,st:P})}
+  if(t>=S[1]&&a){const s=back(pr(t,S[1],S[1]+.2));at(215,775,s,()=>tx('怒',0,0,100,R,{f:DG,st:P}),-.2);at(880,770,s,()=>tx('怒',0,0,100,R,{f:DG,st:P}),.2)}
+ }else if(t<S[7]){ // 落下
   c.save();if(t>=IMP&&t<IMP+.5){const k=22*(1-pr(t,IMP,IMP+.5));c.translate(Math.sin(t*90)*k,Math.cos(t*77)*k)}
   world(t,Math.max(0,alt));const k=q/20.2;if(q>0&&t<IMP)streaks(t,k);
-  if(t<IMP){ // 冒頭は大きく、クイズ中は隠して、落下で定位置へ
-   if(t<S[1])drop(CX,900+Math.sin(t*6)*14,2.1,'wow',t);
-   else if(t>=S[2])drop(CX,mix(-200,DY,back(pr(t,S[2],S[2]+.5)))+Math.sin(t*(q?45:5))*(q?3+4*k:8),1.25,q>1?'wow':'ok',t,1-.16*k,1+.24*k);
-  }else{const u=pr(t,IMP,IMP+.8);c.fillStyle='#1f8fff';c.beginPath();c.ellipse(CX,DY+118,60+300*out(u),12+22*out(u),0,0,7);c.fill();
+  if(t<IMP)drop(CX,mix(-200,DY,back(pr(t,S[3],S[3]+.5)))+Math.sin(t*(q?45:5))*(q?3+4*k:8),1.25,q>1?'wow':'ok',t,1-.16*k,1+.24*k);
+  else{const u=pr(t,IMP,IMP+.8);c.fillStyle='#1f8fff';c.beginPath();c.ellipse(CX,DY+118,60+300*out(u),12+22*out(u),0,0,7);c.fill();
    for(let i=0;i<22;i++){const a=-Math.PI*(.08+.84*hash(i)),v=500+700*hash(i+5),d=t-IMP,x=CX+Math.cos(a)*v*d,y=DY+100+Math.sin(a)*v*d+1300*d*d;if(y<DY+130){c.beginPath();c.arc(x,y,10+18*hash(i+9),0,7);c.fill()}}
-   fade(1-pr(t,S[6]-.15,S[6]),()=>at(CX,600,back(pr(t,IMP+.05,IMP+.3)),()=>tx('時速 約710km',0,0,132,YE),-.05))}
-  c.restore();
-  if(t<S[1]){tx('もしも雨に',CX,300,118);tx('空気抵抗が',CX,440,136,YE);tx('なかったら？',CX,585,118)}else header();
-  if(t>=S[1]&&t<S[2]+.25)fade(1-pr(t,S[2],S[2]+.25),()=>quiz(t,S[1]));
-  if(t>=S[2]&&t<S[3]){const n=(E[2]-t)/((E[2]-S[2])/3);const z=Math.ceil(n);at(CX,1080,mix(1.25,.95,1-(n-z+1)),()=>tx(String(cl(z,1,3)),0,0,180,YE));fade(pr(t,S[2]+.3,S[2]+.5),()=>tx('高さ 2000m',CX,480,88))}
-  gauge(t,q,pr(t,S[3]-.1,S[3]+.15)*(1-pr(t,IMP,IMP+.1)));
-  for(const[a,s,e]of[[S[3]+1,'車なみ！ 時速100km',E[3]],[S[4]+.9,'新幹線に並んだ！',E[4]]])if(t>=a&&t<e)at(430,1090,back(pr(t,a,a+.25)),()=>tx(s,0,0,62,WH),-.04);
-  if(t>=S[6])at(CX,640,back(pr(t,S[6],S[6]+.35)),()=>{box(-440,-210,880,420,60,WH,RE,14);tx('正解',0,-135,60,GY,{sw:0});c.beginPath();c.arc(-300,40,100,0,7);c.fillStyle=RE;c.fill();tx('C',-300,45,130,WH,{sw:0});tx('旅客機に',130,0,84,INK,{sw:0});tx('迫る速さ',130,100,84,INK,{sw:0})});
- }else if(t<S[8]){ // 威力の比較
-  c.fillStyle='#ffe9a8';c.fillRect(0,0,W,H);c.save();c.translate(CX,760);c.rotate(t*.12);c.fillStyle='#ffdf80';for(let i=0;i<12;i++){c.rotate(Math.PI/6);c.beginPath();c.moveTo(0,0);c.lineTo(-170,-1700);c.lineTo(170,-1700);c.fill()}c.restore();
-  header();tx('当たったときの威力',CX,330,74,INK,{sw:0});tx('1cm²あたりのエネルギー',CX,405,42,GY,{sw:0});
-  const y=1120,g1=out(pr(t,S[7]+.3,S[7]+.9)),g2=out(pr(t,S[7]+1.3,S[7]+2.3)),b=(x,v,col,g)=>{const h=v*78*g;box(x-120,y-h,240,h,24,col);if(g>.02)tx((v*g).toFixed(1)+'J',x,y-h-52,76,WH)};
-  b(320,3.5,'#8fa3c7',g1);b(760,6.5,RE,g2);c.fillStyle=INK;c.fillRect(130,y,820,10);tx('準空気銃の基準',320,y+58,48,INK,{sw:0});tx('大粒の雨',760,y+58,54,INK,{sw:0});
-  drop(760,y-190*g2,.95*back(pr(t,S[7]+1.3,S[7]+1.7)),'wow',t);
-  at(325,620,back(pr(t,S[7]+2.5,S[7]+2.8)),()=>tx('約2倍',0,0,130,YE),-.08);
-  tx('直径5mm・雲の高さ2000mで計算',CX,1560,34,GY,{sw:0});
- }else if(t<S[10]){ // 空気あり・なしの2レーン
-  c.fillStyle='#ffc9ce';c.fillRect(0,0,CX,H);c.fillStyle='#bfe6ff';c.fillRect(CX,0,CX,H);const d=t-S[8];
+   at(CX,600,back(pr(t,IMP+.05,IMP+.3)),()=>tx('時速 約710km',0,0,132,YE),-.05)}
+  c.restore();header();
+  if(t<S[4])fade(pr(t,S[3]+.3,S[3]+.5),()=>tx('高さ 2000m',CX,470,88));
+  gauge(t,q,pr(t,S[4]-.1,S[4]+.15)*(1-pr(t,IMP,IMP+.1)));
+  for(const[a,s,e]of[[S[4]+1,'車なみ！ 時速100km',E[4]],[S[5]+.9,'新幹線に並んだ！',E[5]]])if(t>=a&&t<e)at(590,1215,back(pr(t,a,a+.25)),()=>tx(s,0,0,56,WH),-.03);
+  cl0(t,170,1130,.43,true);
+ }else if(t<S[8]){ // 威力
+  paper();header();const s=S[7];tx('当たったときの威力',CX,330,74,K,{sw:0,f:DG});tx('1cm²あたりのエネルギー',CX,410,42,GY,{sw:0});
+  const y=1120,g1=out(pr(t,s+.3,s+.9)),g2=out(pr(t,s+1.3,s+2.3)),b=(x,v,col,g)=>{const h=v*78*g;box(x-120,y-h,240,h,24,col);if(g>.02)tx((v*g).toFixed(1)+'J',x,y-h-52,76,WH)};
+  b(320,3.5,'#8fa3c7',g1);b(760,6.5,R,g2);c.fillStyle=INK;c.fillRect(130,y,820,10);tx('準空気銃の基準',320,y+58,48,INK,{sw:0});tx('大粒の雨',760,y+58,54,INK,{sw:0});
+  drop(760,y-190*g2,.95*back(pr(t,s+1.3,s+1.7)),'wow',t);at(325,620,back(pr(t,s+2.3,s+2.6)),()=>tx('約2倍',0,0,130,YE),-.08);
+  tx('直径5mm・雲の高さ2000m・空気抵抗なしで計算',CX,1560,34,GY,{sw:0});
+ }else if(t<S[9]){ // 客、後悔する
+  sky(400);rain(t,2600,240,false);c.fillStyle='#5cc26a';c.fillRect(0,1240,W,H);c.fillStyle='#48a957';c.fillRect(0,1240,W,22);
+  c.save();c.translate(Math.sin(t*70)*12,Math.cos(t*55)*6);person(490,930,1.12,true);c.restore();header();
+  for(const[x,y,d]of[[190,470,0],[870,430,.5],[180,1080,.25],[880,1040,.75]])at(x,y,1+.25*Math.sin((t+d)*18),()=>tx('痛',0,0,120,R,{f:DG,st:P}),.2*Math.sin(d*9));
+ }else if(t<S[10]){ // 空気なし・ありの比較
+  c.fillStyle='#ffc9ce';c.fillRect(0,0,CX,H);c.fillStyle='#bfe6ff';c.fillRect(CX,0,CX,H);const d=t-S[9];
   c.save();c.strokeStyle='#fff';c.lineWidth=10;c.lineCap='round';for(let i=0;i<14;i++){const x=60+hash(i)*420,y=1300-((hash(i+4)*1300+d*3200)%1500);c.beginPath();c.moveTo(x,y);c.lineTo(x,y+230);c.stroke()}
   for(let i=0;i<10;i++){const x=600+hash(i+30)*420,y=1300-((hash(i+34)*1300+d*150)%1500);c.beginPath();c.moveTo(x,y);c.lineTo(x,y+30);c.stroke()}c.restore();
-  c.fillStyle=INK;c.fillRect(CX-5,0,10,H);header();tx('空気なし',270,300,76);tx('空気あり',810,300,76);
+  c.fillStyle=INK;c.fillRect(CX-5,0,10,H);header();tx('空気 OFF',270,310,76);tx('空気 ON',810,310,76);
   drop(270,680+Math.sin(t*45)*6,1.15,'wow',t,.86,1.2);drop(810,680+Math.sin(t*4)*14,1.15,'ok',t);
   tx('時速',270,900,44,INK,{sw:0});tx('710km',270,985,104,RE,{st:WH});tx('時速',810,900,44,INK,{sw:0});tx('約30km',810,985,104,BL,{st:WH});
-  if(t>=S[9]){const a=back(pr(t,S[9]+.1,S[9]+.4));for(const x of[640,980])at(x,720+Math.sin(t*9)*8,a,()=>{c.fillStyle=WH;c.strokeStyle=INK;c.lineWidth=7;c.beginPath();c.moveTo(0,-42);c.lineTo(36,0);c.lineTo(15,0);c.lineTo(15,30);c.lineTo(-15,30);c.lineTo(-15,0);c.lineTo(-36,0);c.closePath();c.fill();c.stroke()});
-   at(CX,1165,back(pr(t,S[9]+1.4,S[9]+1.75)),()=>tx('威力 1/500',0,0,136,YE),-.04)}
- }else{ // 傘 → ループ
-  const n=pr(t,S[11]+.3,T-.1);sky(400);rain(t,1000+(n>0?1500:0),60+170*n,true);const b=1240;c.fillStyle='#5cc26a';c.fillRect(0,b,W,H);c.fillStyle='#48a957';c.fillRect(0,b,W,22);
-  c.save();if(n)c.translate(Math.sin(t*60)*7*n,0);person(490,930,1.12);c.restore();header();
-  tx('VOICEVOX:ずんだもん',CX,1570,40,INK,{sw:0});
-  if(t>=S[11])at(CX,330,back(pr(t,S[11]+.2,S[11]+.5)),()=>tx('もし空気が消えたら…',0,0,88,YE));}
+  const m=S[9]+(E[9]-S[9])*.55;for(const x of[640,980])at(x,720+Math.sin(t*9)*8,back(pr(t,S[9]+.3,S[9]+.6)),()=>{c.fillStyle=WH;c.strokeStyle=INK;c.lineWidth=7;c.beginPath();c.moveTo(0,-42);c.lineTo(36,0);c.lineTo(15,0);c.lineTo(15,30);c.lineTo(-15,30);c.lineTo(-15,0);c.lineTo(-36,0);c.closePath();c.fill();c.stroke()});
+  at(CX,1165,back(pr(t,m,m+.35)),()=>tx('威力 1/500',0,0,136,YE),-.04);
+ }else{ // ハンコ → 次の着信
+  const h=S[11]+.1,k=t>=h&&t<h+.35?18*(1-pr(t,h,h+.35)):0,nx=t>=S[12];c.save();c.translate(Math.sin(t*95)*k,Math.cos(t*80)*k);paper();
+  tx('雨が',CX,340,215,K,{sw:0,f:DG});tx('痛くない',CX,570,215,R,{sw:0,f:DG});cl0(t,CX+(nx&&(t-S[12]-.15)%.8<.55?Math.sin(t*140)*9:0),955,.95,false);
+  if(t>=h-.12)stampC(CX,1165,mix(2.6,1.25,pr(t,h-.12,h)),'仕様です');
+  if(nx){const u=back(pr(t,S[12]+.1,S[12]+.4));at(CX,1480,u,()=>{box(-440,-120,880,240,30,G,K,10);tx('着信中… 次の苦情 No.002',0,-58,50,P,{sw:0,f:SM});tx('「裏側まで落ちたい」',0,40,78,YE,{sw:0,f:DG})})}
+  tx('VOICEVOX:ずんだもん / VOICEVOX:四国めたん',CX,1660,38,K,{sw:0});c.restore()}
  sub(t)};
-// サムネイル
-window.thumb=()=>{c.setTransform(1,0,0,1,0,0);world(0,1100);streaks(1,1);tx('雨に空気抵抗が',CX,400,124);tx('なかったら？',CX,560,150,YE);drop(CX,1020,2.2,'wow',1,.9,1.15);tx('時速 ？？？km',CX,1430,134,RE,{st:WH})};
 </script></body></html>
