@@ -14,7 +14,7 @@
 ・エネルギー：約1.28J、断面積1cm²あたり約6.5J（準空気銃の基準は1cm²あたり3.5J以上）
 ・実際の大粒の雨：秒速約9m（時速約30km）
 
-音声：VOICEVOX:ずんだもん / VOICEVOX:四国めたん
+音声：VOICEVOX:青山龍星 / VOICEVOX:四国めたん
 https://voicevox.hiroshiba.jp/
 
-#物理法則お客様相談室 #雑学 #科学 #もしも #ずんだもん
+#物理法則お客様相談室 #雑学 #科学 #もしも #VOICEVOX

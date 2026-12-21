@@ -1,11 +1,11 @@
 """台本から音声・効果音・BGM を作り build/audio.wav と build/timing.json を出力する。
-音はすべて合成（外部音源なし）。声: VOICEVOX:ずんだもん / VOICEVOX:四国めたん。事前に VOICEVOX エンジンを http://127.0.0.1:50021 で起動しておく"""
+音はすべて合成（外部音源なし）。声: VOICEVOX（配役は script.json の cast）。事前に VOICEVOX エンジンを http://127.0.0.1:50021 で起動しておく"""
 import io, json, os, urllib.parse, urllib.request, wave
 import numpy as np
 HOST = os.environ.get("VOICEVOX_URL", "http://127.0.0.1:50021")
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SR = 48000
-lines = json.load(open(f"{ROOT}/src/script.json", encoding="utf-8"))["lines"]
+script = json.load(open(f"{ROOT}/src/script.json", encoding="utf-8")); lines, cast = script["lines"], script["cast"]
 def post(path, body=b""):
     r = urllib.request.Request(HOST + path, data=body, headers={"Content-Type": "application/json"})
     return urllib.request.urlopen(r, timeout=60).read()
@@ -23,7 +23,7 @@ LEAD = {0: .75, 9: .15, 11: .12}   # 声の前に置く間
 for i, l in enumerate(lines):
     S.append(t); t += LEAD.get(i, 0)
     for text, o in l["voice"]:
-        x = tts(text, o.get("st", l["speaker"]), o)
+        x = tts(text, o.get("st", cast[l["speaker"]]["id"]), o)
         if "mark" in o: marks[o["mark"]] = t
         voices.append((t, x)); t += len(x) / SR
         if "end" in o: marks[o["end"]] = t
