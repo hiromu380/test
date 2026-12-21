@@ -1,0 +1,43 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../node_modules/@fontsource/dela-gothic-one/400.css"><link rel="stylesheet" href="../node_modules/@fontsource/shippori-mincho/800.css">
+<style>body{margin:0}svg{display:block}.d{font-family:"Dela Gothic One"}.m{font-family:"Shippori Mincho";font-weight:800}</style></head><body><script>
+// チャンネル素材。show('icon'|'banner'|'t1'|'t2'|'t3')。新しいサムネイルは TH に1件足す。
+const P='#f3ead2',K='#17130f',R='#d7261e',G='#2f6f62',O='#ff8a1f',Y='#ffc94a';
+const T=(s,x,y,z,f=K,o='')=>`<text x="${x}" y="${y}" font-size="${z}" fill="${f}" class="${/class=/.test(o)?'':'d'}" text-anchor="middle" ${o}>${s}</text>`;
+const M=(s,x,y,z,f=K,a='middle')=>`<text x="${x}" y="${y}" font-size="${z}" fill="${f}" class="m" text-anchor="${a}">${s}</text>`;
+const at=(x,y,s,b,r=0)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${b}</g>`;
+// 係の者: ヘッドセットをつけた一つ目のブラックホール
+const clerk=(look=0)=>`<ellipse rx="292" ry="74" fill="none" stroke="${O}" stroke-width="46" transform="rotate(-14)"/>
+<circle r="190" fill="${K}"/><circle r="190" fill="none" stroke="${Y}" stroke-width="10"/>
+<g transform="rotate(-14)"><path d="M-292 0A292 74 0 0 0 292 0" fill="none" stroke="${O}" stroke-width="46"/><path d="M-292 0A292 74 0 0 0 292 0" fill="none" stroke="${Y}" stroke-width="14"/></g>
+<ellipse cy="-52" rx="98" ry="74" fill="#fff"/><circle cx="${look}" cy="-40" r="42" fill="${G}"/><circle cx="${look}" cy="-40" r="21" fill="${K}"/><circle cx="${look+13}" cy="-54" r="9" fill="#fff"/>
+<path d="M-104 -58A104 82 0 0 1 104 -58Z" fill="${K}"/><path d="M-100 -58H100" stroke="${Y}" stroke-width="9" stroke-linecap="round"/>
+<path d="M-196 -40A205 205 0 0 1 196 -40" fill="none" stroke="${P}" stroke-width="24"/><rect x="-232" y="-66" width="62" height="112" rx="28" fill="${R}" stroke="${K}" stroke-width="9"/><rect x="170" y="-66" width="62" height="112" rx="28" fill="${R}" stroke="${K}" stroke-width="9"/>
+<path d="M-200 44Q-190 128 -62 128" fill="none" stroke="${P}" stroke-width="14"/><rect x="-74" y="110" width="52" height="34" rx="17" fill="${R}"/>
+<path d="M-14 132h60" stroke="${P}" stroke-width="10" stroke-linecap="round"/>
+<path d="M-24 186h48l-12 34 32 92-44 42-44-42 32-92z" fill="${R}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/>`;
+const stamp=(s,w)=>`<rect x="${-w/2}" y="-98" width="${w}" height="196" rx="22" fill="${P}" fill-opacity=".9" stroke="${R}" stroke-width="18"/><rect x="${-w/2+22}" y="-76" width="${w-44}" height="152" rx="10" fill="none" stroke="${R}" stroke-width="5"/>${T(s,0,44,122,R)}`;
+const drop=`<path d="M0-150C36-84 98-42 98 26A98 98 0 0 1-98 26C-98-42-36-84 0-150Z" fill="#3aa0e8" stroke="${K}" stroke-width="12"/>`;
+const earth=`<circle r="230" fill="#3aa0e8" stroke="${K}" stroke-width="14"/><path d="M-190-90Q-90-190-20-110T-60 20T-170 40ZM60-150Q170-130 180-20T90 60T40-40ZM-60 110Q30 60 90 140T-10 205Z" fill="#69b765" stroke="${K}" stroke-width="8"/>`;
+const man=`<g stroke="${K}" stroke-width="22" stroke-linecap="round" fill="none"><path d="M0-30V90M0 0L-80-60M0 0L80-60M0 90L-50 180M0 90L50 180"/></g><circle cy="-85" r="56" fill="#fff" stroke="${K}" stroke-width="12"/><circle cx="-18" cy="-90" r="8"/><circle cx="20" cy="-90" r="8"/><path d="M-14-62h30" stroke="${K}" stroke-width="8"/>`;
+const moon=(f)=>`<circle r="150" fill="#ffe08a" stroke="${K}" stroke-width="13"/><circle cx="-60" cy="-55" r="28" fill="#e6bd57"/><circle cx="70" cy="60" r="36" fill="#e6bd57"/>${f}`;
+const TH={
+ t1:{no:'001',q:['雨が','痛くない'],st:'仕様です',w:640,art:at(300,1010,1.25,drop,-12)+at(560,880,.8,drop,8)+at(800,1050,1.5,drop,10)+at(540,1210,.95,man)},
+ t2:{no:'002',q:['裏側まで','落ちたい'],st:'自己責任',w:640,art:at(540,1030,1.32,earth)+`<rect x="490" y="700" width="100" height="660" fill="${Y}" stroke="${K}" stroke-width="12"/>`+at(540,850,.6,man,180)},
+ t3:{no:'003',q:['月をもう','1個くれ'],st:'在庫切れ',w:640,art:at(330,960,1.35,moon(`<path d="M-40 0h20M24 0h20M-20 50q24 18 46 0" stroke="${K}" stroke-width="10" fill="none" stroke-linecap="round"/>`))+at(760,1090,1.2,`<circle r="150" fill="none" stroke="${K}" stroke-width="13" stroke-dasharray="34 26"/>`+T('?',0,62,180))},
+};
+const lines=(w,h,g)=>{let s='';for(let y=g;y<h;y+=g)s+=`<path d="M0 ${y}H${w}" stroke="${G}" stroke-opacity=".16" stroke-width="3"/>`;return s};
+const svg=(w,h,b)=>`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${b}</svg>`;
+function thumb(k){const d=TH[k];return svg(1080,1920,`<rect width="1080" height="1920" fill="${P}"/>${lines(1080,1920,64)}<rect x="36" y="36" width="1008" height="1848" fill="none" stroke="${G}" stroke-width="10"/>
+<rect x="36" y="36" width="1008" height="150" fill="${G}"/>${M('お問い合わせ票',80,133,66,P,'start')}${M('No.'+d.no,1000,133,66,P,'end')}
+${d.q.map((s,i)=>T(s,540,[400,610][i],208,i?R:K,`textLength="${Math.min(930,s.length*224)}" lengthAdjust="spacingAndGlyphs" stroke="${P}" stroke-width="26" paint-order="stroke" stroke-linejoin="round"`)).join('')}
+${d.art}${at(300,1690,.84,clerk(34))}${at(700,1430,1,stamp(d.st,d.w),-9)}`)}
+window.show=async k=>{let s;
+ if(k=='icon')s=svg(800,800,`<rect width="800" height="800" fill="${G}"/>${at(400,368,1.13,clerk())}`);
+ else if(k=='banner'){let bg='';const w=['重力が重い','朝が来る','光が速すぎる','時間が戻らない','足の小指が痛い','月が割れない','水がぬれる','宇宙が広い','影がついてくる','お湯が冷める'];
+  for(let r=0;r<12;r++)for(let i=0;i<5;i++)bg+=M('「'+w[(r*3+i)%10]+'」',(r%2?-60:160)+i*560,95+r*122,54,'#ffffff26');
+  s=svg(2560,1440,`<rect width="2560" height="1440" fill="${G}"/>${bg}<rect x="507" y="508" width="1546" height="424" rx="20" fill="${P}" stroke="${K}" stroke-width="10"/>${at(735,694,.62,clerk(28))}
+  ${T('物理法則',1385,655,122,K)}${T('お客様相談室',1385,785,122,K)}${M('この世界の不具合、すべて仕様です。',1385,870,50,R)}${at(1880,585,.42,stamp('仕様です',640),10)}`)}
+ else s=thumb(k);
+ document.body.innerHTML=s;const all=s.replace(/<[^>]*>/g,'');await Promise.all([document.fonts.load('40px "Dela Gothic One"',all),document.fonts.load('800 40px "Shippori Mincho"',all)]);await document.fonts.ready;};
+</script></body></html>

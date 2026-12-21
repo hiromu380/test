@@ -10,6 +10,8 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@fontsource/m-plus-rounded-1c": "^5.3.1"
+    "@fontsource/dela-gothic-one": "^5.3.1",
+    "@fontsource/m-plus-rounded-1c": "^5.3.1",
+    "@fontsource/shippori-mincho": "^5.3.1"
   }
 }
