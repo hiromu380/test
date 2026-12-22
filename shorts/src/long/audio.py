@@ -16,7 +16,9 @@ def tts(text,sid,o):
     with wave.open(io.BytesIO(post(f'/synthesis?speaker={sid}',json.dumps(q).encode()))) as w:x=np.frombuffer(w.readframes(w.getnframes()),'<i2')/32768
     on=np.where(np.abs(x)>.01)[0];x=x[max(0,on[0]-1200):on[-1]+2400];return x/np.abs(x).max()*o.get('v',1)
 S,E,V,M,t=[],[],[],{},0.
-for who,sub,vo,a,b in Z.LINES:
+ID={}
+for who,sub,vo,a,b,*nm in Z.LINES:
+    if nm:ID[nm[0]]=len(S)
     S.append(t);t+=a;M[f'v{len(S)-1}']=t
     for text,o in vo:
         x=tts(text,o.get('st',Z.CAST[who]['id']),o)
@@ -35,9 +37,10 @@ def lp(x,f):   # なめらかな低域フィルタ
     X=np.fft.rfft(x);q=np.fft.rfftfreq(len(x),1/SR);return np.fft.irfft(X/(1+(q/f)**4),len(x))
 def bp(x,a,b):X=np.fft.rfft(x);q=np.fft.rfftfreq(len(x),1/SR);return np.fft.irfft(X*np.exp(-(q/b)**4)*(1-np.exp(-(q/a)**4)),len(x))
 nz=lambda d,a,b:(lambda x:x/np.abs(x).max())(bp(rnd.standard_normal(int(d*SR)),a,b))
-PAN={'clerk':-.12,'client':.12,'field':.3}
+PAN={'clerk':-.12,'client':.12,'field':.3,'capy':-.3,'peng':.3,'crab':0}
 ir=nz(.9,200,5000)*np.exp(-tt(.9)*7)
 for a,x,w in V:
+    if w in('capy','peng','crab'):x=np.tanh(bp(x,300,3400)*1.8)*.62     # 電話の音
     if w=='field':x=np.tanh(bp(x,350,3200)*2.6)*.55     # 現場は無線の音
     add(vo,a,x,1,PAN[w])
     r=np.fft.irfft(np.fft.rfft(x,len(x)+len(ir))*np.fft.rfft(ir,len(x)+len(ir)));add(vo,a+.012,r,.012,-PAN[w])
@@ -69,7 +72,7 @@ mono=vo.mean(1);env=np.convolve(np.abs(mono[::480]),np.ones(30)/30,'same');duck=
 mix=vo*.80+fx*.5+bg*duck[:,None]*.74
 f=int(.02*SR);mix[:f]*=np.linspace(0,1,f)[:,None];mix[-SR//2:]*=np.linspace(1,0,SR//2)[:,None];mix*=.9/np.abs(mix).max()
 with wave.open(B+'audio.wav','wb') as w:w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((mix*32767).astype('<i2').tobytes())
-json.dump(dict(S=S,E=E,total=T,mouth=[float(np.abs(mono[k*1600:(k+1)*1600]).mean()) for k in range(N//1600+1)],lines=[[l[0],l[1]] for l in Z.LINES],cast={k:v['name'] for k,v in Z.CAST.items()},**M,**cues),open(B+'timing.json','w'),ensure_ascii=False)
+json.dump(dict(S=S,E=E,total=T,mouth=[float(np.abs(mono[k*1600:(k+1)*1600]).mean()) for k in range(N//1600+1)],lines=[[l[0],l[1]] for l in Z.LINES],cast={k:v['name'] for k,v in Z.CAST.items()},id=ID,**M,**cues),open(B+'timing.json','w'),ensure_ascii=False)
 print(f'{T:.2f}s',[round(x,1) for x in S])
 if '--lv' in sys.argv:   # 声が曲・効果音よりどれだけ大きいか（dB）
     db=lambda x:20*np.log10(np.sqrt((x**2).mean())+1e-9)

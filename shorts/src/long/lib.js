@@ -3,7 +3,7 @@ const W=1920,H=1080,CX=960,INK='#1b1a22',WH='#fbf7ec',YE='#ffd84a',RE='#e23b32',
 const c=document.getElementById('c').getContext('2d');let S,E,T,TM,LN,IM={},t2=0;
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),pr=(t,a,b)=>cl((t-a)/(b-a)),mix=(a,b,u)=>a+(b-a)*u,out=u=>1-(1-u)**3,eio=u=>u*u*(3-2*u),back=u=>u<=0?0:1+2.7*(u-1)**3+1.7*(u-1)**2;
 const hash=i=>{const x=Math.sin(i*127.1+11.7)*43758.5453;return x-Math.floor(x)},jit=(i,k=1)=>(hash(i+Math.floor(t2*6)*17.3)-.5)*k; // jit: コマ撮りの小さなずれ
-const MAT='boatA boatB boatC light gull crab phone rice ropeP sea0 sea1 sea2 sea3 sand sky hill hill2 desk kraft navy cream wave snap rope moon earth'.split(' ');
+const MAT='boatA boatB boatC light gull crab phone rice ropeP sea0 sea1 sea2 sea3 sand sky hill hill2 desk kraft navy cream wave snap rope moon earth moonL capyA capyB pengA pengB house shark sunfish tail bldA bldB bldC bldD dawn cloudn seabed ice'.split(' ');
 const svgI=async s=>{const i=new Image();i.src='data:image/svg+xml,'+encodeURIComponent(s);await i.decode();return i};
 function sticker(im,w,h,b=9){const d=document.createElement('canvas');d.width=w+b*4;d.height=h+b*4;const x=d.getContext('2d'),s=document.createElement('canvas');s.width=d.width;s.height=d.height;const y=s.getContext('2d');for(let i=0;i<24;i++)y.drawImage(im,b*2+Math.cos(i*Math.PI/12)*b,b*2+Math.sin(i*Math.PI/12)*b,w,h);y.globalCompositeOperation='source-in';y.fillStyle='#faf7ee';y.fillRect(0,0,s.width,s.height);x.drawImage(s,0,0);x.drawImage(im,b*2,b*2,w,h);return d}
 // 現場係: ヘルメットをかぶった小さな人工衛星

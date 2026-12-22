@@ -1,4 +1,4 @@
-const SUB2={22:'ebb'};
+const SUB2={22:'ebb'},SK={b3:'b3b',e2:'e2b',g3:'g3b',h2:'h2b',c9:'c9b',m4:'m4b'};
 // 海辺の舞台。eb: 引き具合、sg: 押し寄せ、mr: 月の半径、my: 月の高さ、lt: 月の明るさ、ring: 輪
 const CH=[...Array(620).keys()].map(i=>[hash(i)*Math.PI*2,hash(i+900),hash(i+1800),hash(i+2700)]);
 function ringSky(t){const a0=t*.012;for(const[k,w,a]of[[1,70,.20],[.93,46,.34],[.86,64,.24],[.79,26,.14]]){c.save();c.strokeStyle=`rgba(232,222,198,${a})`;c.lineWidth=w;c.beginPath();c.ellipse(CX,1010,1500*k,860*k,0,Math.PI,2*Math.PI);c.stroke();c.restore()}
@@ -27,7 +27,7 @@ function photo(t,i,n){const a=S[i],u=eio(pr(t,a+.7,a+1.6)),z=mix(1,5.5,u);bg('kr
 // 相談室
 function office(t,o={}){bg('kraft');const sw=Math.sin(t2*1.1)*.01;['001','002','005','008','012','004'].forEach((n,i)=>{const q=IM['th'+n];if(!q)return;const x=250+(i%3)*250+(i>2?1000:0)-(i>2?0:0),y=210+(i%2)*46;at(x>1900?x-60:x,y,1,()=>{c.save();sh(12,7);c.fillStyle='#fff';c.fillRect(-84,-146,168,292);c.restore();c.drawImage(q,-78,-140,156,277);tape(0,-146,80,.08)},(hash(i+3)-.5)*.16+sw)});
  at(960,120,1,()=>{c.save();sh(12,7);c.fillStyle='#2f6f62';c.fillRect(-330,-52,660,104);c.restore();tx('物理法則お客様相談室',0,2,52,'#f3ead2',{f:DG})},-.012);glow(960,500,760,.35,'255,214,150');
- clerkS(o.cx||960,560,.98);strip('desk',-150,770,1.05);const rg=t>=S[6]&&t<TM.v6-.1&&(t-S[6])%.85<.62;spr('phone',o.cx?o.cx+470:1440,930+(rg?-8:0),430,{r:rg?Math.sin(t*90)*.035:0,id:6});
+ clerkS(o.cx||960,560,.98);strip('desk',-150,770,1.05);const rg=o.rg??(t>=S[6]&&t<TM.v6-.1&&(t-S[6])%.85<.62);spr('phone',o.cx?o.cx+470:1440,930+(rg?-8:0),430,{r:rg?Math.sin(t*90)*.035:0,id:6});
  if(rg)for(const e of[-1,1])pen([[1440+e*250,690],[1440+e*300,640]],9,RE,1,60+e);note(['お問い合わせ票','特別対応 第1号'],480,880,44,{r:-.05,tape:0});c.save();c.translate(760,905);c.rotate(.6);sh(8,5);c.fillStyle='#d7261e';c.fillRect(-90,-9,170,18);c.fillStyle='#f0d9b0';c.beginPath();c.moveTo(80,-9);c.lineTo(112,0);c.lineTo(80,9);c.fill();c.restore()}
 // 右から差し込む客の紙
 function inset(t,a,f,n='navy'){const u=out(pr(t,a-.05,a+.25));if(u<=0)return;c.save();c.translate((1-u)*1100,0);c.beginPath();c.moveTo(1130,-20);for(let i=0;i<=22;i++)c.lineTo(1130-i*9+hash(i*5)*34,i*51-20);c.lineTo(2100,1120);c.lineTo(2100,-20);c.closePath();c.save();sh(40,0,.7);c.fillStyle='#f6f0e0';c.fill();c.restore();c.clip();c.translate(20,0);c.drawImage(IM[n],0,0,W+80,H);f();c.restore()}
@@ -39,17 +39,17 @@ function dist(t){bg('navy');for(let i=0;i<110;i++){c.fillStyle=`rgba(255,250,230
   if(t>=TM.rowT){const n=Math.min(30,Math.floor((t-TM.rowT)/.075)+1);at(960,270,n==30?1+.18*(1-pr(t,TM.rowT+2.2,TM.rowT+2.5)):1,()=>tx(n+'個',0,0,150,YE,{f:DG,sw:26,st:'#15131c'}),jit(8,.02))}}
  if(t>=S[10])doll(1560,1010+(1-back(pr(t,S[10],S[10]+.25)))*500,1.15,{m:'wow',aL:2.4,aR:2.4,lean:.04})}
 // 宇宙の現場。月にロープをかけて引く
-function space(t){const p=TM.go,u=eio(pr(t,p,TM.hit)),tug=t>TM.pull-.25&&t<p,v=t>p?pr(t,p,p+.5)*(1-pr(t,TM.hit-.25,TM.hit)):0,sx=Math.sin(t*70)*v*7;c.save();c.translate(sx,Math.cos(t*61)*v*5);bg('navy');
+function space(t,o){const O=o||{p:TM.go,hit:TM.hit,pull:TM.pull,sa:S[13],er:[170,340],km:[38.4,19.2],R:330},p=O.p,HT=O.hit,PL=O.pull,u=eio(pr(t,p,HT)),tug=t>PL-.25&&t<p,v=t>p?pr(t,p,p+.5)*(1-pr(t,HT-.25,HT)):0,sx=Math.sin(t*70)*v*7;c.save();c.translate(sx,Math.cos(t*61)*v*5);bg('navy');
  for(let i=0;i<150;i++){const d=.3+hash(i+31),x=((hash(i+7)*2300+u*2600*d)%2300)-190,y=hash(i+99)*H;c.strokeStyle=c.fillStyle=`rgba(255,250,230,${.25+.6*hash(i)})`;if(v>.05){c.lineWidth=2+d*2;c.beginPath();c.moveTo(x,y);c.lineTo(x-150*v*d,y);c.stroke()}else{c.beginPath();c.arc(x,y,1+hash(i+50)*2.6,0,7);c.fill()}}
- glow(210,820,420,.25,'120,170,255');spr('earth',mix(200,240,u),mix(790,770,u),mix(170,340,u),{ay:.5,id:12});
- const zz=1+.06*eio(pr(t,S[13],S[15]))+(t>p?.05*pr(t,p,TM.hit):0);cam(CX+30*(zz-1)*8,540,zz,()=>{const mx=1430,my=470,R=330;glow(mx,my,760,.3);spr('moon',mx,my,R*2.05,{ay:.5,id:13});const st=tug?6:0,wr=(dy,b)=>{const P=[];for(let i=0;i<=22;i++){const a=Math.PI-(i/22)*Math.PI,w=Math.sqrt(R*R-dy*dy);P.push([mx+Math.cos(a)*w,my+dy+Math.sin(a)*b])}return P};ropeL(wr(-70,46),32);ropeL(wr(0,64),32);ropeL(wr(74,46),32);
-  const fx=mix(700,590,pr(t,p,p+.6)),fy=470+(v?Math.sin(t*40)*8:0),sag=t<TM.pull-.3?90:tug?18:4,Q=[];for(let i=0;i<=16;i++){const k=i/16;Q.push([mix(fx+110,mx-R+2,k),fy+20+Math.sin(k*Math.PI)*sag+jit(i,3)])}ropeL(Q,30);spr('ropeP',mx-R+6,my+64,120,{ay:.5,id:14});
+ glow(210,820,420,.25,'120,170,255');spr('earth',mix(200,240,u),mix(790,770,u),mix(O.er[0],O.er[1],u),{ay:.5,id:12});
+ const zz=1+.06*eio(pr(t,O.sa,o?p:S[15]))+(t>p?.05*pr(t,p,HT):0);cam(CX+30*(zz-1)*8,540,zz,()=>{const mx=1430,my=470,R=O.R;glow(mx,my,760,.3);spr('moon',mx,my,R*2.05,{ay:.5,id:13});const st=tug?6:0,wr=(dy,b)=>{const P=[];for(let i=0;i<=22;i++){const a=Math.PI-(i/22)*Math.PI,w=Math.sqrt(R*R-dy*dy);P.push([mx+Math.cos(a)*w,my+dy+Math.sin(a)*b])}return P};ropeL(wr(-70,46),32);ropeL(wr(0,64),32);ropeL(wr(74,46),32);
+  const fx=mix(700,590,pr(t,p,p+.6)),fy=470+(v?Math.sin(t*40)*8:0),sag=t<PL-.3?90:tug?18:4,Q=[];for(let i=0;i<=16;i++){const k=i/16;Q.push([mix(fx+110,mx-R+2,k),fy+20+Math.sin(k*Math.PI)*sag+jit(i,3)])}ropeL(Q,30);spr('ropeP',mx-R+6,my+64,120,{ay:.5,id:14});
   if(v>0||tug)for(let i=0;i<9;i++){const k=(t*3+i/9)%1;c.fillStyle=['#ffd84a','#ff9a2e','#f3ecdb'][i%3];at(fx-40-k*230,fy+80+Math.sin(i*2.1+t*20)*26+k*40,(1-k)*1.2,()=>{c.beginPath();for(let j=0;j<6;j++)c.lineTo(Math.cos(j*1.05)*34*(.7+.3*hash(i+j)),Math.sin(j*1.05)*34);c.fill()},i)}
   fieldS(fx,fy,.86,{r:tug?-.22:t>p?-.16:0})});
- const km=Math.round(mix(38.4,19.2,u)*10)/10;note(['地球と月の距離','約'+(u<=0?'38':u>=1?'19':Math.round(km))+'万km'],430,150,54,{r:-.03,col:u>0?RE:INK});c.restore();
+ const kv=mix(...O.km,u),kt=u<=0||u>=1?O.km[u<=0?0:1]:kv,lab=kt>=10?Math.floor(kt)+'万km':Math.floor(kt)+'万'+(Math.round(kt*10)%10?Math.round(kt*10)%10+'000':'')+'km';note(['地球と月の距離','約'+lab],430,150,54,{r:-.03,col:u>0?RE:INK});c.restore();
  const cc=(x,a,f,col)=>{const s=back(pr(t,a-.05,a+.2));at(x,840,s,()=>{c.save();sh(20,10,.6);c.fillStyle='#faf7ee';c.beginPath();c.arc(0,0,168,0,7);c.fill();c.restore();c.save();c.beginPath();c.arc(0,0,154,0,7);c.clip();c.fillStyle=col;c.fillRect(-170,-170,340,340);f();c.restore()},jit(5,.02))};
- if(t>=S[13]&&t<S[14])cc(1650,S[13],()=>doll(0,330,1.05,{m:'wow'}),'#5a7fb5');if(t>=S[14]&&t<S[15]+.1)cc(1650,S[14],()=>clerkS(0,10,.52),'#cba06a');
- if(t>p&&t<TM.hit)at(1000,230,1,()=>tx('ググググ……',0,0,110,YE,{f:DG,sw:24,st:'#15131c'}),-.06+jit(9,.03))}
+ if(O.cl&&t>=s_(O.cl)&&t<s_(O.cl)+1.7)cc(1650,s_(O.cl),()=>clerkS(0,10,.52),'#cba06a');if(!o&&t>=S[13]&&t<S[14])cc(1650,S[13],()=>doll(0,330,1.05,{m:'wow'}),'#5a7fb5');if(!o&&t>=S[14]&&t<S[15]+.1)cc(1650,S[14],()=>clerkS(0,10,.52),'#cba06a');
+ if(t>p&&t<HT)at(1000,230,1,()=>tx('ググググ……',0,0,110,YE,{f:DG,sw:24,st:'#15131c'}),-.06+jit(9,.03))}
 function title(t){const a=S[3];bg('cream');for(let i=0;i<18;i++){c.save();c.translate(CX,560);c.rotate(i*Math.PI/9+t2*.03);c.fillStyle='rgba(47,111,98,.10)';c.beginPath();c.moveTo(0,0);c.lineTo(1300,-110);c.lineTo(1300,110);c.fill();c.restore()}
  const u=back(pr(t,a+.2,a+.5));spr('moon',1520,mix(-400,470,u),620,{ay:.5});pen([[1516,-20],[1520,mix(-700,165,u)]],4,'#6b6455',1,3);
  at(240,215,back(pr(t,a+.2,a+.42)),()=>{c.save();sh(10,6);c.fillStyle='#2f6f62';c.fillRect(-150,-46,430,92);c.restore();tx('特別対応 第1号',65,2,50,'#f3ead2',{f:SM})},-.04);
@@ -78,6 +78,6 @@ window.render=t=>{t2=Math.floor(t*12)/12;c.setTransform(1,0,0,1,0,0);c.globalAlp
   if(t>=S[24]&&t<S[25])clerkS(300,250,.42)}
  else if(A(27)){shore(t,{z:1.5,y:-60,eb:1,mr:92,my:280,lt:.35});fade(.5,()=>{c.fillStyle='#040616';c.fillRect(0,0,W,H)});const u=back(pr(t,S[26],S[26]+.22));glow(960,480,900,.35,'255,230,170');fieldS(960,mix(-300,470,u),1.45);ropeL([[960+120,-20],[960+60,mix(-300,470,u)-240]],26)}
  else if(A(28)){bg('kraft');for(let i=0;i<24;i++){const a=i*.2618+jit(i,.02);pen([[CX+Math.cos(a)*620,520+Math.sin(a)*420],[CX+Math.cos(a)*1150,520+Math.sin(a)*820]],12,RE,1,90+i)}doll(960,1220,2.35*(1+.03*Math.sin(t*34)),{m:'angry',aL:2.6,aR:2.6,front:1})}
- else{const a=S[28];bg('cream');const u=back(pr(t,a,a+.3));spr('moon',1420,mix(-300,430,u),560,{ay:.5});pen([[1416,-20],[1420,mix(-600,150,u)]],4,'#6b6455',1,3);at(620,430,back(pr(t,a+.35,a+.6)),()=>tx('つづく',0,0,260,INK,{f:DG,sw:30,st:'#faf7ee'}),-.04+jit(1,.01));note(['次は 4分の1まで 近づけます','（試作はここまで）'],640,690,54,{k:back(pr(t,a+1,a+1.25)),r:.02});clerkS(1420,850,.6)}
+ else part2(t);
  name(t,'もしも',1290,610,TM.v4+.1,TM.shot1,'#ffe0a0');name(t,'黒井',520,600,TM.v6+.1,TM.e6+.22,'#fbf7ec',-.04);name(t,'サテ',700,770,TM.v12+.1,S[13],'#cfe0fa');
- finish();for(const[i,n]of[[2,'kraft'],[3,'cream'],[4,'navy'],[5,'cream'],[6,'kraft'],[8,'navy'],[11,'kraft'],[12,'navy'],[20,'cream'],[21,'navy']])wipe(t,S[i],n);sub(t)};
+ finish();for(const[i,n]of[[2,'kraft'],[3,'cream'],[4,'navy'],[5,'cream'],[6,'kraft'],[8,'navy'],[11,'kraft'],[12,'navy'],[20,'cream'],[21,'navy']])wipe(t,S[i],n);for(const[k,n]of WP)wipe(t,s_(k),n);if(!SUB2.ok){for(const k in SK)SUB2[TM.id[k]]=SK[k];SUB2.ok=1}sub(t)};
