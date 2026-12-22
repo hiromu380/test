@@ -49,7 +49,7 @@ def ring(at, d=.6):   # 電話の着信音
 def thud(at, g): q = tt(.9); add(fx, at, np.sin(2*np.pi*(45*q + 6*(1-np.exp(-q*14)))) * np.exp(-q*6), g); add(fx, at, noise(.5, 5) * np.exp(-tt(.5) * 12), g * .6)
 def click(at, g=.7): add(fx, at, noise(.08, 3) * np.exp(-tt(.08) * 40), g)
 def sweep(at, f0, f1, d, g): q = tt(d); add(fx, at, np.sin(2*np.pi*(f0*q + (f1-f0)*q*q/(2*d))) * np.minimum(1, (d-q)*12), g)
-ring(0.02); ring(S[-1] + .15, .55); ring(S[-1] + .95, .55); thud(S[-2] + .1, 1.0)
+ring(0.02); ring(S[-1] + .15, .55); ring(S[-1] + .95, .55); thud(marks.get("stamp", S[-2] + .1), 1.0)   # ハンコ。stamp の印があればその瞬間に押す
 cues, mutes = {}, []   # fx.py が効果音を足し、BGM を止める区間と映像用の合図を返す
 exec(open(f"{ROOT}/src/{EP}/fx.py", encoding="utf-8").read())
 # BGM: 控えめなベルのアルペジオ（112BPM）

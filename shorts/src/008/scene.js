@@ -25,7 +25,7 @@ function room(t){const d=t-TM.crash,o={sw:0};sky(200);cloud(230,560,.7);cloud(85
  const g=pr(t,TM.off+.5,TM.off+.9);if(g>0)fade(g*.75,()=>{c.fillStyle='#bfe9ff';c.fillRect(0,FL+5,W,H-FL);c.globalAlpha*=.8;c.fillStyle=WH;for(let i=0;i<5;i++){const x=(i*290+t*26)%1450-200;c.beginPath();c.moveTo(x,FL+8);c.lineTo(x+70,FL+8);c.lineTo(x-130,H);c.lineTo(x-260,H);c.fill()}})}
 function props(t){const d=t-TM.crash,ln=()=>{c.strokeStyle=INK;c.lineWidth=8;c.lineJoin='round'};
  drop_(d-.0,250,600,FL-70,-70,-.5,()=>{ln();c.fillStyle=WH;c.fillRect(-85,-70,170,140);c.strokeRect(-85,-70,170,140);c.fillStyle='#58c46a';c.beginPath();c.moveTo(-70,54);c.lineTo(-20,-24);c.lineTo(16,24);c.lineTo(38,-4);c.lineTo(70,54);c.fill();c.fillStyle=YE;c.beginPath();c.arc(44,-34,14,0,7);c.fill()});
- drop_(d-.12,545,520,FL-64,60,2.4,()=>{ln();c.fillStyle=WH;c.beginPath();c.arc(0,0,62,0,7);c.fill();c.stroke();c.beginPath();c.moveTo(0,0);c.lineTo(0,-40);c.moveTo(0,0);c.lineTo(26,14);c.stroke()});
+ drop_(d-.12,425,560,FL-64,60,2.4,()=>{ln();c.fillStyle=WH;c.beginPath();c.arc(0,0,62,0,7);c.fill();c.stroke();c.beginPath();c.moveTo(0,0);c.lineTo(0,-40);c.moveTo(0,0);c.lineTo(26,14);c.stroke()});
  const bk=[RE,BL,YE,'#58c46a','#a56bd6'];bk.forEach((q,i)=>drop_(d-.02-i*.07,760+i*44,665-(i%2)*8,FL-40-i%2*20,(i-1.5)*70,(i%2?1.6:-1.5),()=>{ln();c.fillStyle=q;c.fillRect(-19,-60,38,120);c.strokeRect(-19,-60,38,120)}));
  drop_(d-.3,850,742,FL-18,20,.12,()=>{ln();c.fillStyle='#b98550';c.fillRect(-150,-14,300,28);c.strokeRect(-150,-14,300,28)});
  // ネジが回りながら抜けてくる
@@ -44,7 +44,7 @@ window.render=t=>{c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;
   puff(d);c.restore();header();dial(t);
   if(t>=TM.off+.6&&t<S[3])at(CX,700,back(pr(t,TM.off+.6,TM.off+.8)),()=>tx('ツルン',0,0,150,YE,{f:DG}),-.06);
   if(t>=TM.beat2+.75&&t<TM.nee||t>=TM.beat3+.15&&t<S[7])at(x+190,y-110,back(pr(t,t<S[4]?TM.beat2+.75:TM.beat3+.15,t<S[4]?TM.beat2+.95:TM.beat3+.35)),()=>tx('……',0,0,100,WH,{f:DG}));
-  if(t>=TM.cm5+.7&&t<S[12]){const a=back(pr(t,TM.cm5+.7,TM.cm5+.95));at(715,480,a,()=>{box(-245,-58,490,116,30,WH,INK,7);tx('秒速',-215,3,44,INK,{sw:0,al:'left'});tx('5cm',215,3,76,RE,{sw:0,al:'right'})});c.strokeStyle=RE;c.fillStyle=RE;c.lineWidth=13;c.lineCap='round';c.beginPath();c.moveTo(x+95,y+90);c.lineTo(x+145,y+90);c.stroke();c.beginPath();c.moveTo(x+175,y+90);c.lineTo(x+143,y+68);c.lineTo(x+143,y+112);c.fill()}
+  if(t>=TM.cm5+.7&&t<S[12]){const a=back(pr(t,TM.cm5+.7,TM.cm5+.95));at(735,490,a,()=>{box(-245,-58,490,116,30,WH,INK,7);tx('秒速',-215,3,44,INK,{sw:0,al:'left'});tx('5cm',215,3,76,RE,{sw:0,al:'right'})});c.strokeStyle=RE;c.fillStyle=RE;c.lineWidth=13;c.lineCap='round';c.beginPath();c.moveTo(x+95,y+90);c.lineTo(x+145,y+90);c.stroke();c.beginPath();c.moveTo(x+175,y+90);c.lineTo(x+143,y+68);c.lineTo(x+143,y+112);c.fill()}
   if(d>=1.14&&t<S[13]-.1)at(CX,700,back(pr(d,1.14,1.34)),()=>tx('全壊',0,0,210,YE,{f:DG}),-.06);
   if(t>=S[8]&&t<S[9])tx('※300gの靴を秒速10mで投げた場合（体重60kg）',CX,1560,38,WH,{sw:9});
   if(d<0&&(t<S[3]||L.some((l,i)=>l.speaker=='clerk'&&t>=S[i]&&t<E[i])))cl0(t,150,1130,.42,true);

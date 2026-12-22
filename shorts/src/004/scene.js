@@ -27,8 +27,8 @@ window.render=t=>{c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;
   if(t>=TM.w30&&t<S[4])at(790,700,back(pr(t,TM.w30,TM.w30+.25)),()=>tx('半分！',0,0,100,YE),.05);
   if(t>=S[5]&&t<S[6])tx('※体の量（質量）は、そのままです',CX,1560,38,WH,{sw:9});
   if(t>=S[6]&&t<S[8])tx('※跳び出す速さは同じとして計算',CX,1560,38,WH,{sw:9});
- }else if(t<TM.hush+.6){ // 上がり続ける
-  const m=alt(t),r=m*PM,st=GND-34-FT-18,cam=Math.max(0,r-(st-820)),y=st-r+cam,sp=pr(t,TM.air+.3,E[11]),d=Math.max(0,t-TM.hush-.1);
+ }else if(t<TM.fall+.6){ // 上がり続ける
+  const m=alt(t),r=m*PM,st=GND-34-FT-18,cam=Math.max(0,r-(st-820)),y=st-r+cam,sp=pr(t,TM.air+.3,E[11]),d=Math.max(0,t-TM.fall-.1);
   if(t<TM.alt){ground(cam);if(cam<1500)scale(GND+cam,0)}
   else{sky(mix(600,2000,pr(t,TM.alt,E[10])));if(sp>0)fade(sp*.93,()=>night());for(let i=0;i<9;i++)cloud(hash(i+2)*W,-300-hash(i+30)*2300+(t-TM.alt)*1900,.6+.6*hash(i+8),.9);
    // 真下に小さく見える街
@@ -41,13 +41,13 @@ window.render=t=>{c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;
   if(t>=TM.up+1.35&&t<TM.nee)at(CX,600,back(pr(t,TM.up+1.35,TM.up+1.6)),()=>tx('……',0,0,120,WH,{f:DG}));
   header();dial(t);altBox(t);if(t>=S[10]&&t<S[12]||t>=S[13]&&t<S[14])cl0(t,150,1130,.42,true);
   if(t>=TM.alt&&t<TM.air)tx(NOTE,CX,1560,38,WH,{sw:9});
- }else if(t<S[15]){ // 落ちてくる
-  const a=TM.hush+1.15,b=t>=a?26*(1-pr(t,a,a+.45)):0;c.save();c.translate(Math.sin(t*95)*b,Math.cos(t*80)*b);ground(0);
-  if(t<a){const u=pr(t,TM.hush+.6,a);client(CX,mix(-200,GND-60,u*u),1.1,'wow',1,Math.PI)}
+ }else if(t<S[16]){ // 落ちてくる → 穴の中から「重い」
+  const a=TM.fall+1.15,b=t>=a?26*(1-pr(t,a,a+.45)):0;c.save();c.translate(Math.sin(t*95)*b,Math.cos(t*80)*b);ground(0);
+  if(t<a){const u=pr(t,TM.fall+.6,a);client(CX,mix(-200,GND-60,u*u),1.1,'wow',1,Math.PI)}
   else{c.save();c.translate(CX,GND+75);c.scale(1,.42);c.fillStyle='#241a33';c.strokeStyle=INK;c.lineWidth=12;c.beginPath();c.arc(0,0,205,0,7);c.fill();c.stroke();c.restore();
    c.strokeStyle=INK;c.lineWidth=8;c.beginPath();for(const[x,y,p,q]of[[-205,75,-330,40],[-170,120,-270,190],[205,75,330,50],[165,125,280,185]]){c.moveTo(CX+x,GND+y);c.lineTo(CX+(x+p)/2,GND+(y+q)/2-14);c.lineTo(CX+p,GND+q)}c.stroke();
-   const f=back(pr(t,TM.hush+1.8,TM.hush+2.05));if(f>0){c.save();c.beginPath();c.rect(0,0,W,GND+85);c.clip();const y=GND+120-210*f,w=Math.sin(t*9)*.16;c.translate(CX,y+130);c.rotate(w);c.strokeStyle=INK;c.lineWidth=36;c.lineCap='round';c.beginPath();c.moveTo(0,60);c.lineTo(0,-40);c.stroke();c.fillStyle='#ffe0c2';c.lineWidth=9;c.beginPath();c.arc(0,-60,30,0,7);c.fill();c.stroke();c.lineWidth=12;c.beginPath();c.moveTo(0,-60);c.lineTo(0,-300);c.stroke();c.fillStyle=WH;c.lineWidth=9;c.beginPath();c.moveTo(0,-300);c.quadraticCurveTo(70,-330+Math.sin(t*9)*14,170,-295);c.lineTo(170,-185);c.quadraticCurveTo(70,-215+Math.sin(t*9)*14,0,-185);c.closePath();c.fill();c.stroke();c.restore()}
+   const f=back(pr(t,TM.fall+1.8,TM.fall+2.05));if(f>0){c.save();c.beginPath();c.rect(0,0,W,GND+85);c.clip();const y=GND+120-210*f,w=Math.sin(t*9)*.16;c.translate(CX,y+130);c.rotate(w);c.strokeStyle=INK;c.lineWidth=36;c.lineCap='round';c.beginPath();c.moveTo(0,60);c.lineTo(0,-40);c.stroke();c.fillStyle='#ffe0c2';c.lineWidth=9;c.beginPath();c.arc(0,-60,30,0,7);c.fill();c.stroke();c.lineWidth=12;c.beginPath();c.moveTo(0,-60);c.lineTo(0,-300);c.stroke();c.fillStyle=WH;c.lineWidth=9;c.beginPath();c.moveTo(0,-300);c.quadraticCurveTo(70,-330+Math.sin(t*9)*14,170,-295);c.lineTo(170,-185);c.quadraticCurveTo(70,-215+Math.sin(t*9)*14,0,-185);c.closePath();c.fill();c.stroke();c.restore()}
    dust(t,a,CX,GND+50);if(t<a+.6)at(CX,760,back(pr(t,a,a+.2)),()=>tx('ズドン！',0,0,150,YE,{f:DG}),-.06)}
   c.restore();header();dial(t);
  }else outro(t);
- if(t<TM.up+.5||t>=TM.nee&&t<TM.hush+.3)sub(t)};
+ if(t<TM.up+.5||t>=TM.nee&&t<TM.fall+.3||t>=S[15])sub(t)};
