@@ -1,0 +1,24 @@
+// No.022「虹にさわれない」 虹（主虹）は、太陽の正反対の方向から約42度の円の上に見える。見る人ごとに、光を届ける水のつぶは違う
+const RC=['#ff4d5e','#ff9f1c','#ffd60a','#4cc96b','#2f9bff','#7a5cff'];
+function bow(x,y,r,w,k,a0=Math.PI,a1=Math.PI*2){fade(k,()=>{c.lineWidth=w+1;RC.forEach((q,i)=>{c.strokeStyle=q;c.beginPath();c.arc(x,y,r-i*w,a0,a1);c.stroke()})})}
+const run=t=>t<TM.chase?0:Math.min(t,TM.chase+2.3)-TM.chase;
+function scenery(sc){for(let i=0;i<8;i++){const x=((i*300-sc)%2400+2400)%2400-250;if(i%2)house(x,FLR+4,.62);else at(x,FLR+4,.8,()=>{box(-16,-170,32,170,6,'#a5683a',INK,8);c.fillStyle='#4fae5c';c.strokeStyle=INK;c.lineWidth=8;c.beginPath();c.arc(0,-220,85,0,7);c.fill();c.stroke()})}}
+const hose=(x,y)=>{c.strokeStyle='#2f8a45';c.lineWidth=20;c.lineCap='round';c.beginPath();c.moveTo(-40,FLR+40);c.quadraticCurveTo(x-120,FLR+70,x-70,y+140);c.quadraticCurveTo(x-30,y+40,x,y);c.stroke();at(x,y,1,()=>box(-8,-17,54,34,8,'#ffb020',INK,7),-.5)};
+play(t=>{const dia=t>=S[4]&&t<S[5];
+ if(dia){sky(260);grass(1080);const mv=eio(pr(t,TM.ugoku+.5,TM.ugoku+1.6))+.0,x=mix(300,520,mv),gy=1080,ey=gy-250,s=.62;sunF(120,400,78,'ok',t);const a=.24,k1=pr(t,S[4]+.7,S[4]+1.5),k2=back(pr(t,TM.deg,TM.deg+.35)),L=560;
+  c.strokeStyle='#fff3b0';c.lineWidth=9;c.setLineDash([24,16]);c.beginPath();c.moveTo(x-Math.cos(a)*200,ey-Math.sin(a)*200);c.lineTo(x+Math.cos(a)*L*k1,ey+Math.sin(a)*L*k1);c.stroke();c.setLineDash([]);if(k1>.95)tx('太陽の 反対側',x+300,ey+165,46,WH);
+  if(k2>0){const b=a-42*Math.PI/180*Math.min(1,k2);c.fillStyle='rgba(255,214,10,.35)';c.beginPath();c.moveTo(x,ey);c.arc(x,ey,250,b,a);c.closePath();c.fill();c.strokeStyle=YE;c.lineWidth=11;c.beginPath();c.moveTo(x,ey);c.lineTo(x+Math.cos(b)*(L-90),ey+Math.sin(b)*(L-90));c.stroke();tx('42°',x+330,ey-10,92,YE,{f:DG});
+   c.save();c.translate(x,ey);c.rotate(b);RC.forEach((q,i)=>{c.fillStyle=q;c.fillRect(L-90,-60+i*20,60,20)});c.restore();for(let i=0;i<26;i++){c.fillStyle='#d8f0ff';c.beginPath();c.arc(x+L-120+hash(i)*160,ey-330+((hash(i+5)*620+t*260)%620),6,0,7);c.fill()}}
+  cust(x,gy-268*s,s,'flat',{ph:mv>0&&mv<1?t*11:null})}
+ else{const far=t<S[6];sky(200);sunF(150,430,84,'ok',t);if(far){const lk=1;bow(760,FLR-20,440,26,.95);cloud(330,560,.45,.8)}
+  const r=run(t);if(far){scenery(r*520)}grass();c.fillStyle='#3f9a4f';for(let i=0;i<9;i++)c.fillRect(((i*170-r*520)%1530+1530)%1530-150,FLR+50+(i%3)*40,70,14);
+  if(far){const go=t>=TM.chase&&t<TM.chase+2.3,ti=t>=TM.chase+2.3&&t<S[4];cust(ti?330:mix(400,330,pr(t,TM.chase,TM.chase+1)),FLR-272+(ti?10*Math.sin(t*8):0),1.08,t<TM.chase?'angry':go?'ok':on(t,5)?'angry':'flat',{ph:go?t*15:null,rot:go?.12:0,arm:go?1:0,up:on(t,5)?.8:0,talk:talk(t,'client')});if(ti)for(const q of[0,.5])drop(400+((t+q)%1)*60,FLR-370-((t+q)%1)*60,1-(t+q)%1)}
+  else if(t<S[9]||t>=S[9]&&t<TM.tonari){const h=t>=TM.hose+.2,k=pr(t,TM.hose+.35,TM.hose+.8),gr=eio(pr(t,TM.grab-.15,TM.grab+.12)),wet=t>=TM.grab+.1,x=mix(330,420,gr*(1-pr(t,TM.grab+.9,TM.grab+1.3))),hx=x+120,hy=FLR-250;
+   if(h)spray(t,hx+30,hy-20,k);if(k>0)bow(800,FLR-190,250,17,k*.95,Math.PI*1.0,Math.PI*2);cust(x,FLR-272,1.08,wet?'flat':t<TM.hose+.4?'angry':'ok',{arm:gr>.05&&t<S[8]?1:null,rot:gr*.12,face:null,talk:talk(t,'client')});if(h)hose(hx,hy);
+   if(wet)for(let i=0;i<16;i++){const u=(t*.8+hash(i))%1;drop(x-95+hash(i+4)*190,FLR-250+u*240,.9)}
+   const sp=t-TM.grab-.08;if(sp>0&&sp<.6)for(let i=0;i<22;i++){const a=hash(i)*6.28;c.fillStyle='#8fd4ff';fade(1-sp/.6,()=>{c.beginPath();c.arc(640+Math.cos(a)*sp*700,FLR-400+Math.sin(a)*sp*560,18,0,7);c.fill()})}}
+  else{spray(t,560,FLR-560,1,true);const k=back(pr(t,TM.tonari,TM.tonari+.3));bow(700,FLR-420,230,16,.95);if(k>0)bow(420,FLR-420,230,16,.55*Math.min(1,k));c.lineWidth=8;c.setLineDash([18,14]);c.strokeStyle=YE;c.beginPath();c.moveTo(300,FLR-350);c.lineTo(620,FLR-560);c.stroke();if(k>0){c.strokeStyle='#5aa9e6';c.beginPath();c.moveTo(790,FLR-350);c.lineTo(500,FLR-560);c.stroke()}c.setLineDash([]);
+   cust(300,FLR-272,1.08,t<S[10]?'flat':'wow',{up:t>=S[10]+.4?.7:0,talk:talk(t,'client')});if(k>0){cust(790,FLR-272,1.08*k,'ok',{shirt:SHIRT[0]});tx('別の虹',330,FLR-690,54,'#bfe2ff');tx('この虹',800,FLR-690,54,YE)}}}
+ header();pop2(t,'ダダダダ',TM.chase+.2,TM.chase+2.2,300,560,96,{col:WH});pop2(t,'ビチャッ',TM.grab+.1,S[8],560,480,130,{col:'#bfe2ff'});clerkIn(t,150,1130)},()=>[[TM.chase+.3,S[3]],[TM.hose+.3,S[7]],[TM.grab,S[8]]]);
+function drop(x,y,a){fade(cl(a),()=>{c.fillStyle='#6cc3ff';c.strokeStyle=INK;c.lineWidth=5;c.beginPath();c.moveTo(x,y-20);c.quadraticCurveTo(x+16,y+4,x,y+12);c.quadraticCurveTo(x-16,y+4,x,y-20);c.fill();c.stroke()})}
+function spray(t,x,y,k,mist){c.save();for(let i=0;i<150;i++){const u=(t*(1.1+hash(i)*.5)+hash(i+9))%1;let a,b;if(mist){a=140+hash(i)*800;b=FLR-760+u*700}else{const v=hash(i+20);a=x+u*(330+v*330);b=y-u*(420*(1-v*.5))+u*u*(560+v*80)}c.globalAlpha=k*.75;c.fillStyle='#e6f6ff';c.beginPath();c.arc(a,b,5+hash(i+2)*5,0,7);c.fill()}c.restore()}

@@ -64,10 +64,10 @@ const on=(t,i)=>t>=S[i]&&t<S[i+1],talk=(t,who)=>{const i=S.findIndex((s,n)=>t>=s
 function cust(x,y,s,mood,o={}){at(x,y,s,()=>{const up=o.up||0,f=[-1,1].map(e=>o.ph==null?[e*(24+up*14),250]:[e*8+Math.cos(o.ph+(e>0?Math.PI:0))*62,240-Math.max(0,Math.sin(o.ph+(e>0?Math.PI:0)))*46]);
  const lim=()=>{c.beginPath();for(const[i,e]of[[0,-1],[1,1]]){const u=o.arm===e?1:up;c.moveTo(e*24,165);c.lineTo(f[i][0],f[i][1]);c.moveTo(e*45,45);c.lineTo(e*(70+u*45),110-u*170)}c.stroke()};
  c.lineCap='round';c.lineWidth=34;c.strokeStyle=WH;lim();c.lineWidth=20;c.strokeStyle=INK;lim();
- c.fillStyle='#ffb703';c.lineWidth=9;c.beginPath();c.roundRect(-55,0,110,175,40);c.fill();c.stroke();c.fillStyle=o.face||'#ffe0c2';c.beginPath();c.arc(0,-70,68,0,7);c.fill();c.stroke();
+ c.fillStyle=o.shirt||'#ffb703';c.lineWidth=9;c.beginPath();c.roundRect(-55,0,110,175,40);c.fill();c.stroke();c.fillStyle=o.face||'#ffe0c2';c.beginPath();c.arc(0,-70,68,0,7);c.fill();c.stroke();
  c.fillStyle=INK;for(const e of[-22,22]){c.beginPath();c.arc(e,-72,mood=='wow'?11:8,0,7);c.fill()}c.lineWidth=7;
  if(mood=='angry'){c.beginPath();c.moveTo(-40,-104);c.lineTo(-12,-92);c.moveTo(40,-104);c.lineTo(12,-92);c.stroke()}
- c.beginPath();if(o.talk||mood=='wow'&&o.talk!==false){c.ellipse(0,-36,17,22,0,0,7);c.fill()}else if(mood=='ok')c.arc(0,-52,16,.15*Math.PI,.85*Math.PI);else{c.moveTo(-14,-38);c.lineTo(14,-38)}c.stroke()},o.rot||0)}
+ c.beginPath();if(o.talk||mood=='wow'&&o.talk!==false){c.ellipse(0,-36,17,22,0,0,7);c.fill()}else if(mood=='ok')c.arc(0,-52,16,.15*Math.PI,.85*Math.PI);else{c.moveTo(-14,-38);c.lineTo(14,-38)}c.stroke();if(o.on)o.on()},o.rot||0)}
 // 図の横に出る小さな客（話しているときだけ）
 function side(t,mood,o={}){const i=S.findIndex((s,n)=>t>=s&&t<E[n]);if(i>=0&&L[i].speaker=='client')cust(900,1080,.72*back(pr(t,S[i],S[i]+.2)),mood,{talk:talk(t,'client'),...o})}
 function clerkIn(t,x=150,y=1130){const i=S.findIndex((s,n)=>t>=s&&t<E[n]);if(i>=0&&L[i].speaker=='clerk')cl0(t,x,y,.42,true)}
@@ -116,3 +116,11 @@ function quake(t,k,f){c.save();if(k){c.translate(CX+Math.sin(t*95)*k,960+Math.co
 function arrow(x0,y0,x1,y1,col=YE,w=12){const a=Math.atan2(y1-y0,x1-x0),h=w*2.6;c.save();c.strokeStyle=c.fillStyle=col;c.lineWidth=w;c.lineCap='round';c.beginPath();c.moveTo(x0,y0);c.lineTo(x1-Math.cos(a)*h,y1-Math.sin(a)*h);c.stroke();c.translate(x1,y1);c.rotate(a);c.beginPath();c.moveTo(0,0);c.lineTo(-h*1.5,-h*.8);c.lineTo(-h*1.5,h*.8);c.closePath();c.fill();c.restore()}
 function cloudG(x,y,s,col){c.fillStyle=col;c.beginPath();for(const[dx,dy,r]of[[-150,10,70],[-70,-40,95],[40,-55,110],[140,0,80],[0,30,90]]){c.moveTo(x+dx*s+r*s,y+dy*s);c.arc(x+dx*s,y+dy*s,r*s,0,7)}c.fill()}
 function house(x,y,s){at(x,y,s,()=>{box(-130,-190,260,190,6,'#fff3dc',INK,9);c.fillStyle='#d9534f';c.strokeStyle=INK;c.lineWidth=9;c.lineJoin='round';c.beginPath();c.moveTo(-170,-180);c.lineTo(0,-310);c.lineTo(170,-180);c.closePath();c.fill();c.stroke();box(-100,-150,80,70,6,'#9fd6ff',INK,8);box(30,-130,70,130,6,'#a5683a',INK,8)})}
+// ---- No.021 以降の部品（cust の o.shirt: 服の色、o.on: 体の座標で上に描き足す関数） ----
+const SHIRT=['#5aa9e6','#7bc67e','#ef8fa8','#b79ced','#f28f6b','#8fd3c8'];
+const OLD=()=>{c.fillStyle='#f1f1f1';c.strokeStyle=INK;c.lineWidth=7;for(const e of[-1,1]){c.beginPath();for(const[x,y,r]of[[62,-92,24],[70,-62,22],[46,-124,20]]){c.moveTo(e*x+r,y);c.arc(e*x,y,r,0,7)}c.stroke();c.fill()}c.lineWidth=6;c.beginPath();for(const e of[-1,1]){c.moveTo(e*22+20,-72);c.arc(e*22,-72,20,0,7)}c.moveTo(-3,-72);c.lineTo(3,-72);c.stroke();c.fillStyle='#fff';c.lineWidth=5;c.beginPath();c.moveTo(-30,-48);c.quadraticCurveTo(0,-62,30,-48);c.quadraticCurveTo(0,-38,-30,-48);c.fill();c.stroke()};
+function fishF(x,y,s,rot=0,flip=1,col='#ff8a3c',mood='ok'){at(x,y,s,()=>{c.scale(flip,1);c.fillStyle=col;c.strokeStyle=INK;c.lineWidth=9;c.lineJoin='round';c.beginPath();c.moveTo(62,0);c.lineTo(118,-44);c.lineTo(118,44);c.closePath();c.fill();c.stroke();c.beginPath();c.ellipse(0,0,84,48,0,0,7);c.fill();c.stroke();c.fillStyle=WH;c.beginPath();c.arc(-42,-10,17,0,7);c.fill();c.lineWidth=6;c.stroke();c.fillStyle=INK;c.beginPath();c.arc(-45,-9,mood=='ok'?8:5,0,7);c.fill();c.lineWidth=7;c.beginPath();if(mood=='ok')c.arc(-66,12,12,.1,1.6);else c.ellipse(-68,16,7,10,0,0,7);c.stroke()},rot)}
+function bubble(x,y,s=1){c.fillStyle='rgba(190,230,255,.22)';c.strokeStyle='#cfeaff';c.lineWidth=9*s;c.beginPath();c.arc(x,y,108*s,0,7);c.fill();c.stroke()}
+function clip(x,y,w,h,f){c.save();c.beginPath();c.rect(x,y,w,h);c.clip();f();c.restore()}
+// 夜空の背景に、柱などの下の端を溶かす
+function melt(x,w,y0=1130,y1=1370){c.save();const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0c1238');g.addColorStop(1,'#26326e');c.fillStyle=g;for(let y=y0;y<y1;y+=8){c.globalAlpha=Math.min(1,(y-y0)/(y1-y0-40));c.fillRect(x,y,w,8)}c.restore()}
