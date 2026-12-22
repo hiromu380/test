@@ -22,6 +22,6 @@ play(t=>{const tk=talk(t,'client');
    if(z)for(let i=0;i<5;i++){const u=(t*.5+i/5)%1;fade((1-u)*.6,()=>{c.fillStyle='#c9ced8';c.beginPath();c.arc(px+Math.sin(u*6+i)*40,FLR-450-u*230,16+u*30,0,7);c.fill()})}})}
  header();
  if(t>=F3&&t<S[6]){const n=Math.min(3,Math.floor(t-F3));if(n>0&&t<B3+.1)at(CX,520,1+.25*(1-pr((t-F3)%1,0,.2)),()=>tx(n+'',0,0,190,YE,{f:DG}))}if(t>=F1&&t<S[8]&&t>=B1-.02&&t<B1+.2)at(CX,520,1.2,()=>tx('1',0,0,190,YE,{f:DG}));
- pop2(t,'ゴロゴロ',B3+.05,S[6],360,640,120,{col:WH});pop2(t,'ドーン！',B1+.1,S[8]-.05,330,620,160,{col:WH});pop2(t,'バリバリッ！！',F0,F0+1.2,CX,330,122,{col:RE});dots(t,F0+1.4,S[10],px0(),560);if(on(t,11))card('雷の温度','1万℃以上',CX,330,700);
+ pop2(t,'ゴロゴロ',B3+.05,S[6],360,640,120,{col:WH});pop2(t,'ドーン！',B1+.1,S[8]-.05,430,560,140,{col:WH});pop2(t,'バリバリッ！！',F0,F0+1.2,CX,330,122,{col:RE});dots(t,F0+1.4,S[10],px0(),560);if(on(t,11))card('雷の温度','1万℃以上',CX,330,700);
  clerkIn(t,150,1130)},()=>[[TM.near+.1,S[5]],[TM.f3+.1,S[6]],[TM.f1+.1,S[8]],[TM.f0+.05,S[10]]]);
 function px0(){return 540}
