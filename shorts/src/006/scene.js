@@ -15,4 +15,4 @@ play(t=>{const lit=t<TM.dark,gone=pr(t,TM.dark,TM.dark+.15),fz=pr(t,TM.ice,TM.ic
   sunF(190,y,46,off?'zz':'ok',off?0:t,off?'#7b8296':'#ffcf33');globeF(890,y,46,t*.6);tx('太陽',190,y+82,34,WH,{sw:0});tx('地球',890,y+82,34,WH,{sw:0})}
  pop2(t,'カチッ',TM.off-.1,TM.off+.75,CX,680,130);pop2(t,'カチッ',TM.on-.1,TM.on+.7,CX,680,130);dots(t,TM.off+1,S[3],430,730);dots(t,TM.on+.9,S[11],430,730);
  pop2(t,'氷点下',TM.ice+.2,S[9],760,820,120,{col:'#bfe9ff'});clerkIn(t,150,1140);
- if(t>=TM.run&&t<TM.dark)foot('※時間は早送りしています');if(t>=S[8]&&t<S[9])foot('※1週間後の気温は推定です')});
+ if(t>=TM.run&&t<TM.dark)foot('※時間は早送りしています')});
