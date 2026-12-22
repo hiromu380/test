@@ -80,3 +80,5 @@ cut_('z11',.4);shutter(s('z11')+.5);cut_('y1');cut_('y3');cut_('y4');paper(s('z1
 def dip(a,z,g):   # 声のあいだだけ曲を下げる
     A,Z=int((v(a)-.15)*SR),int((e(z)+.15)*SR);k=int(.15*SR);w=np.full(Z-A,g);w[:k]=np.linspace(1,g,k);w[-k:]=np.linspace(g,1,k);bg[A:Z]*=w[:,None]
 dip('q4','q5',.5);dip('s12','s12',.75);dip('end1','end1',.42);dip('w2','w3',.3)
+# 完全な無音にしない: 間のところに、かすかな波
+surf(e('r3')+.5,v('p1')+.3,.09);surf(s('s6')+.6,v('s7')+.4,.10);surf(e('s16')+.6,v('s17')+.4,.09);surf(e('z11')+.2,v('z12')+.3,.10)
