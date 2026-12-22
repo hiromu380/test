@@ -48,5 +48,5 @@ play(t=>{if(t<S[5]||t>=S[9]){const come=TM.come+.12,bk=TM.hush+.45,ld=TM.come+.3
      c.fillStyle='#f6c79f';c.beginPath();c.moveTo(-430,-430);c.lineTo(430,-430);c.lineTo(430,0);c.quadraticCurveTo(0,mix(-430,420,k),-430,0);c.closePath();c.fill();c.lineWidth=16;c.strokeStyle=INK;c.stroke();c.restore();c.strokeStyle=INK;c.lineWidth=16;c.beginPath();c.moveTo(-400,0);c.quadraticCurveTo(0,-420,400,0);c.quadraticCurveTo(0,420,-400,0);c.stroke()});
    card('まわった家',u>=1?'約700軒':n+'軒',CX,340,680);tag('スロー再生',CX,1120,back(pr(t,S[8]+.3,S[8]+.5)),YE)}
   header()}
- clerkIn(t,142,1130);if(t>=S[5]&&t<TM.sec)foot('※世界の子ども約20億人、1軒に2〜3人として計算');if(on(t,8))foot('※まばたきを0.1秒として計算')},()=>[[TM.wait+.75,S[3]],[TM.come+.35,S[10]],[TM.mob+.3,S[12]],[TM.go+.1,S[13]],[TM.hush+.3,S[14]]]);
+ clerkIn(t,142,1130);if(t>=S[5]&&t<TM.sec)0;if(on(t,8))0},()=>[[TM.wait+.75,S[3]],[TM.come+.35,S[10]],[TM.mob+.3,S[12]],[TM.go+.1,S[13]],[TM.hush+.3,S[14]]]);
 function z0(){return TM.wait+1.08}

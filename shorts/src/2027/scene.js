@@ -28,4 +28,4 @@ play(t=>{const W1=TM.warp+.7,D0=TM.up+.55,ld=TM.land+.4;
  else{quake(t,shake(t,ld,.45,28),()=>{yard(t);const u=pr(t,ld-.25,ld);if(t>=ld){c.fillStyle='#0f2a22';c.beginPath();c.ellipse(640,FLR+30,170,34,0,0,7);c.fill();c.beginPath();c.ellipse(900,FLR+54,120,24,0,0,7);c.fill()}
    const m=t<S[11]-.4?'flat':on(t,12)?'flat':'angry',lie=t>=ld?1-eio(pr(t,ld+.55,ld+.9)):1;sheep(910,mix(-300,FLR+56,u),.9,{zz:t>=S[11]});cust(640,mix(-400,FLR-240+lie*150,u),1.02,m,{rot:lie*Math.PI*.5,up:on(t,13)?.75+.2*Math.sin(t*16):0,talk:talk(t,'client')})});
   if(t>=S[11]-.2)card('日本','夜中の2時',CX,330,640);pop2(t,'ドサッ',ld,ld+.75,640,760,130)}
- header();clerkIn(t,142,1130);if(t>=S[7]&&t<S[8])foot('※0時の東京から、まっすぐ上がった場合の計算');if(on(t,10))foot('※空気の抵抗は考えていません')},()=>[[TM.warp+.35,S[3]],[TM.up+.5,S[7]],[TM.fall+.1,S[10]],[TM.land+.1,S[11]]]);
+ header();clerkIn(t,142,1130);if(t>=S[7]&&t<S[8])0;if(on(t,10))0},()=>[[TM.warp+.35,S[3]],[TM.up+.5,S[7]],[TM.fall+.1,S[10]],[TM.land+.1,S[11]]]);
