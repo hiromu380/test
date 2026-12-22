@@ -51,7 +51,7 @@ def sphere(tex,D,lon0,lat0,light=(-.35,.35,.87),amb=.25,hard=1.0):
     u=((np.degrees(np.arctan2(X,z))+lon0+180)%360)/360*(W-1);v=(90-np.degrees(np.arcsin(np.clip(y,-1,1))))/180*(H-1);u0=u.astype(int);v0=v.astype(int);fu=(u-u0)[...,None];fv=(v-v0)[...,None];u1=(u0+1)%W;v1=np.minimum(v0+1,H-1)
     c=(T[v0,u0]*(1-fu)+T[v0,u1]*fu)*(1-fv)+(T[v1,u0]*(1-fu)+T[v1,u1]*fu)*fv;L=np.array(light)/np.linalg.norm(light);s=np.clip(X*L[0]+Y*L[1]+Z*L[2],0,1)**hard;c*=(amb+(1-amb)*s)[...,None]*1.18
     al=np.clip((1-np.sqrt(r2))*D/2,0,1)*255;return Image.fromarray(np.dstack([np.clip(c,0,255),al]).astype('uint8'))
-e=ImageEnhance.Brightness(Image.open(R+'/build/npm/node_modules/three-globe/example/img/earth-blue-marble.jpg').convert('RGB')).enhance(1.6);save(border(sphere(e,760,140,72,(0,.1,1),.7),10),'earthN')
+e=ImageEnhance.Brightness(Image.open(R+'/build/npm/node_modules/three-globe/example/img/earth-blue-marble.jpg').convert('RGB')).enhance(1.6);save(border(sphere(e,760,-40,90,(0,.1,1),.7),10),'earthN')
 with open(R+'/src/L02/素材.md','w') as f:
     f.write('# 第2号の素材\n\n## 写真（Flickr の公開写真。Google の Open Images Dataset 経由。表記は CC BY 2.0）\n切り抜き・色の変更・ふち付け・車両のマークの消去あり。公開前に、元ページでライセンスが今も同じか確認する。\n\n| 使った場所 | 作品名 | 作者 | 元ページ |\n|---|---|---|---|\n')
     for n,why in used.items():s,a,t,u,l=info[pid(n)];assert 'licenses/by/2.0' in l;f.write(f'| {why} | {html.unescape(t).strip()} | {html.unescape(a).strip()} | {u} |\n')

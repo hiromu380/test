@@ -1,0 +1,2 @@
+const big=(s,x,y,z,col,r=0)=>at(x,y,1,()=>{sh(24,12,.7);tx(s,0,0,z,'#15131c',{f:DG,sw:z*.24,st:'#15131c'});c.shadowColor='transparent';tx(s,0,0,z,col,{f:DG})},r);
+window.THUMB=[()=>{eve(3,{z:1.05,sx:1430,sy:700,R:300,lv:760,hy:930,house:0,front:()=>{spr('camel',1650,1090,620,{id:1901,fl:1});spr('bear',150,1110,520,{id:1902});doll(700,1260,1.45,{m:'wow',aL:2.4,aR:2.4})}});finish(.4);big('今日が',330,200,186,'#fff',-.04);big('20日目',1250,215,310,YE,-.03)}];
