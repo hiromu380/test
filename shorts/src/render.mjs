@@ -6,7 +6,7 @@ const {chromium}=createRequire(import.meta.url)('playwright'); // NODE_PATH=$(np
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),J=f=>JSON.parse(readFileSync(path.join(root,f)));
 const EP=process.argv[2],script=J(`src/${EP}/script.json`),tm=J(`build/${EP}/timing.json`),FPS=30,N=Math.floor(tm.total*FPS),b=p=>path.join(root,'build',EP,p),ff=a=>execFileSync('ffmpeg',['-y','-loglevel','error',...a],{stdio:'inherit'});
 const br=await chromium.launch();
-const open=async()=>{const p=await br.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>{console.error(e);process.exit(1)});await p.goto(pathToFileURL(path.join(root,'src/video.html')).href+'#'+EP);await p.evaluate(([s,t,x])=>setup(s,t,x),[script,tm,['lib.js',EP+'/scene.js'].map(f=>readFileSync(path.join(root,'src',f),'utf8')).join('')]);return p};
+const open=async()=>{const p=await br.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>{console.error(e);process.exit(1)});await p.goto(pathToFileURL(path.join(root,'src/video.html')).href+'#'+EP);await p.evaluate(([s,t,x])=>setup(s,t,x),[script,tm,['lib.js',...(EP[0]=='E'?['est.js']:[]),EP+'/scene.js'].map(f=>readFileSync(path.join(root,'src',f),'utf8')).join('')]);return p};
 const shot=async(p,t)=>Buffer.from(await p.evaluate(t=>{render(t);return document.getElementById('c').toDataURL('image/jpeg',.94).slice(23)},t),'base64');
 if(process.argv.includes('--sheet')){const p=await open(),at=e=>{const[,k,d='0']=e.match(/^([A-Za-z]\w*)?([+-]?[\d.]+)?$/),i=/^([SE])(\d+)$/.exec(k||'');return(i?tm[i[1]][i[2]]:k?tm[k]:0)+Number(d)};rmSync(b('sheet'),{recursive:true,force:true});mkdirSync(b('sheet'),{recursive:true});
  const ts=script.sheet.map(at);

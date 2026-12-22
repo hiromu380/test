@@ -1,12 +1,4 @@
 // No.011「アリが弱い」 体長5mm→1.7m で340倍。力は断面積（2乗）で約12万倍、体重は体積（3乗）で約3930万倍 → 50倍持てたアリが、体重の0.15倍しか支えられない
-// アリ。L: 体の長さ(px)、足もとが (x,y)、左向き。f: つぶれ具合 0〜1、ph: 歩く足
-function ant(x,y,L,o={}){const f=o.f||0,s=L/400;c.save();c.translate(x,y);c.scale(s,s);const by=mix(-150,-62,f);c.strokeStyle=INK;c.fillStyle='#5b3428';c.lineCap='round';c.lineJoin='round';c.lineWidth=17;
- [-70,0,70].forEach((q,i)=>{for(const e of[0,1]){const w=o.ph!=null?Math.sin(o.ph+i*2+e*3)*22:0,fx=q*1.5+(e?26:-26)+w+(q||(e?40:-40))*f*1.6;c.beginPath();c.moveTo(q*.4,by+10);c.lineTo(q*1.1+(e?22:-22)+q*f,by-mix(26,-10,f));c.lineTo(fx,-6);c.stroke()}});
- c.lineWidth=10;c.beginPath();c.ellipse(125,by-14+14*f,92,66,.15,0,7);c.fill();c.stroke();c.beginPath();c.ellipse(0,by,56,40,0,0,7);c.fill();c.stroke();const hy=by-24+44*f;
- c.lineWidth=12;c.beginPath();c.moveTo(-140,hy-44);c.lineTo(-172,hy-104+70*f);c.lineTo(-226,hy-92+80*f);c.moveTo(-108,hy-48);c.lineTo(-112,hy-116+70*f);c.lineTo(-160,hy-140+90*f);c.stroke();
- c.lineWidth=10;c.beginPath();c.arc(-118,hy,60,0,7);c.fill();c.stroke();c.fillStyle=WH;c.strokeStyle=INK;c.lineWidth=6;
- for(const e of[-152,-104]){c.beginPath();c.arc(e,hy-10,19,0,7);c.fill();c.stroke();if(f>.6){c.beginPath();c.moveTo(e-9,hy-19);c.lineTo(e+9,hy-1);c.moveTo(e+9,hy-19);c.lineTo(e-9,hy-1);c.stroke()}else{c.save();c.fillStyle=INK;c.beginPath();c.arc(e-4,hy-9,9,0,7);c.fill();c.restore()}}
- c.lineWidth=6;c.strokeStyle=WH;c.beginPath();if(f>.6)c.arc(-128,hy+38,13,Math.PI*1.1,Math.PI*1.9);else c.arc(-128,hy+20,15,.15*Math.PI,.85*Math.PI);c.stroke();c.restore()}
 function candy(x,y,s=1,r=0){at(x,y,s,()=>{c.fillStyle='#ff7ab0';c.strokeStyle=INK;c.lineWidth=6;c.lineJoin='round';for(const e of[-1,1]){c.beginPath();c.moveTo(e*30,0);c.lineTo(e*66,-26);c.lineTo(e*66,26);c.closePath();c.fill();c.stroke()}c.beginPath();c.arc(0,0,38,0,7);c.fill();c.stroke();c.strokeStyle=WH;c.lineWidth=8;c.beginPath();c.arc(0,0,20,.3,3.6);c.stroke()},r)}
 play(t=>{sky(200);cloud(200,560,.6,.85);cloud(880,640,.5,.85);grass();const gr=back(pr(t,TM.grow+.1,TM.grow+.55)),bk=eio(pr(t,TM.back+.15,TM.back+.6)),L=t<TM.back?mix(34,460,gr):mix(460,34,bk);
  const wob=t>=TM.fall+.15&&t<TM.fall+.85?Math.sin(t*50)*7:0,f=t<TM.fall+.15?0:t<TM.fall+.85?.25*pr(t,TM.fall+.15,TM.fall+.85):t<TM.back+.3?1:0,k=Math.max(shake(t,TM.grow+.3,.4,16),shake(t,TM.fall+.85,.45,22));

@@ -3,5 +3,5 @@
 <link rel="stylesheet" href="../node_modules/@fontsource/dela-gothic-one/400.css"><link rel="stylesheet" href="../node_modules/@fontsource/shippori-mincho/800.css">
 <style>html,body{margin:0}canvas{display:block}</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
 <script src="clerk.js"></script><script src="lib.js"></script>
-<script>document.write(`<script src="${location.hash.slice(1)}/scene.js"><\/script>`)</script>
+<script>if(location.hash[1]=='E')document.write('<script src="est.js"><\/script>');document.write(`<script src="${location.hash.slice(1)}/scene.js"><\/script>`)</script>
 </body></html>

@@ -1,0 +1,16 @@
+// No.015「静電気が痛い」 指先で痛みを感じる放電は、およそ3000ボルト以上とされる（目安）。原子は、原子核（＋）と電子（−）が電気の力で引き合ってできている
+function room(t,door){c.fillStyle='#f4dcb4';c.fillRect(0,206,W,FLR);c.fillStyle='rgba(200,140,80,.22)';for(let i=0;i<12;i++)c.fillRect(i*90+20,206,34,FLR);c.fillStyle='#c98b4a';c.fillRect(0,FLR,W,H);c.fillStyle=INK;c.fillRect(0,FLR-4,W,9);
+ box(730,560,290,640,10,'#6b4a2f',INK,10);if(door>0)fade(door,()=>{box(752,582,246,618,6,'#b98550',INK,8);box(785,630,180,210,8,'#c99a63',INK,6);box(785,900,180,230,8,'#c99a63',INK,6);c.fillStyle=YE;c.strokeStyle=INK;c.lineWidth=8;c.beginPath();c.arc(782,870,25,0,7);c.fill();c.stroke()})}
+function bolt(x0,y0,x1,y1,t,w=14){const p=[[x0,y0]];for(let i=1;i<6;i++)p.push([mix(x0,x1,i/6)+(hash(i+Math.floor(t*24)*7)-.5)*90,mix(y0,y1,i/6)+(hash(i+50+Math.floor(t*24)*7)-.5)*110]);p.push([x1,y1]);for(const[l,k]of[[w*2.2,INK],[w,YE]]){c.strokeStyle=k;c.lineWidth=l;c.lineJoin='round';c.lineCap='round';c.beginPath();p.forEach(q=>c.lineTo(...q));c.stroke()}}
+// 粒: 客とドアを点の集まりに置きかえる
+const dotsOf=[];for(let i=0;i<360;i++){const u=hash(i),v=hash(i+500),q=i%10;if(q<4){const a=u*6.283,r=Math.sqrt(v)*70;dotsOf.push([Math.cos(a)*r,-70+Math.sin(a)*r,'#ffc9a0'])}else if(q<8)dotsOf.push([-52+u*104,4+v*168,'#ffb703']);else{const e=u>.5?1:-1;dotsOf.push(q==8?[e*(24+v*6),170+v*80,INK]:[e*(48+v*26),48+v*62,INK])}}
+function atoms(t,t0,cx,cy,s,k){const u=pr(t,t0,t0+2.4);dotsOf.forEach((d,i)=>{const a=hash(i+77)*6.283,r=(60+430*hash(i+33))*out(u)*k,j=8*u;c.fillStyle=d[2];c.strokeStyle=INK;c.lineWidth=3;c.beginPath();c.arc(cl(cx+d[0]*s+Math.cos(a)*r+Math.sin(t*3+i)*j,20,1060),cl(cy+d[1]*s+Math.sin(a)*r*.8+Math.cos(t*2.6+i*2)*j,560,1185),10,0,7);c.fill();c.stroke()})}
+play(t=>{const stat=1-eio(pr(t,TM.off+.1,TM.off+.6)),el=1-eio(pr(t,TM.zero+.1,TM.zero+.6)),gone=t>=TM.zero+.65,dg=t>=TM.door+.9,zap=t>=S[2]+.75&&t<S[2]+1.35,x=560,y=FLR-272;
+ quake(t,zap?12:0,()=>{room(t,dg?1-pr(t,TM.door+.9,TM.door+1.1):1);
+  if(dg){const u=out(pr(t,TM.door+.9,TM.door+2.2));for(let i=0;i<150;i++){const a=hash(i+9)*6.283,r=u*330*hash(i+3);c.fillStyle=i%3?'#b98550':'#c99a63';c.strokeStyle=INK;c.lineWidth=3;c.beginPath();c.arc(cl(760+hash(i)*230+Math.cos(a)*r,20,1060),cl(600+hash(i+44)*590+Math.sin(a)*r*.6,560,1185),10,0,7);c.fill();c.stroke()}}
+  if(!gone){const m=zap?'wow':t<S[3]?'angry':t<S[4]?'wow':t<TM.off+.4?'flat':t<TM.zenbu?'ok':t<S[6]?'angry':t<S[7]?'flat':'ok',reach=t<S[3]&&t>=S[2]||t>=TM.off+.5&&t<TM.zenbu;
+   cust(x+(zap?Math.sin(t*90)*9:0),y,1.08,m,{arm:reach?1:0,up:t>=TM.zenbu&&t<S[6]||on(t,7)?.85:zap?1:0,talk:talk(t,'client')});if(zap)bolt(690,820,782,870,t,16)}
+  else{atoms(t,TM.zero+.65,x,y,1.08,1);const tk=talk(t,'client');if(t>=S[9]-.1)at(CX-90,760+Math.sin(t*2)*14,1.3,()=>{c.fillStyle=INK;for(const e of[-26,26]){c.beginPath();c.arc(e,Math.sin(t*3+e)*8,12,0,7);c.fill()}c.beginPath();c.ellipse(0,44,18,tk?24:5,0,0,7);c.fill()})}});
+ header();meter(t<S[8]?'静電気':'電気の力',t<S[8]?stat:el,Math.round((t<S[8]?stat:el)*100)+'%');
+ pop2(t,'バチッ！',S[2]+.72,S[3],300,680,130);if(t>=S[2]+1.4&&t<S[4])card('静電気','3000V以上',CX,488,620);pop2(t,'サラサラ…',TM.zero+.7,S[9],400,500,110,{col:WH});
+ clerkIn(t,150,1130);if(t>=S[2]&&t<S[3])foot('※痛みを感じる放電の目安です')},()=>[[TM.off+.7,S[5]],[TM.zero+.6,S[9]]]);

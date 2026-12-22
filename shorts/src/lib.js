@@ -8,7 +8,7 @@ const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),pr=(t,a,b)=>cl((t-a)/(b-a)),mix=
 const out=u=>1-(1-u)**3,back=u=>u<=0?0:1+2.7*(u-1)**3+1.7*(u-1)**2;
 const hash=i=>{const x=Math.sin(i*127.1+11.7)*43758.5453;return x-Math.floor(x)};
 window.setup=async(script,tm,src='')=>{M=script;L=script.lines;CR=Object.values(script.cast).map(v=>'VOICEVOX:'+v.name).join(' / ');({S,E,impact:IMP}=tm);T=tm.total;TM=tm;
- for(const[k,l,o]of[['n',0,0],['o',0,1],['ln',34,0],['lo',34,1]]){const i=new Image();i.src='data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1200" viewBox="-350 -250 700 600">${clerk(l,!!o)}</svg>`);await i.decode();IM[k]=i}
+ for(const[k,l,o]of[['n',0,0],['o',0,1],['ln',34,0],['lo',34,1]]){const i=new Image();i.src='data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1200" viewBox="-350 -250 700 600">${(window.CLERK||clerk)(l,!!o)}</svg>`);await i.decode();IM[k]=i}
  const all=src+JSON.stringify(script); // src: 画面に出る文字を含むソース（必要な字のフォントを読むため）
  await document.fonts.load('800 40px '+F,[...new Set(all)].join(''));const ch=[...new Set(all)].join('');await document.fonts.load('40px '+DG,ch);await document.fonts.load('800 40px '+SM,ch);await document.fonts.ready};
 function tx(s,x,y,z,col=WH,o={}){c.save();c.font=`${o.f==DG?400:800} ${z}px ${o.f||F}`;c.textAlign=o.al||'center';c.textBaseline='middle';c.lineJoin='round';
@@ -88,3 +88,31 @@ function globeF(x,y,r,rot,tilt=0,axis=false){c.save();c.translate(x,y);c.rotate(
 function snow(t,k){if(k<=0)return;c.save();c.fillStyle=WH;c.globalAlpha=k;for(let i=0;i<60;i++){const x=(hash(i)*W+Math.sin(t*1.3+i)*30+W)%W,y=(hash(i+50)*FLR+t*(90+90*hash(i+9)))%FLR;if(y<214)continue;c.beginPath();c.arc(x,y,5+7*hash(i+3),0,7);c.fill()}c.restore()}
 // 1話分の進行。scene: 本編を描く関数、quiet: 字幕を消す区間 [[開始,終了]]
 function play(scene,quiet=()=>[]){window.render=t=>{c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;const n=S.length-1;if(t<S[2])intro(t);else if(t<S[n-1])scene(t);else outro(t);if(!quiet().some(([a,b])=>t>=a&&t<b))sub(t)}}
+
+// ---- No.012 の動物（No.020 でも使う） ----
+function hen(x,y,s,t,run){at(x,y+(run?-Math.abs(Math.sin(t*18))*14:0),s,()=>{c.strokeStyle=INK;c.lineWidth=8;c.lineCap='round';c.lineJoin='round';const w=run?Math.sin(t*26)*22:0;c.strokeStyle='#e08a1e';c.lineWidth=11;c.beginPath();c.moveTo(-14,-52);c.lineTo(-18+w,0);c.lineTo(-38+w,0);c.moveTo(22,-52);c.lineTo(24-w,0);c.lineTo(4-w,0);c.stroke();c.strokeStyle=INK;c.lineWidth=8;
+ c.fillStyle=WH;c.beginPath();c.moveTo(-62,-190);c.quadraticCurveTo(-20,-120,40,-130);c.lineTo(104,-186);c.quadraticCurveTo(110,-60,30,-46);c.quadraticCurveTo(-60,-36,-84,-130);c.closePath();c.fill();c.stroke();c.beginPath();c.arc(-62,-186,40,0,7);c.fill();c.stroke();
+ c.fillStyle=RE;c.beginPath();for(const[a,b]of[[-84,-226],[-62,-236],[-40,-226]]){c.moveTo(a+14,b);c.arc(a,b,14,0,7)}c.fill();c.fillStyle='#ffb020';c.beginPath();c.moveTo(-98,-196);c.lineTo(-136,-182);c.lineTo(-98,-170);c.closePath();c.fill();c.stroke();c.fillStyle=INK;c.beginPath();c.arc(-72,-192,7,0,7);c.fill();c.beginPath();c.arc(30,-104,26,.2,2.8);c.stroke()})}
+// ティラノサウルス。左向き、足もとが (x,y)。j: 口の開き 0〜1
+function rexD(x,y,s,o={}){c.save();c.translate(x,y);c.scale(s,s);c.strokeStyle=INK;c.lineWidth=13;c.lineJoin='round';c.lineCap='round';const g='#6bbf59',d='#4f9e42',ph=o.ph,L=(q,cl,e)=>{const w=ph==null?0:Math.cos(ph+e)*80,h=ph==null?0:Math.max(0,Math.sin(ph+e))*70;c.fillStyle=cl;c.beginPath();c.moveTo(q-60,-250);c.lineTo(q+80,-250);c.lineTo(q+42+w,-110-h);c.lineTo(q+38+w,-h);c.lineTo(q-78+w,-h);c.lineTo(q-66+w,-32-h);c.lineTo(q-22+w,-46-h);c.closePath();c.fill();c.stroke()};
+ L(120,d,Math.PI);c.fillStyle=g;c.beginPath();c.moveTo(-120,-560);c.quadraticCurveTo(60,-520,190,-400);c.quadraticCurveTo(330,-330,470,-390);c.quadraticCurveTo(360,-200,170,-190);c.quadraticCurveTo(-40,-170,-110,-300);c.quadraticCurveTo(-150,-400,-190,-440);c.closePath();c.fill();c.stroke();
+ c.fillStyle='#d9efb8';c.beginPath();c.moveTo(-140,-400);c.quadraticCurveTo(-90,-220,60,-196);c.quadraticCurveTo(-30,-290,-60,-400);c.closePath();c.fill();L(20,g,0);
+ c.lineWidth=22;c.strokeStyle=INK;c.beginPath();c.moveTo(-100,-350);c.lineTo(-150,-330);c.lineTo(-168,-352);c.moveTo(-150,-330);c.lineTo(-172,-322);c.stroke();c.lineWidth=13;
+ c.save();c.translate(-120,-560);const j=o.j||0;c.save();c.rotate(-j*.42);c.fillStyle=g;c.beginPath();c.moveTo(40,34);c.lineTo(-230,54);c.lineTo(-222,92);c.lineTo(20,108);c.closePath();c.fill();c.stroke();c.fillStyle=WH;c.lineWidth=6;for(let i=0;i<5;i++){c.beginPath();c.moveTo(-210+i*38,52);c.lineTo(-191+i*38,28);c.lineTo(-172+i*38,50);c.closePath();c.fill();c.stroke()}c.restore();
+ c.lineWidth=13;c.fillStyle=g;c.beginPath();c.moveTo(60,60);c.lineTo(-252,36);c.quadraticCurveTo(-276,-50,-190,-74);c.lineTo(-90,-120);c.quadraticCurveTo(50,-130,76,-20);c.closePath();c.fill();c.stroke();c.fillStyle=WH;c.lineWidth=6;for(let i=0;i<6;i++){c.beginPath();c.moveTo(-234+i*40,38+i*3);c.lineTo(-214+i*40,68+i*3);c.lineTo(-196+i*40,41+i*3);c.closePath();c.fill();c.stroke()}
+ c.beginPath();c.arc(-70,-62,26,0,7);c.fill();c.lineWidth=8;c.stroke();c.fillStyle=INK;c.beginPath();c.arc(-70+(o.look??-8),-58,11,0,7);c.fill();c.lineWidth=12;c.beginPath();c.moveTo(-108,-100);c.lineTo(-40,-84);c.stroke();c.fillStyle=INK;c.beginPath();c.arc(-226,-28,8,0,7);c.fill();c.restore();c.restore()}
+// ---- No.011 のアリ（No.020 でも使う） ----
+// アリ。L: 体の長さ(px)、足もとが (x,y)、左向き。f: つぶれ具合 0〜1、ph: 歩く足
+function ant(x,y,L,o={}){const f=o.f||0,s=L/400;c.save();c.translate(x,y);c.scale(s,s);const by=mix(-150,-62,f);c.strokeStyle=INK;c.fillStyle='#5b3428';c.lineCap='round';c.lineJoin='round';c.lineWidth=17;
+ [-70,0,70].forEach((q,i)=>{for(const e of[0,1]){const w=o.ph!=null?Math.sin(o.ph+i*2+e*3)*22:0,fx=q*1.5+(e?26:-26)+w+(q||(e?40:-40))*f*1.6;c.beginPath();c.moveTo(q*.4,by+10);c.lineTo(q*1.1+(e?22:-22)+q*f,by-mix(26,-10,f));c.lineTo(fx,-6);c.stroke()}});
+ c.lineWidth=10;c.beginPath();c.ellipse(125,by-14+14*f,92,66,.15,0,7);c.fill();c.stroke();c.beginPath();c.ellipse(0,by,56,40,0,0,7);c.fill();c.stroke();const hy=by-24+44*f;
+ c.lineWidth=12;c.beginPath();c.moveTo(-140,hy-44);c.lineTo(-172,hy-104+70*f);c.lineTo(-226,hy-92+80*f);c.moveTo(-108,hy-48);c.lineTo(-112,hy-116+70*f);c.lineTo(-160,hy-140+90*f);c.stroke();
+ c.lineWidth=10;c.beginPath();c.arc(-118,hy,60,0,7);c.fill();c.stroke();c.fillStyle=WH;c.strokeStyle=INK;c.lineWidth=6;
+ for(const e of[-152,-104]){c.beginPath();c.arc(e,hy-10,19,0,7);c.fill();c.stroke();if(f>.6){c.beginPath();c.moveTo(e-9,hy-19);c.lineTo(e+9,hy-1);c.moveTo(e+9,hy-19);c.lineTo(e-9,hy-1);c.stroke()}else{c.save();c.fillStyle=INK;c.beginPath();c.arc(e-4,hy-9,9,0,7);c.fill();c.restore()}}
+ c.lineWidth=6;c.strokeStyle=WH;c.beginPath();if(f>.6)c.arc(-128,hy+38,13,Math.PI*1.1,Math.PI*1.9);else c.arc(-128,hy+20,15,.15*Math.PI,.85*Math.PI);c.stroke();c.restore()}
+// ---- No.013 以降の部品 ----
+// 画面ゆれ。k: 強さ
+function quake(t,k,f){c.save();if(k){c.translate(CX+Math.sin(t*95)*k,960+Math.cos(t*80)*k);c.scale(1.05,1.05);c.translate(-CX,-960)}f();c.restore()}
+function arrow(x0,y0,x1,y1,col=YE,w=12){const a=Math.atan2(y1-y0,x1-x0),h=w*2.6;c.save();c.strokeStyle=c.fillStyle=col;c.lineWidth=w;c.lineCap='round';c.beginPath();c.moveTo(x0,y0);c.lineTo(x1-Math.cos(a)*h,y1-Math.sin(a)*h);c.stroke();c.translate(x1,y1);c.rotate(a);c.beginPath();c.moveTo(0,0);c.lineTo(-h*1.5,-h*.8);c.lineTo(-h*1.5,h*.8);c.closePath();c.fill();c.restore()}
+function cloudG(x,y,s,col){c.fillStyle=col;c.beginPath();for(const[dx,dy,r]of[[-150,10,70],[-70,-40,95],[40,-55,110],[140,0,80],[0,30,90]]){c.moveTo(x+dx*s+r*s,y+dy*s);c.arc(x+dx*s,y+dy*s,r*s,0,7)}c.fill()}
+function house(x,y,s){at(x,y,s,()=>{box(-130,-190,260,190,6,'#fff3dc',INK,9);c.fillStyle='#d9534f';c.strokeStyle=INK;c.lineWidth=9;c.lineJoin='round';c.beginPath();c.moveTo(-170,-180);c.lineTo(0,-310);c.lineTo(170,-180);c.closePath();c.fill();c.stroke();box(-100,-150,80,70,6,'#9fd6ff',INK,8);box(30,-130,70,130,6,'#a5683a',INK,8)})}

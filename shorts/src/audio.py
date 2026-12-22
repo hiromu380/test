@@ -1,16 +1,19 @@
 """使い方: python src/audio.py 002
 台本 src/<回>/script.json と効果音 src/<回>/fx.py から build/<回>/audio.wav と timing.json を作る。
 音はすべて合成（外部音源なし）。声: VOICEVOX（配役は script.json の cast）。事前に VOICEVOX エンジンを http://127.0.0.1:50021 で起動しておく"""
-import io, json, os, sys, urllib.parse, urllib.request, wave
+import hashlib, io, json, os, sys, urllib.parse, urllib.request, wave
 import numpy as np
 HOST = os.environ.get("VOICEVOX_URL", "http://127.0.0.1:50021")
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SR = 48000
 EP = sys.argv[1]; os.makedirs(f"{ROOT}/build/{EP}", exist_ok=True)
 script = json.load(open(f"{ROOT}/src/{EP}/script.json", encoding="utf-8")); lines, cast = script["lines"], script["cast"]
-def post(path, body=b""):
+CACHE = f"{ROOT}/build/tts"; os.makedirs(CACHE, exist_ok=True)
+def post(path, body=b""):   # 同じ文は合成し直さない
+    f = f"{CACHE}/{hashlib.sha1(path.encode() + b'|' + body).hexdigest()}"
+    if os.path.exists(f): return open(f, "rb").read()
     r = urllib.request.Request(HOST + path, data=body, headers={"Content-Type": "application/json"})
-    return urllib.request.urlopen(r, timeout=60).read()
+    x = urllib.request.urlopen(r, timeout=60).read(); open(f, "wb").write(x); return x
 def tts(text, sp, o):
     """1区切りを合成。強さは区切りごとに v で決める（全体を同じ音量にそろえない）"""
     q = json.loads(post(f"/audio_query?speaker={sp}&text={urllib.parse.quote(text)}"))
@@ -49,12 +52,16 @@ def ring(at, d=.6):   # 電話の着信音
 def thud(at, g): q = tt(.9); add(fx, at, np.sin(2*np.pi*(45*q + 6*(1-np.exp(-q*14)))) * np.exp(-q*6), g); add(fx, at, noise(.5, 5) * np.exp(-tt(.5) * 12), g * .6)
 def click(at, g=.7): add(fx, at, noise(.08, 3) * np.exp(-tt(.08) * 40), g)
 def sweep(at, f0, f1, d, g): q = tt(d); add(fx, at, np.sin(2*np.pi*(f0*q + (f1-f0)*q*q/(2*d))) * np.minimum(1, (d-q)*12), g)
-ring(0.02); ring(S[-1] + .15, .55); ring(S[-1] + .95, .55); thud(marks.get("stamp", S[-2] + .1), 1.0)   # ハンコ。stamp の印があればその瞬間に押す
+def chin(at, g=.3): click(at, .3); add(fx, at + .03, ding(2093, .9), g); add(fx, at + .03, ding(2637, .9), g * .6)   # レジの「チーン」
+EST = EP.startswith("E")   # お見積り課（別シリーズ）は、着信音の代わりにレジの音・別の BGM
+if EST: chin(.05); chin(S[-1] + .15)
+else: ring(0.02); ring(S[-1] + .15, .55); ring(S[-1] + .95, .55)
+thud(marks.get("stamp", S[-2] + .1), 1.0)   # ハンコ。stamp の印があればその瞬間に押す
 cues, mutes = {}, []   # fx.py が効果音を足し、BGM を止める区間と映像用の合図を返す
 exec(open(f"{ROOT}/src/{EP}/fx.py", encoding="utf-8").read())
 # BGM: 控えめなベルのアルペジオ（112BPM）
 beat = 60 / 112 / 2
-chords = [(261.6, 329.6, 392, 523.3), (220, 261.6, 329.6, 440), (174.6, 261.6, 349.2, 440), (196, 246.9, 392, 493.9)]
+chords = [(293.7, 370, 440, 587.3), (246.9, 293.7, 370, 493.9), (196, 246.9, 392, 493.9), (220, 277.2, 440, 554.4)] if EST else [(261.6, 329.6, 392, 523.3), (220, 261.6, 329.6, 440), (174.6, 261.6, 349.2, 440), (196, 246.9, 392, 493.9)]
 for k in range(int(total / beat)):
     c = chords[(k // 8) % 4]; q = tt(.45)
     add(bgm, k * beat, np.sin(2*np.pi*c[[0, 2, 1, 3][k % 4]]*2*q) * np.exp(-q * 8), .5)
