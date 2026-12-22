@@ -55,13 +55,16 @@ def sweep(at, f0, f1, d, g): q = tt(d); add(fx, at, np.sin(2*np.pi*(f0*q + (f1-f
 def chin(at, g=.3): click(at, .3); add(fx, at + .03, ding(2093, .9), g); add(fx, at + .03, ding(2637, .9), g * .6)   # レジの「チーン」
 EST = EP.startswith("E")   # お見積り課（別シリーズ）は、着信音の代わりにレジの音・別の BGM
 if EST: chin(.05); chin(S[-1] + .15)
-else: ring(0.02); ring(S[-1] + .15, .55); ring(S[-1] + .95, .55)
+else:
+    ring(0.02)
+    if "greet" not in script: ring(S[-1] + .15, .55); ring(S[-1] + .95, .55)
 thud(marks.get("stamp", S[-2] + .1), 1.0)   # ハンコ。stamp の印があればその瞬間に押す
 cues, mutes = {}, []   # fx.py が効果音を足し、BGM を止める区間と映像用の合図を返す
 exec(open(f"{ROOT}/src/{EP}/fx.py", encoding="utf-8").read())
 # BGM: 控えめなベルのアルペジオ（112BPM）
 beat = 60 / 112 / 2
 chords = [(293.7, 370, 440, 587.3), (246.9, 293.7, 370, 493.9), (196, 246.9, 392, 493.9), (220, 277.2, 440, 554.4)] if EST else [(261.6, 329.6, 392, 523.3), (220, 261.6, 329.6, 440), (174.6, 261.6, 349.2, 440), (196, 246.9, 392, 493.9)]
+chords = globals().get("CH", chords)   # 季節の特別編は fx.py で和音を差し替える
 for k in range(int(total / beat)):
     c = chords[(k // 8) % 4]; q = tt(.45)
     add(bgm, k * beat, np.sin(2*np.pi*c[[0, 2, 1, 3][k % 4]]*2*q) * np.exp(-q * 8), .5)

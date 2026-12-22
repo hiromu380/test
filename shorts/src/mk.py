@@ -234,14 +234,48 @@ EP["E01"] = dict(title="月まで歩きたい", q=["月まで", "歩きたい"],
  K(["……ねえ", "[帰りは？]"], ("……ねえ。", "q", dict(gap=.4)), ("これ、帰りは？", "q", dict(i=1.5, end="hush", gap=1.0))),
  C([], ("別料金です。", "f", dict(s=.95, v=1, mark="stamp", gap=1.2)), lead=.12)],
  sheet="S2+.8 go+.4 S3+1 walk+.8 yr+.8 S4+.5 S5+1.5 oni+1.5 yado+1.8 subt+1.5 S7+.4 ok+.3 S8+1.8 cliff+.8 S9+1.5 road+.8 print+.8 print+1.9 total2+1 S11+1 S12+1 S13+1.2")
+# ---- 季節の特別編（番号は日付）。greet: 最後の枠に出すあいさつ [小さい字, 大きい字, 声] ----
+EP["1224"] = dict(title="サンタに会えない", q=["サンタに", "会えない"], stamp="配達済み", greet=["クリスマスのお客様へ", "メリークリスマス", "メリー、クリスマス。"], lines=[
+ ask(["サンタに 会えない！", "[起きて待ってるのに！]"], ("サンタに、会えないんだけど！", "k", {}), ("起きて、待ってるのに！",)),
+ C(["では [このまま]", "待ってみましょう"], ("では。このまま、待ってみましょう。", "d", dict(end="wait", gap=1.9))),
+ C(["[いま 来ました]"], ("いま、来ました。", "d", dict(gap=.55))),
+ K(["[え！？ どこ！？]"], ("えっ！？どこ！？", "k", dict(gap=.35))),
+ C(["子どものいる家は", "世界に [約8億軒]"], ("子どものいる家は。世界に、およそ8億軒。", "c", dict(gap=.3)), ("夜は、時差を使っても、31時間です。", "c", dict(mark="h31", gap=.4)), then=[["h31", ["夜は 時差を使っても", "[31時間]です"]]]),
+ C(["1軒に 使えるのは"], ("1軒に、使えるのは。", "c", dict(gap=.3)), ("0.00014秒です。", "d", dict(mark="sec", gap=.6)), then=[["sec", ["[0.00014秒]です"]]]),
+ K(["[はやっ！]"], ("はやっ！", "k", dict(gap=.35))),
+ C(["まばたき1回で", "[約700軒] まわります"], ("まばたき1回で、およそ700軒、まわります。", "c", dict(gap=.6))),
+ K(["じゃあ うちだけ", "[1分いて！]"], ("じゃあ、うちだけ、1分いて！", "k", dict(end="come", gap=2.2))),
+ K(["……あ どうも"], ("……あ、どうも。", "q", dict(gap=.7))),
+ C(["なお この1分で"], ("なお。この1分で。", "d", dict(gap=.35)), ("およそ43万軒が、朝になります。", "d", dict(mark="man43", end="mob", gap=1.6, k="オヨソ'/ヨ'ンジュウ/サンマン'ケンガ、ア'サニ/ナリマ'_ス")), then=[["man43", ["[約43万軒]が", "朝になります"]]]),
+ K(["ごめん！ 行って！", "[はやく行ってー！]"], ("ごめん！行って！", "k", dict(gap=.2)), ("はやく、行ってー！", "k", dict(end="go", gap=1.45))),
+ K(["……あ"], ("……あ。", "q", dict(gap=.55)), ("プレゼント、もらってなーい！", "k", dict(mark="pre", end="hush", gap=.95)), then=[["pre", ["プレゼント", "[もらってなーい！]"]]]),
+ end("配達済みです。", ("はい。", "d", dict(gap=.4)))],
+ sheet="S2+1 wait+.5 wait+1.12 S3+.5 S4+.4 S5+1.6 h31+1.2 sec+1 S8+.6 S8+1.6 S9+.8 come+.5 come+1.6 S10+.5 man43+.8 mob+.7 S12+.8 go+.14 go+1.2 pre+.9 stamp+.5 S15+.6")
+EP["0101"] = dict(title="初日の出が遅い", q=["初日の出が", "遅い"], stamp="定刻どおり", greet=["あけましておめでとうございます", "本年も だいたい仕様です", "本年も、だいたい、仕様です。"], lines=[
+ ask(["初日の出が 遅い！", "[いますぐ見せて！]"], ("初日の出が、遅いんだけど！", "k", {}), ("いますぐ、見せて！",)),
+ C(["では いま", "[日の出の場所]へ"], ("では。いま、日の出の場所へ。", "d", dict(end="warp", gap=1.5))),
+ K(["[初日の出だー！]"], ("わあー！初日の出だー！", "k", dict(gap=1.1))),
+ C(["[ロサンゼルス]です"], ("ロサンゼルスです。", "d", dict(gap=.45)), ("現地は、まだ、12月31日です。", "d", dict(mark="dec", gap=.7)), then=[["dec", ["現地は", "[まだ 12月31日]です"]]]),
+ K(["[去年じゃん！]"], ("去年じゃん！", "k", dict(gap=.35)), ("にほんで、見たいの！", "k", dict(mark="jp", gap=.4)), then=[["jp", ["[日本で] 見たいの！"]]]),
+ C(["では 日本から", "[真上]に 上がります"], ("では。にほんから、真上に、上がります。", "d", dict(end="up", gap=2.3))),
+ C(["高さ [約2万2000km]"], ("高さ、およそ、2万2千キロ。", "c", dict(gap=.3)), ("ここなら、もう、太陽が見えます。", "c", dict(mark="see", gap=.5)), then=[["see", ["ここなら もう", "[太陽が 見えます]"]]]),
+ K(["[見えたー！]"], ("見えたー！", "k", dict(gap=.9)), ("……どうやって、帰るの？", "q", dict(mark="how", i=1.4, gap=.4)), then=[["how", ["……[どうやって帰るの？]"]]]),
+ C(["[落ちます]"], ("落ちます。", "d", dict(end="fall", gap=1.6))),
+ C(["着くのは [約2時間後]です"], ("着くのは、およそ、2時間後です。", "c", dict(end="land", gap=1.6))),
+ K(["……まだ", "[真っ暗なんだけど！]"], ("……まだ、真っ暗なんだけど！", "k", dict(gap=.4))),
+ C(["[夜中の2時]ですので"], ("夜中の、2時ですので。", "d", dict(gap=.55))),
+ K(["うちの 初日の出は", "[いつなのー！？]"], ("うちの、初日の出は、いつなのー！？", "k", dict(end="hush", gap=.95))),
+ end("定刻どおりです。", ("東京は、6時50分。", "d", dict(gap=.5)))],
+ sheet="S2+1 warp+.4 warp+1.1 S3+.8 S4+.6 dec+1 S5+.5 S6+1.2 up+.4 up+1.3 up+2 S7+1 see+1 S8+.5 how+.8 S9+.4 fall+.6 fall+1.5 S10+1 land+.3 S11+.8 S12+.6 S13+1 stamp+.5 S15+.6")
 NEXT = {"004": "冬が寒い", **{f"{int(k)-1:03d}": e["title"] for k, e in EP.items() if k.isdigit()}, "020": "風が見えない"}
 cast = json.load(open(f"{ROOT}/src/003/script.json", encoding="utf-8"))["cast"]
 if __name__ == "__main__":
     for ep, e in EP.items():
         if not e["lines"]: continue
         out = []
-        for who, sub, voice, x in [e.get("open", HI), *e["lines"], ("", [], [], {})]:
+        last = ("clerk", [], [(e["greet"][2], "d", dict(gap=1.3))], dict(lead=.35)) if "greet" in e else ("", [], [], {})
+        for who, sub, voice, x in [e.get("open", HI), *e["lines"], last]:
             out.append(json.dumps(dict(speaker=who, sub=sub, **x, voice=[[t, {**T[k], **o}] for t, k, o in voice]), ensure_ascii=False))
-        d = dict(no=ep, title=e["title"], q=e["q"], stamp=e["stamp"], next=e.get("next") or [f"{int(ep)+1:03d}", NEXT[ep]], cast=cast if ep.isdigit() else {**cast, "clerk": {"id": 16, "name": "九州そら"}}, sheet=[".1", "beat1+.6", *e["sheet"].split(), "stamp+.5", "total-.3"])
+        d = dict(no=ep, title=e["title"], q=e["q"], stamp=e["stamp"], **(dict(greet=e["greet"][:2]) if "greet" in e else dict(next=e.get("next") or [f"{int(ep)+1:03d}", NEXT[ep]])), cast=cast if ep.isdigit() else {**cast, "clerk": {"id": 16, "name": "九州そら"}}, sheet=[".1", "beat1+.6", *e["sheet"].split(), *([] if "greet" in e else ["stamp+.5"]), "total-.3"])
         os.makedirs(f"{ROOT}/src/{ep}", exist_ok=True)
         open(f"{ROOT}/src/{ep}/script.json", "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False)[:-1] + ',\n"lines":[\n' + ",\n".join(out) + "\n]}\n")
