@@ -78,8 +78,8 @@ for k in range(11):at=e('j3')+.35+k*.4;paper(at,.3);pen(at+.1,.22);tap(at+.12,.2
 cues['pg']=e('j3')+.35;cut_('j4');boom(s('j4')-.12,.4);bgm(e('j4')-.3,music.tag(b+'j1'),.8)
 # 8
 cut_('k1');bgm(s('k1')+.1,music.stroll(b+'k0',4,2),.5,cut=v('k2')-.1,fade=.05);surf(s('k1')+.3,s('k7'),.13);bgm(e('k4')+.4,tu.halo(b+'k1',4),.9,cut=v('k7')-.1,fade=.8,fin=.8);crow(e('k4')+.9,.1,-.4);crow(e('k6')+.7,.1,.4)
-cut_('k7');cut_('k8');bgm(v('k9')-.2,music.dread(b+'k2',v('k10')-v('k9')+.6),.9,cut=v('k10')-.1,fade=.2);cut_('k9');cut_('k10');cut_('k11');wind(e('k11')+.2,s('k12'),.1);cut_('k12');boom(s('k12')+.02,.7);cut_('k13');thud(m['stamp']-.3,1.2);cues['stampT']=m['stamp']-.3
-cut_('k14',.4);pen(s('k14')+.6,2.4,.12);surf(s('k14'),s('fin'),.13);bgm(s('k14')+.3,tu.waltz(b+'k3',8),.7,cut=v('k15')-.1,fade=.6,fin=.5);cut_('k15');whoosh(e('k15')-.4,1.4,.5,.4);cut_('fin',.5);bgm(s('fin')+.1,tu.evening(b+'k4',1,1),1.0);surf(s('fin'),s('fin')+12.6,.13);crow(s('fin')+10.6,.14,.3);crow(s('fin')+11.3,.12,.3)
+cut_('k7');cut_('k8');bgm(v('k9')-.2,music.dread(b+'k2',v('k10')-v('k9')+.6),.9,cut=v('k10')-.1,fade=.2);cut_('k9');cut_('k10');cut_('k11');wind(e('k11')+.2,s('k12'),.1);cut_('k12');boom(s('k12')+.02,.7);cut_('k13');thud(m['stamp']-.62,1.1);cues['stampT']=m['stamp']-.62
+cut_('k14',.4);surf(s('k14'),s('fin'),.14);crow(s('k14')+1.,.1,-.4);cut_('fin',.5);bgm(s('fin')+.1,tu.evening(b+'k4',1,1),1.0);surf(s('fin'),s('fin')+11.6,.13);tick(s('fin')+1.6,s('fin')+7.6,.10);crow(s('fin')+9.4,.14,.3);crow(s('fin')+10.1,.12,.3)
 def dip(a,z,g):
     A,Z_=int((v(a)-.15)*SR),int((e(z)+.15)*SR);k=int(.15*SR);w=np.full(Z_-A,g);w[:k]=np.linspace(1,g,k);w[-k:]=np.linspace(g,1,k);bg[A:Z_]*=w[:,None]
 for k in range(1,6):

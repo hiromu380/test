@@ -23,7 +23,7 @@ def wide(im,w,h):
     return c
 def clean(im):   # 切り抜きの細かいくずを消す
     A=im.split()[3];q=A.filter(ImageFilter.MinFilter(9)).filter(ImageFilter.MaxFilter(13));im.putalpha(ImageChops.multiply(A,q.point(lambda v:255 if v>20 else 0)));return im.crop(im.getbbox())
-for n,o,w,why in [('train5','trainF',900,'新幹線'),('bike12','bike',620,'自転車'),('camel1','camel',640,'ラクダ'),('camel3','camelF',620,'ラクダ'),('owl12','owl',430,'フクロウ'),('hen13','hen',460,'ニワトリ'),('bear11','bear',560,'シロクマ'),('clock20','clock',300,'目覚まし時計'),('fan5','fan',400,'扇風機'),('tangerine13','mikan',330,'みかん'),('food0','ramen',420,'ラーメン'),('food2','burger',330,'ハンバーガー'),('food5','dish',420,'料理'),('cactus14','cactus',300,'サボテン')]:
+for n,o,w,why in [('train5','trainF',900,'新幹線'),('camel1','camel',640,'ラクダ'),('camel3','camelF',620,'ラクダ'),('owl12','owl',430,'フクロウ'),('hen13','hen',460,'ニワトリ'),('bear11','bear',560,'シロクマ'),('clock20','clock',300,'目覚まし時計'),('fan5','fan',400,'扇風機'),('tangerine13','mikan',330,'みかん'),('food0','ramen',420,'ラーメン'),('food2','burger',330,'ハンバーガー'),('food5','dish',420,'料理'),('cactus14','cactus',300,'サボテン')]:
     photo(n,why);im=Image.open(f'{M}cut/{n}.png').convert('RGBA');im=im if o in('bike','fan') else clean(im);save(border(im.resize((w,round(im.height*w/im.width)),L)),o)
 # 新幹線の横顔。柵より上を切り出し、会社のマークと番号は消す
 t=photo('train18','新幹線');a=np.asarray(t).copy()
