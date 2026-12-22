@@ -64,7 +64,9 @@ def bgm(at,x,g=1.,cut=None,fade=.25,fin=0.):   # cut で止める
     x=x.copy();n=len(x)
     if fin:k=min(n,int(fin*SR));x[:k]*=np.linspace(0,1,k)[:,None]
     if cut is not None:
-        c=int((cut-at)*SR);k=max(1,int(fade*SR))
+        c=int((cut-at)*SR)
+        if c<SR//5:print('曲が短すぎる',round(at,1),round(cut,1));return
+        k=max(1,int(fade*SR))
         if c<n:x=x[:c].copy();k=min(k,len(x));x[-k:]*=np.linspace(1,0,k)[:,None]
     add(bg,at,x,g)
 cues={};exec(open(f'{R}/src/{EP}/sound.py').read())

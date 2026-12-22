@@ -42,9 +42,9 @@ def bubble(a,b):
 def pull(kv,mk,hitk,nm,g):   # せーので引く
     a=v(kv);go=m[mk]+.45;hit=s(hitk)+.3;cues[mk+'go']=go;cues[mk+'hit']=hit
     n=(hit-a+.6)*138/60;bgm(a-.6,music.heist(b+nm,n,(go-a+.6)*138/60),.72,cut=None);creak(go,hit-go-.2,.4);whoosh(go,1.2,.5);whoosh(go+1.,1.4,.7,.3);boom(go,.7);boom(hit,1.1);return hit
-bgm(s('flood')+.1,music.tag(b+'n0'),.6);cut_('flood',.6);surf(s('flood'),s('q1'),.24)
+bgm(s('flood')+.1,music.tag(b+'n0'),.6);cut_('flood',.6);surf(s('flood'),s('ec2'),.24)
 bgm(v('f1')-.1,music.shanty(b+'n1',24),.5,cut=m['b3b']-.05,fade=.1)
-creak(v('f6')+1.0,1.2,.2);tap(e('f6')+.5,.6,90);cut_('b1');tap(v('b1')-1.2,.6,100);creak(s('b1')+.3,1.4,.18)
+creak(v('f6')+1.0,1.2,.2);tap(e('f6')+.5,.6,90);cut_('b1');creak(s('b1')+.3,1.4,.18)
 cut_('q1');cut_('q2');h2=pull('q2','pull2','q3','n2',1);bgm(h2,music.reveal(b+'n3'),1.0,cut=s('q6'),fade=1.);surf(s('q3'),s('q7'),.2);cut_('q3')
 bgm(s('q6')-.1,music.stroll(b+'n4',8,3),.5,cut=v('q10')-.1,fade=.15);paper(s('q6'),.3);cut_('q7');pen(v('q7')+.3,1.2);pen(v('q9'),.6);cut_('q10')
 surf(s('q10'),v('d1'),.2);x=nz(3.,200,2600);q=tt(3.);add(fx,v('d1')+.3,x*np.sin(np.pi*q/3.)**2,.34,-.3);bgm(v('d1'),music.dread(b+'n5',e('d1')-v('d1')+1.5),1.0,cut=s('e1'),fade=.3)
@@ -57,22 +57,22 @@ shutter(e('r3')+.45);cues['shot3']=e('r3')+.45;cut_('p1');tap(e('p1')+.05,.7,120
 cut_('s1');bgm(s('s1')+.2,music.night(b+'n9'),.8,cut=v('s5')-.05,fade=.5);cut_('s2');pen(v('s2')+.2,.9);tap(m['put']-.28,.7,190,.4);add(fx,m['put']-.2,(lambda q:np.sin(2*np.pi*1568*q)*np.exp(-q*5))(tt(1.)),.12,.4)
 cut_('s6');surf(s('s6')-.3,s('s6')+1.5,.16);bgm(v('s7')-.4,music.still(b+'na'),.9,cut=v('g1')-.2,fade=.8,fin=1.2);cut_('s8')
 cut_('g1');bgm(v('g1')+.6,music.office(b+'nb',12),.45,cut=v('g6')-.12,fade=.05);whoosh(v('g4')-.1,.5,.4,.3);cut_('h1');bgm(s('h1')+.1,music.still(b+'nc'),.8,cut=v('s12')-.1,fade=.4,fin=.6)
-bgm(v('s12'),music.tag(b+'nd'),.9,cut=v('s13')-.05,fade=.05);whoosh(e('s14')+.3,1.3,.4);bubble(e('s14')+.8,s('s15')+.2);bgm(e('s14')+.5,music.deep(b+'ne'),1.1,cut=s('s15')+.4,fade=.5)
+bgm(v('s12'),music.tag(b+'nd'),.9,cut=v('s13')-.05,fade=.05);whoosh(e('s14')+.3,1.3,.4);bubble(e('s14')+.8,s('s15')+.2);surf(e('s14')+2.,s('s15')+.3,.07);bgm(e('s14')+.5,music.deep(b+'ne'),1.1,cut=s('s15')+.4,fade=.5)
 shutter(e('s16')+.45);cues['shot4']=e('s16')+.45;cut_('s17');bgm(m[f"v{ID['s17']}"]+.9,music.reveal(b+'nf'),1.05,cut=nx('end1')-.02,fade=.03)
 cut_('end1');cues['done']=v('end1')-.35;thud=lambda at,g=1.:(boom(at,g),tap(at,g,120));thud(cues['done'],1.)
 for k in range(2):ring(s('c1')+.05+k*.85)
 for k in range(6):ring(s('c1')+.5+k*.33+rnd.uniform(0,.1))
 tap(v('c1')-.1,.6,220,-.2);bgm(v('c1'),music.office(b+'ng',12),.55,cut=s('c4')-.03,fade=.04)
 for k in('c2','c3','c3b'):cut_(k,.5);tap(s(k)+.12,.5,220)
-bubble(s('c3b'),nx('c3b'));cut_('c4');cut_('c4b');tap(s('c4b')+.12,.5,220);cut_('c5');bgm(v('c7')-.1,music.stroll(b+'nh',4),.45,cut=s('x1')-.1,fade=.3);cut_('c7');cut_('c9')
+bubble(s('c3b'),nx('c3b'));cut_('c4');cut_('c4b');tap(s('c4b')+.12,.5,220);cut_('c5');bgm(v('c7')-.1,music.stroll(b+'nh',4),.45,cut=s('ec4')-.05,fade=.1);cut_('c7');cut_('c9')
 cut_('x1');h3=pull('x3','pull3','w1','ni',1);cut_('w1');bgm(h3,music.west(b+'nj'),1.05,cut=v('w6')-.3,fade=.5);surf(s('w1'),s('w6'),.3);cut_('w4');cut_('w5');cut_('w5b');bubble(s('w5b'),nx('w5b'));cut_('w6')
 surf(s('w6'),s('m1'),.45);whoosh(s('w8')+.2,1.5,.7);whoosh(s('w8')+1.4,1.3,.7,.4);bgm(e('w7')+.3,music.dread(b+'nk',s('m1')-e('w7')-.2),1.1,cut=s('m1')-.35,fade=.05)
 crack(s('m1')-.3,.9);bgm(s('m2'),music.dread(b+'nl',s('brk')-s('m2')+.4),1.1,cut=s('brk')+.35,fade=.05);cut_('m2');creak(m['m4b'],1.4,.35);crack(e('m3')+.1,.6);crack(m['m4b']+.6,.8);cut_('m5');creak(v('m5'),1.2,.2)
-bk=s('brk')+1.25;cues['brkT']=bk
+bk=s('brk')+2.1;cues['brkT']=bk
 for k in range(3):crack(s('brk')+.4+k*.25,.9)
 boom(bk,1.5);boom(bk+.35,1.1);add(fx,bk,nz(3.5,30,900)*np.exp(-tt(3.5)*1.3),.9);bgm(bk+.5,music.lament(b+'nm'),1.0,cut=v('k2')-.2,fade=.8,fin=.3)
 cut_('k1',.3);bgm(v('k2')-.1,music.stroll(b+'nn',8,2),.45,cut=v('k6')-.05,fade=.1)
-for k in range(16):q=tt(.5);add(fx,s('k2')+k*.62+rnd.uniform(0,.3),nz(.5,1500,7000)*np.exp(-q*9),.16,rnd.uniform(-.8,.8))
+for k in range(24):q=tt(.5);add(fx,s('k2')+k*.44+rnd.uniform(0,.3),nz(.5,1500,7000)*np.exp(-q*9),.16,rnd.uniform(-.8,.8))
 cut_('k7');cut_('z1',.3);surf(s('z1'),s('z10'),.16);bgm(s('z1')+.3,music.night(b+'no'),.95,cut=v('z2')-.15,fade=.5,fin=1.)
 bgm(v('z5')-.3,music.still(b+'np'),.75,cut=v('z8')-.1,fade=.3,fin=.5);cut_('z10');thud(m['stamp']-.05,1.2)
 cut_('z11',.4);shutter(s('z11')+.5);cut_('y1');cut_('y3');cut_('y4');paper(s('z11')+1.2,.4);[(tap(s('z11')+2.+k*.95,.55,170,(k-2)*.2),paper(s('z11')+1.85+k*.95,.2)) for k in range(5)];bgm(s('z11')+.9,music.night(b+'nq'),.95,cut=s('z12')+.1,fade=.4,fin=.5);cut_('z12',.35);cut_('fin',.5);bgm(s('fin')+.15,music.finale(b+'nr'),.95);surf(s('fin'),s('fin')+12.4,.14);ring(s('fin')+9.4);ring(s('fin')+10.25)
@@ -82,3 +82,11 @@ def dip(a,z,g):   # 声のあいだだけ曲を下げる
 dip('q4','q5',.5);dip('s12','s12',.75);dip('end1','end1',.42);dip('w2','w3',.3)
 # 完全な無音にしない: 間のところに、かすかな波
 surf(e('r3')+.5,v('p1')+.3,.09);surf(s('s6')+.6,v('s7')+.4,.10);surf(e('s16')+.6,v('s17')+.4,.09);surf(e('z11')+.2,v('z12')+.3,.10)
+
+# アイキャッチ「保留中」
+for n in range(1,6):
+    a=s(f'ec{n}');bgm(a+.12,music.hold(b+f'h{n}',n),.95,cut=nx(f'ec{n}')+.35,fade=.3);paper(a-.06,.5)
+    for k in range(3):tap(a+.12+k*.2,.45,150+k*40,-.3)
+    tap(a+.95,.4,120,.2)
+whoosh(v('b1')-3.4,1.,.35,.3);tap(v('b1')-1.5,.7,70,.4);add(fx,v('b1')-1.5,nz(1.2,300,5000)*np.exp(-tt(1.2)*4),.4,.3)     # クジラの尾
+dip('c3','c3',.75);dip('w4','w5',.7)
