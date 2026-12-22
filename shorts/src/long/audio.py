@@ -40,10 +40,10 @@ nz=lambda d,a,b:(lambda x:x/np.abs(x).max())(bp(rnd.standard_normal(int(d*SR)),a
 PAN={'clerk':-.12,'client':.12,'field':.3,'capy':-.3,'peng':.3,'crab':0}
 ir=nz(.9,200,5000)*np.exp(-tt(.9)*7)
 for a,x,w in V:
-    if w in('capy','peng','crab'):x=np.tanh(bp(x,300,3400)*1.8)*.62     # 電話の音
+    if w not in('clerk','client','field') and not any(abs(M[f'v{ID[k]}']-a)<.01 for k in getattr(Z,'DIRECT',())):x=np.tanh(bp(x,300,3400)*1.8)*.62     # 電話の音
     if w=='field':x=np.tanh(bp(x,350,3200)*2.6)*.55     # 現場は無線の音
-    add(vo,a,x,1,PAN[w])
-    r=np.fft.irfft(np.fft.rfft(x,len(x)+len(ir))*np.fft.rfft(ir,len(x)+len(ir)));add(vo,a+.012,r,.012,-PAN[w])
+    pan=PAN.get(w,{'owl':-.3,'hen':.25,'camel':-.2,'bear':.2}.get(w,0));add(vo,a,x,1,pan)
+    r=np.fft.irfft(np.fft.rfft(x,len(x)+len(ir))*np.fft.rfft(ir,len(x)+len(ir)));add(vo,a+.012,r,.012,-pan)
 # --- 効果音の部品（すべて自作） ---
 def paper(at,g=.3,pan=0):    # 紙がこすれる音
     d=.26;x=nz(d,1500,9000)*(rnd.random(int(d*SR))**3)*np.sin(np.pi*tt(d)/d)**.6;add(fx,at,x,g,pan);add(fx,at+d*.7,nz(.05,300,2500)*np.exp(-tt(.05)*70),g*1.2,pan)
