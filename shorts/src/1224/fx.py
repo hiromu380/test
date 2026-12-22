@@ -12,7 +12,8 @@ for k in range(3): click(marks["come"] + 1.0 + k * .6, .16)
 for k in range(9): click(marks["mob"] + .05 + k * .1, .35)
 whoosh(marks["go"] + .05, .7)
 for k in range(4): bell(marks["go"] + .1 + k * .12)
-add(fx, marks["go"] + .95, ding(1568), .16)
+whoosh(marks["hush"] + .42, .7); thud(marks["hush"] + .52, .5); add(fx, marks["hush"] + .75, ding(1568), .2)
+for k in range(3): bell(marks["hush"] + .5 + k * .12)
 for k in range(4): bell(S[-1] + .1 + k * .27, .14)
 _b = 60 / 112                                                                                     # BGM に鈴を重ねる
 for k in range(int(total / _b)):

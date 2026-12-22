@@ -24,18 +24,18 @@ function room(t){c.fillStyle='#f6d9b0';c.fillRect(-60,0,W+120,H);c.fillStyle='rg
  c.fillStyle='#b5713c';c.fillRect(-60,FLR,W+120,H);c.fillStyle='#8f5528';c.fillRect(-60,FLR,W+120,20);tree(900,FLR+24,t)}
 function zip(x0,y0,x1,y1,k){fade(1-k,()=>{for(const[d,w,col]of[[-34,26,'#e0322f'],[0,60,'#ff6a55'],[34,20,WH]]){c.strokeStyle=col;c.lineWidth=w;c.lineCap='round';c.beginPath();c.moveTo(x0,y0+d);c.lineTo(x1,y1+d);c.stroke()}})}
 const CXX=590;
-play(t=>{if(t<S[5]||t>=S[9]){const come=TM.come+.12,ld=TM.come+.32;
-  quake(t,Math.max(shake(t,ld,.35,22),shake(t,TM.go+.06,.3,14)),()=>{room(t);
+play(t=>{if(t<S[5]||t>=S[9]){const come=TM.come+.12,bk=TM.hush+.45,ld=TM.come+.32;
+  quake(t,Math.max(shake(t,ld,.35,22),shake(t,TM.go+.06,.3,14),shake(t,bk,.3,14)),()=>{room(t);
    const z=TM.wait+1.05;if(t>=z&&t<z+.16)zip(-80,900,1160,760,pr(t,z+.07,z+.16));
-   const here=t>=come&&t<TM.go+.05;if(t>=TM.go+.7)gift(320,FLR+50,1.35*back(pr(t,TM.go+.7,TM.go+.95)));
+   const here=t>=come&&t<TM.go+.05;
    let m='flat',up=0,x=t>=S[9]?650:CXX,bow=0,arm=0;if(t<TM.wait)m='angry';else if(t<S[3])m='flat';else if(t<S[5])m=t>=S[4]?'wow':'flat';
-   else if(t<TM.come){m='angry';up=.7+.2*Math.sin(t*14)}else if(t<S[11])m=t<ld?'flat':t<ld+.6?'wow':'flat';else if(t<S[12])m=t>=TM.mob?'wow':'flat';else if(t<TM.go){m='wow';up=.75+.25*Math.sin(t*20)}else if(t<TM.pre)m='flat';else{m='angry';up=.75+.2*Math.sin(t*16)}
+   else if(t<TM.come){m='angry';up=.7+.2*Math.sin(t*14)}else if(t<S[11])m=t<ld?'flat':t<ld+.6?'wow':'flat';else if(t<S[12])m=t>=TM.mob?'wow':'flat';else if(t<TM.go){m='wow';up=.75+.25*Math.sin(t*20)}else if(t<TM.pre)m='flat';else if(t<bk){m='angry';up=.75+.2*Math.sin(t*16)}else m=t<bk+.75?'wow':'ok';
    cust(x+(on(t,4)?Math.sin(t*16)*26:0),FLR-250,1,m,{up,talk:talk(t,'client')});
    if(here){const u=pr(t,come,ld),y=mix(-200,FLR-250,u*u);santa(300,y,1.04,{bow:t>=TM.come+1.25&&t<TM.come+1.75||on(t,10)&&t>=E[10]-.65})}
-   if(t>=TM.go+.03&&t<TM.go+.26)zip(300,1050,-120,460,pr(t,TM.go+.1,TM.go+.26))});
+   if(t>=TM.go+.03&&t<TM.go+.26)zip(300,1050,-120,460,pr(t,TM.go+.1,TM.go+.26));if(t>=bk+.05)gift(330,FLR+50,1.35*back(pr(t,bk+.05,bk+.3)));if(t>=bk&&t<bk+.24)zip(-120,460,330,1080,pr(t,bk+.08,bk+.24))});
   header();
   if(t>=ld+.25&&t<TM.go)card('滞在時間','残り '+Math.max(0,60-Math.floor((t-ld)*1))+'秒',CX,318,600);
-  pop2(t,'シュッ',z0(),z0()+.75,300,760,120,{col:RE});pop2(t,'ドサッ',ld,ld+.8,300,800,110,{col:YE});pop2(t,'おそーい！',TM.mob+.35,S[12],CX,470,120,{col:RE});pop2(t,'シュッ',TM.go+.06,TM.go+.7,300,800,130,{col:RE});
+  pop2(t,'シュッ',z0(),z0()+.75,300,760,120,{col:RE});pop2(t,'ドサッ',ld,ld+.8,300,800,110,{col:YE});pop2(t,'おそーい！',TM.mob+.35,S[12],CX,470,120,{col:RE});pop2(t,'シュッ',TM.go+.06,TM.go+.7,300,800,130,{col:RE});pop2(t,'シュッ',bk+.02,bk+.7,300,800,130,{col:RE});
   dots(t,TM.wait+1.25+.55,S[3],CXX,800);dots(t,TM.come+1.2,S[10],WX,600)}
  else{night();const eye=t>=S[8];
   if(!eye){globeF(CX,790,245,t*.9);const sp=5.2;for(let i=0;i<22;i++){const a=t*sp*2-i*.09,y=790+Math.sin(a*1.31+1)*150,x=CX+Math.cos(a)*300;fade((1-i/22)*.9,()=>{c.fillStyle=i?'#ff6a55':'#e0322f';c.beginPath();c.arc(x,y,i?15-i*.5:22,0,7);c.fill()})}
@@ -48,5 +48,5 @@ play(t=>{if(t<S[5]||t>=S[9]){const come=TM.come+.12,ld=TM.come+.32;
      c.fillStyle='#f6c79f';c.beginPath();c.moveTo(-430,-430);c.lineTo(430,-430);c.lineTo(430,0);c.quadraticCurveTo(0,mix(-430,420,k),-430,0);c.closePath();c.fill();c.lineWidth=16;c.strokeStyle=INK;c.stroke();c.restore();c.strokeStyle=INK;c.lineWidth=16;c.beginPath();c.moveTo(-400,0);c.quadraticCurveTo(0,-420,400,0);c.quadraticCurveTo(0,420,-400,0);c.stroke()});
    card('まわった家',u>=1?'約700軒':n+'軒',CX,340,680);tag('スロー再生',CX,1120,back(pr(t,S[8]+.3,S[8]+.5)),YE)}
   header()}
- clerkIn(t,142,1130);if(t>=S[5]&&t<TM.sec)foot('※世界の子ども約20億人、1軒に2〜3人として計算');if(on(t,8))foot('※まばたきを0.1秒として計算')},()=>[[TM.wait+.75,S[3]],[TM.come+.35,S[10]],[TM.mob+.3,S[12]],[TM.go+.1,S[13]]]);
+ clerkIn(t,142,1130);if(t>=S[5]&&t<TM.sec)foot('※世界の子ども約20億人、1軒に2〜3人として計算');if(on(t,8))foot('※まばたきを0.1秒として計算')},()=>[[TM.wait+.75,S[3]],[TM.come+.35,S[10]],[TM.mob+.3,S[12]],[TM.go+.1,S[13]],[TM.hush+.3,S[14]]]);
 function z0(){return TM.wait+1.08}
