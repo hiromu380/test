@@ -14,6 +14,8 @@ const TH={
  t1:{no:'001',q:['雨が','痛くない'],st:'仕様です',w:640,art:at(300,1010,1.25,drop,-12)+at(560,880,.8,drop,8)+at(800,1050,1.5,drop,10)+at(540,1210,.95,man)},
  t2:{no:'002',q:['裏側まで','落ちたい'],st:'自己責任',w:640,art:at(540,1030,1.32,earth)+`<rect x="490" y="700" width="100" height="660" fill="${Y}" stroke="${K}" stroke-width="12"/>`+at(540,850,.6,man,180)},
  t3:{no:'003',q:['月をもう','1個くれ'],st:'在庫切れ',w:640,art:at(330,960,1.35,moon(`<path d="M-40 0h20M24 0h20M-20 50q24 18 46 0" stroke="${K}" stroke-width="10" fill="none" stroke-linecap="round"/>`))+at(760,1090,1.2,`<circle r="150" fill="none" stroke="${K}" stroke-width="13" stroke-dasharray="34 26"/>`+T('?',0,62,180))},
+ t8:{no:'008',q:['床が','すべらない'],st:'自己責任',w:640,art:`<path d="M90 1250H990" stroke="${K}" stroke-width="16" stroke-linecap="round"/><path d="M170 1290h150M400 1300h90M620 1288h60" stroke="#3aa0e8" stroke-width="14" stroke-linecap="round"/><path d="M110 900h170M80 990h150M130 1080h170" stroke="${R}" stroke-width="22" stroke-linecap="round"/>`+at(570,1010,1.35,man,-58)},
+ t4:{no:'004',q:['重力が','重い'],st:'仕様です',w:640,art:at(540,1190,1.05,man)+at(540,860,1,`<circle cy="-120" r="52" fill="none" stroke="${K}" stroke-width="30"/><path d="M-130-90H130L215 150H-215Z" fill="${K}" stroke="${K}" stroke-width="16" stroke-linejoin="round"/>`+T('重力',0,85,140,Y))+[-1,1].map(e=>`<path d="M${540+e*330} 800v200m-50-55l50 60l50-60" fill="none" stroke="${R}" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>`).join('')},
 };
 const lines=(w,h,g)=>{let s='';for(let y=g;y<h;y+=g)s+=`<path d="M0 ${y}H${w}" stroke="${G}" stroke-opacity=".16" stroke-width="3"/>`;return s};
 const svg=(w,h,b)=>`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${b}</svg>`;
