@@ -3,7 +3,7 @@ const s_=k=>S[TM.id[k]],v_=k=>TM['v'+TM.id[k]],e_=k=>TM['e'+TM.id[k]],P2=Math.PI
 const STAR=(n=130,dx=0)=>{for(let i=0;i<n;i++){c.fillStyle=`rgba(255,250,230,${.25+.6*hash(i)})`;c.beginPath();c.arc((hash(i+7)*2100+dx)%2100-90,hash(i+99)*H,1+hash(i+50)*2.6,0,7);c.fill()}};
 const flash=(t,a)=>{if(t>=a&&t<a+.16)fade(.42*(1-pr(t,a,a+.16)),()=>{c.fillStyle='#fff';c.fillRect(0,0,W,H)})};
 const dark=(a,q='4,6,22')=>{c.fillStyle=`rgba(${q},${a})`;c.fillRect(0,0,W,H)};
-const hei=(t,k)=>{if(t>=v_(k)-.1&&t<S[TM.id[k]+1])clerkS(300,250-(1-back(pr(t,v_(k)-.1,v_(k)+.12)))*420,.42)};      // 黒井が上から差し込む
+const hei=(t,k)=>{if(t>=Math.max(s_(k),v_(k)-.1)&&t<S[TM.id[k]+1])clerkS(window.HX??300,250-(1-back(pr(t,v_(k)-.1,v_(k)+.12)))*420,.42)};      // 黒井が上から差し込む
 function cc(t,x,y,a,f,col='#5a7fb5',R=168){at(x,y,back(pr(t,a-.05,a+.2)),()=>{c.save();sh(20,10,.6);c.fillStyle='#faf7ee';c.beginPath();c.arc(0,0,R,0,7);c.fill();c.restore();c.save();c.beginPath();c.arc(0,0,R-14,0,7);c.clip();c.fillStyle=col;c.fillRect(-R,-R,R*2,R*2);f();c.restore()},jit(5,.02))}
 // 月。p: 満ち欠け(0新月 .5満月)
 function moonD(x,y,R,p,id=9){const w=Math.sin(t2*.9)*.008,n=R>190?'moonL':'moon',img=()=>c.drawImage(IM[n],-R,-R,R*2,R*2);if(p===undefined){c.save();c.translate(x,y);c.rotate(w+jit(id,.004));sh(26,10,.4);img();c.restore();return}
