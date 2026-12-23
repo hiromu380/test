@@ -9,8 +9,8 @@
   "estimate_every": 7
  },
  "next": {
-  "no": "042",
-  "title": "背がのびない"
+  "no": "043",
+  "title": "メガネがくもる"
  },
  "next_estimate": {
   "no": "E04",
@@ -96,6 +96,14 @@
    "asset_id": "6b2bbe5f4c7707e612f2b484",
    "post_id": "6b2bc2ddcdc497646c7bc0a3",
    "due_at": "2027-01-11T18:00:00+09:00"
+  },
+  {
+   "no": "042",
+   "title": "背がのびない",
+   "status": "予約待ち",
+   "asset_id": "6b2bc8207ed4166699229a9d",
+   "post_id": null,
+   "due_at": null
   }
  ]
 }
