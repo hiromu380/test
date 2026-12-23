@@ -28,5 +28,5 @@ save(fit(A.photo('bed3','ふとん'),1600,1000),'futon')
 A.credits('第4号','''
 ## そのほか
 月：NASA's Scientific Visualization Studio　地球：NASA Blue Marble　楽器の音：FluidR3 GM　声：VOICEVOX
-台所・部屋・ビルなど、前の号で使った写真の作者は `src/L01/素材.md`・`src/L03/素材.md` にある。
+台所・部屋・ビルなど、前の号で使った写真の作者は `src/long/素材.md`・`src/L03/素材.md` にある。
 ''')

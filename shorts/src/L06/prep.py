@@ -12,23 +12,19 @@ save(blur(grade(fit(A.photo('street1','道'),2200,1180),SUN,(8,0,0),.7),1.5).con
 save(blur(grade(fit(A.photo('park13','公園'),2200,1180),SUN,(8,0,0),.75),1.2).convert('RGB'),'evP')
 save(blur(fit(A.photo('street15','道'),2200,1180,centering=(.5,.6)),4),'dayR')
 save(blur(fit(A.photo('park13','公園'),2200,1180),1.2),'dayP')
-save(grade(fit(A.photo('street12','アスファルト'),2200,900,centering=(.5,1)),(1.0,.82,.66),(6,0,0),.4).convert('RGB'),'road')
 save(border(rz(clean(A.cut('crow8','カラス')),760)),'crow')
 save(border(rz(clean(A.cut('birdf8','カモメ')),620)),'birdA')
 save(border(rz(clean(A.cut('birdf3','カモメ')),620)),'birdB')
 save(border(rz(clean(A.cut('leaf6','落ち葉')),360)),'leafY')
 save(border(rz(clean(A.cut('leaf16','落ち葉')),360)),'leafO')
-save(border(rz(clean(A.cut('soccer2','ボール')),420)),'ballR')
 save(border(rz(clean(A.cut('soccer11','ボール')),420)),'ballY')
 save(border(rz(clean(A.cut('cat8','ネコ')),700)),'catJ')
 save(border(rz(clean(A.cut('pudding6','プリン')),620)),'pud')
 save(border(rz(clean(A.cut('donut0','ドーナツ')),620)),'don')
 q=rz(clean(A.cut('tv0','テレビ')),700);d=ImageDraw.Draw(q);d.rectangle((260,int(q.height*.915),480,int(q.height*.965)),fill=(38,42,46,255));save(border(q),'tvO')
-save(border(rz(clean(A.cut('fountain3','ふんすい')),1000)),'fount')
 save(border(rz(clean(A.cut('dogrun11','イヌ')),760)),'dogR')
-save(fit(A.photo('splash7','あわ'),1600,1180),'bub')
 A.credits('第6号','''
 ## そのほか
 楽器の音：FluidR3 GM　声：VOICEVOX　カレンダー・ランドセル・ろうそくの火は自分で描いたもの。
-部屋・ラーメン・ケーキ・シロクマなど、前の号で使った写真の作者は `src/L01/素材.md`・`src/L03/素材.md`・`src/L04/素材.md` にある。
+部屋・ラーメン・ケーキ・シロクマなど、前の号で使った写真の作者は `src/long/素材.md`・`src/L03/素材.md`・`src/L04/素材.md` にある。
 ''')

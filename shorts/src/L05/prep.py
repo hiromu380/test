@@ -25,5 +25,5 @@ A.credits('第5号','''
 ## そのほか
 月：NASA's Scientific Visualization Studio　地球：NASA Blue Marble　楽器の音：FluidR3 GM　声：VOICEVOX
 火星・木星・海王星・探査機は、紙の切り絵として自分で描いたもの。
-部屋・天の川・星空・シロクマなど、前の号で使った写真の作者は `src/L01/素材.md`・`src/L03/素材.md`・`src/L04/素材.md` にある。
+部屋・天の川・星空・シロクマなど、前の号で使った写真の作者は `src/long/素材.md`・`src/L03/素材.md`・`src/L04/素材.md` にある。
 ''')

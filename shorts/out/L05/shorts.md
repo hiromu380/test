@@ -15,7 +15,7 @@
 続きは本編「宇宙のはてまで行きたい」で（関連動画から）。
 
 ▼計算の条件
-・電波が届く時間は、地球との平均の距離で計算
+・電波が届く時間は、距離が約2.2億kmのとき
 ・青く見えるのは、太陽のまわりです
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
@@ -36,6 +36,18 @@
 雲：Anders Sandberg https://www.flickr.com/photos/arenamontanus/2675714838
 雲：vijay chennupati https://www.flickr.com/photos/vijay_chennupati/6011222366
 砂利：J. Ott https://www.flickr.com/photos/thousandshipz/3088247128
+相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
+居間：thekirbster https://www.flickr.com/photos/kirbyurner/16975169267
+出口のある部屋：tomohisa suna https://www.flickr.com/photos/sunatomohisa/14823979887
+台所：Ben Heinrich https://flickr.com/129544501@N02/16518872105
+床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
+草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
+木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
+庭：EvelynGiggles https://www.flickr.com/photos/evelynishere/3642041101
+シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
+天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
+星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
+夜の空：Iñaki de Bilbao https://www.flickr.com/photos/inakidebilbao/11195668525
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -78,6 +90,18 @@ https://creativecommons.org/licenses/by/2.0/
 雲：Anders Sandberg https://www.flickr.com/photos/arenamontanus/2675714838
 雲：vijay chennupati https://www.flickr.com/photos/vijay_chennupati/6011222366
 砂利：J. Ott https://www.flickr.com/photos/thousandshipz/3088247128
+相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
+居間：thekirbster https://www.flickr.com/photos/kirbyurner/16975169267
+出口のある部屋：tomohisa suna https://www.flickr.com/photos/sunatomohisa/14823979887
+台所：Ben Heinrich https://flickr.com/129544501@N02/16518872105
+床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
+草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
+木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
+庭：EvelynGiggles https://www.flickr.com/photos/evelynishere/3642041101
+シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
+天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
+星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
+夜の空：Iñaki de Bilbao https://www.flickr.com/photos/inakidebilbao/11195668525
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -120,6 +144,18 @@ https://creativecommons.org/licenses/by/2.0/
 雲：Anders Sandberg https://www.flickr.com/photos/arenamontanus/2675714838
 雲：vijay chennupati https://www.flickr.com/photos/vijay_chennupati/6011222366
 砂利：J. Ott https://www.flickr.com/photos/thousandshipz/3088247128
+相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
+居間：thekirbster https://www.flickr.com/photos/kirbyurner/16975169267
+出口のある部屋：tomohisa suna https://www.flickr.com/photos/sunatomohisa/14823979887
+台所：Ben Heinrich https://flickr.com/129544501@N02/16518872105
+床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
+草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
+木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
+庭：EvelynGiggles https://www.flickr.com/photos/evelynishere/3642041101
+シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
+天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
+星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
+夜の空：Iñaki de Bilbao https://www.flickr.com/photos/inakidebilbao/11195668525
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 

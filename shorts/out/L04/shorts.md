@@ -48,6 +48,24 @@
 屋上の床：GaBiTo_11 https://www.flickr.com/photos/67259318@N06/6122224855
 部屋のスイッチ：BeckyF https://www.flickr.com/photos/beckyfiedler/6430386759
 ふとん：David Murray https://www.flickr.com/photos/davemurr/7530932758
+相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
+居間：thekirbster https://www.flickr.com/photos/kirbyurner/16975169267
+出口のある部屋：tomohisa suna https://www.flickr.com/photos/sunatomohisa/14823979887
+台所：Ben Heinrich https://flickr.com/129544501@N02/16518872105
+床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
+草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
+木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
+庭：EvelynGiggles https://www.flickr.com/photos/evelynishere/3642041101
+シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
+昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
+皿：Exclusive Distribution https://www.flickr.com/photos/exclusive-distribution/9413663273
+庭の土：MdAgDept https://www.flickr.com/photos/mdagdept/8681153772
+ニワトリ：Miguel Balles Teros https://www.flickr.com/photos/faustografia/8548198871
+フクロウ：Tony Austin https://www.flickr.com/photos/tonyaustin/4008969588
+ごはん：georgereyes https://www.flickr.com/photos/george_reyes/391843903
+ペンギン：Karri Huhtanen https://www.flickr.com/photos/damork/9172985482
+カピバラ：Roberto Verzo https://www.flickr.com/photos/verzo/2985606227
+家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -102,6 +120,24 @@ https://creativecommons.org/licenses/by/2.0/
 屋上の床：GaBiTo_11 https://www.flickr.com/photos/67259318@N06/6122224855
 部屋のスイッチ：BeckyF https://www.flickr.com/photos/beckyfiedler/6430386759
 ふとん：David Murray https://www.flickr.com/photos/davemurr/7530932758
+相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
+居間：thekirbster https://www.flickr.com/photos/kirbyurner/16975169267
+出口のある部屋：tomohisa suna https://www.flickr.com/photos/sunatomohisa/14823979887
+台所：Ben Heinrich https://flickr.com/129544501@N02/16518872105
+床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
+草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
+木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
+庭：EvelynGiggles https://www.flickr.com/photos/evelynishere/3642041101
+シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
+昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
+皿：Exclusive Distribution https://www.flickr.com/photos/exclusive-distribution/9413663273
+庭の土：MdAgDept https://www.flickr.com/photos/mdagdept/8681153772
+ニワトリ：Miguel Balles Teros https://www.flickr.com/photos/faustografia/8548198871
+フクロウ：Tony Austin https://www.flickr.com/photos/tonyaustin/4008969588
+ごはん：georgereyes https://www.flickr.com/photos/george_reyes/391843903
+ペンギン：Karri Huhtanen https://www.flickr.com/photos/damork/9172985482
+カピバラ：Roberto Verzo https://www.flickr.com/photos/verzo/2985606227
+家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -157,6 +193,24 @@ https://creativecommons.org/licenses/by/2.0/
 屋上の床：GaBiTo_11 https://www.flickr.com/photos/67259318@N06/6122224855
 部屋のスイッチ：BeckyF https://www.flickr.com/photos/beckyfiedler/6430386759
 ふとん：David Murray https://www.flickr.com/photos/davemurr/7530932758
+相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
+居間：thekirbster https://www.flickr.com/photos/kirbyurner/16975169267
+出口のある部屋：tomohisa suna https://www.flickr.com/photos/sunatomohisa/14823979887
+台所：Ben Heinrich https://flickr.com/129544501@N02/16518872105
+床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
+草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
+木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
+庭：EvelynGiggles https://www.flickr.com/photos/evelynishere/3642041101
+シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
+昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
+皿：Exclusive Distribution https://www.flickr.com/photos/exclusive-distribution/9413663273
+庭の土：MdAgDept https://www.flickr.com/photos/mdagdept/8681153772
+ニワトリ：Miguel Balles Teros https://www.flickr.com/photos/faustografia/8548198871
+フクロウ：Tony Austin https://www.flickr.com/photos/tonyaustin/4008969588
+ごはん：georgereyes https://www.flickr.com/photos/george_reyes/391843903
+ペンギン：Karri Huhtanen https://www.flickr.com/photos/damork/9172985482
+カピバラ：Roberto Verzo https://www.flickr.com/photos/verzo/2985606227
+家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 

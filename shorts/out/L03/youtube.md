@@ -64,6 +64,9 @@
 出口のある部屋：tomohisa suna https://www.flickr.com/photos/sunatomohisa/14823979887
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
+相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
+昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
+星空：thefool0803 https://www.flickr.com/photos/26444212@N06/15273630587
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 

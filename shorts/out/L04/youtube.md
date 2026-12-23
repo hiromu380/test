@@ -45,6 +45,17 @@
 ・電気をつけなおす順番は、実際の「ブラックスタート」を短くまとめたもの。実際は水力発電所を、非常用の発電機や電池で動かしはじめます（まわし車はお話です）
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
+Jakob Montrasio、Thomas Shahan、Brian J. Geiger、Richie Diesterheft、Snarky1、bettyx1138、Janine、Alper Çuğun、stockicide、My Nikon D700 World、Jamie、Duncan Verrall、Josué Goge、Alosh Bennett、Cezary Borysiuk、U.S. Department of Agriculture、Jan Ramroth、David A、Rachel Kramer、Carl Wycoff、RURU HEBE Lucero del Alba、Serene Vannoy、Moorthy Gounder、H.C. Williams、DeSmogCanada、Elias Gayles、Reishunger、GaBiTo_11、BeckyF、David Murray、Lars K Jensen、thekirbster、tomohisa suna、Ben Heinrich、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Filter Forge、EvelynGiggles、Lwp Kommunikáció、Umair、Exclusive Distribution、MdAgDept、Miguel Balles Teros、Tony Austin、georgereyes、Karri Huhtanen、Roberto Verzo、stuff by anna（元ページは、固定コメントにあります）
+https://creativecommons.org/licenses/by/2.0/
+楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
+
+#もしも #電気 #星空 #科学 #物理法則お客様相談室
+
+## タグ（Studio の「タグ」欄にそのまま貼り付け）
+電気が止まったら,電気がなくなったら,もし電気がなかったら,停電,電気,星空,天の川,流れ星,星 見えない,光害,発電所,水力発電,ブラックスタート,冷蔵庫,糸電話,人力発電,乳牛,宇宙 雑学,科学,科学 雑学,雑学,面白い雑学,理科,もしも,もしもシリーズ,アニメ 解説,VOICEVOX,青山龍星,四国めたん,物理法則お客様相談室
+
+## 固定コメント（公開したら、このコメントを書いて固定する）
+▼写真の元ページ（CC BY 2.0。切り抜き・色の変更などをしています）
 夜の町：Jakob Montrasio https://www.flickr.com/photos/yakobusan/3836763010
 天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
@@ -75,10 +86,22 @@
 屋上の床：GaBiTo_11 https://www.flickr.com/photos/67259318@N06/6122224855
 部屋のスイッチ：BeckyF https://www.flickr.com/photos/beckyfiedler/6430386759
 ふとん：David Murray https://www.flickr.com/photos/davemurr/7530932758
+相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
+居間：thekirbster https://www.flickr.com/photos/kirbyurner/16975169267
+出口のある部屋：tomohisa suna https://www.flickr.com/photos/sunatomohisa/14823979887
+台所：Ben Heinrich https://flickr.com/129544501@N02/16518872105
+床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
+草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
+木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
+庭：EvelynGiggles https://www.flickr.com/photos/evelynishere/3642041101
+シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
+昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
+皿：Exclusive Distribution https://www.flickr.com/photos/exclusive-distribution/9413663273
+庭の土：MdAgDept https://www.flickr.com/photos/mdagdept/8681153772
+ニワトリ：Miguel Balles Teros https://www.flickr.com/photos/faustografia/8548198871
+フクロウ：Tony Austin https://www.flickr.com/photos/tonyaustin/4008969588
+ごはん：georgereyes https://www.flickr.com/photos/george_reyes/391843903
+ペンギン：Karri Huhtanen https://www.flickr.com/photos/damork/9172985482
+カピバラ：Roberto Verzo https://www.flickr.com/photos/verzo/2985606227
+家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/
-楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
-
-#もしも #電気 #星空 #科学 #物理法則お客様相談室
-
-## タグ（Studio の「タグ」欄にそのまま貼り付け）
-電気が止まったら,電気がなくなったら,もし電気がなかったら,停電,電気,星空,天の川,流れ星,星 見えない,光害,発電所,水力発電,ブラックスタート,冷蔵庫,糸電話,人力発電,乳牛,宇宙 雑学,科学,科学 雑学,雑学,面白い雑学,理科,もしも,もしもシリーズ,アニメ 解説,VOICEVOX,青山龍星,四国めたん,物理法則お客様相談室
