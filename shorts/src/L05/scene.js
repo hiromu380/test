@@ -199,7 +199,7 @@ const redS=(x,y,R)=>{glow(x,y,R*2.6,.6,'255,110,70');ball(x,y,R,()=>{c.fillStyle
 // 太陽が3つある空（となりの星の、惑星から見た想像）
 function sky3(t){land(t,'marsR',{hy:760,sky:()=>{const g=c.createLinearGradient(0,0,0,760);g.addColorStop(0,'#1a1026');g.addColorStop(1,'#7a2f2c');c.fillStyle=g;c.fillRect(-400,-300,2800,1500);redS(1180,470,150);star5(1550,190,24,'255,246,214');star5(1620,186,18,'255,226,170')}});mul('#e8a088',.35)}
 // 木星の中を落ちる。sp: 速さ
-function fallJ(t,f,sp=1){fill('#c89a66');for(let i=0;i<2;i++){const y=((-t*900*sp)%1500+1500)%1500-1500+i*1500;c.drawImage(IM.cldJ,-140,y,2200,1504)}for(let i=0;i<10;i++){const y=((hash(i)*1500-t*1700*sp)%1500+1500)%1500-200;line([[hash(i+3)*W,y],[hash(i+3)*W,y+200]],7,'rgba(255,255,255,.5)')}f();for(let i=0;i<3;i++){const y=((i*700-t*2300)%2100+2100)%2100-400;puff(i%2?1750:170,y,150,i)}}
+function fallJ(t,f,sp=1){fill('#c89a66');for(let i=-1;i<2;i++){const y=((-t*900*sp)%3000+3000)%3000-1500+i*1500;c.save();c.translate(-140,y);if(i&1){c.translate(0,1500);c.scale(1,-1)}c.drawImage(IM.cldJ,0,0,2200,1504);c.restore()}for(let i=0;i<10;i++){const y=((hash(i)*1500-t*1700*sp)%1500+1500)%1500-200;line([[hash(i+3)*W,y],[hash(i+3)*W,y+200]],7,'rgba(255,255,255,.5)')}f();for(let i=0;i<3;i++){const y=((i*700-t*2300)%2100+2100)%2100-400;puff(i%2?1750:170,y,150,i)}}
 // 絵の上でさけぶ
 function shoutS(t,b,d){b();for(let i=0;i<24;i++){const a=i*.2618+jit(i,.02);pen([[CX+Math.cos(a)*640,500+Math.sin(a)*430],[CX+Math.cos(a)*1180,500+Math.sin(a)*840]],13,YE,1,90+i)}doll(960,1240,2.35*(1+.03*Math.sin(t*34)*(talk('client')?1:0)),{front:1,m:'angry',...d});rim('navy',915)}
 // 見えるはて: 左の人を中心にした円

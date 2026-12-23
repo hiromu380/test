@@ -1,5 +1,5 @@
 // 第4号「電気をぜんぶ止めて」の舞台と小道具
-window.MATX='kitchen living hall floorW lawn wood garden soil soilD dish skyd skye bear owl hen fuji clock hillD cityN mway starN corr fridgeC fridgeO iceA iceB iceC iceD iceE cndl cndl3 bulb flashl cowS cowF cowR past barn jar tap dam plantP pylonP aptP cooker roofG wallS futon riceD'.split(' ');
+window.MATX='plate kitchen living hall floorW lawn wood garden soil soilD dish skyd skye bear owl hen fuji clock hillD cityN mway starN corr fridgeC fridgeO iceA iceB iceC iceD iceE cndl cndl3 bulb flashl cowS cowF cowR past barn jar tap dam plantP pylonP aptP cooker roofG wallS futon riceD'.split(' ');
 const EPNO='第4号',SK={a4:'a4b',a7:'a7b',a8:'a8b',c12:'c12b',d20:'d20b',e3:'e3b',f8:'f8b',g8:'g8b',g17:'g17b',g23:'g23b'};
 const SHM='a10 a15 b11 b13 c7 c9 c15 c21 d11 e14 e22 e30 f14 g3 g7 g14 g16';
 const MK=document.createElement('canvas');MK.width=48;MK.height=26;const MX=MK.getContext('2d');
@@ -64,3 +64,5 @@ function bed(t,o={}){const{z=1,x=0,y=0,lt=1,win=0}=o;lay(.6,x,y,z,()=>{fill('#e9
 const star2=(x,y)=>{c.fillStyle='rgba(255,255,255,.5)';c.beginPath();for(let i=0;i<10;i++){const r=i%2?6:14;c.lineTo(x+Math.cos(i*P2/10-1.57)*r,y+Math.sin(i*P2/10-1.57)*r)}c.fill()};
 // 寝ころんだ人
 const lie=(x,y,k,o={})=>at(x,y,1,()=>doll(0,0,k,{m:'ok',aL:.3,aR:.3,...o}),-Math.PI/2);
+
+const kuro=(t,x=1560,y=300,k=.5)=>{const i=S.findIndex((s,n)=>t>=s&&t<E[n]);if(i>=0&&LN[i][0]=='clerk')clerkS(x,y-(1-back(pr(t,TM['v'+i]-.12,TM['v'+i]+.12)))*520,k)};
