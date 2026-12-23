@@ -6,12 +6,14 @@
   "first_day": "2027-01-02",
   "max_scheduled": 10,
   "max_waiting": 1,
-  "estimate_every": 7
+  "estimate_every": 7,
+  "analyze_every_days": 7
  },
  "next": {
   "no": "043",
   "title": "メガネがくもる"
  },
+ "last_analysis": "2026-12-24",
  "next_estimate": {
   "no": "E04",
   "title": "家に温泉がほしい"
