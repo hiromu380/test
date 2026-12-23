@@ -30,6 +30,7 @@ for who,sub,vo,a,b,*nm in Z.LINES:
 T=t;N=int(T*SR)+1;rnd=np.random.default_rng(3);tt=lambda d:np.arange(int(d*SR))/SR
 vo,fx,bg=(np.zeros((N,2)) for _ in range(3))
 def add(buf,at,x,g=1.,pan=0.):
+    pan=max(-.95,min(.95,pan))
     if x.ndim==1:x=np.stack([x*np.sqrt((1-pan)/2)*1.414,x*np.sqrt((1+pan)/2)*1.414],1)
     a=int(at*SR);o=max(0,-a);a=max(0,a);n=min(len(x)-o,N-a)
     if n>0:buf[a:a+n]+=x[o:o+n]*g

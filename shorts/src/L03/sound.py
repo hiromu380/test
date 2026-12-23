@@ -60,7 +60,7 @@ cut_('b8');wind(v('b8')-.3,s('b9')+.2,.14);cut_('b9');bgm(v('b9')-.1,of,.42,cut=
 cut_('b10','b11');pop(v('b11')+.8,250);bgm(v('b11')-.1,music.stroll(b+'c3',4),.4,cut=v('b12')-.1,fade=.1);cut_('b12');boom(v('b12')-.05,.6)
 bgm(s('b13'),tu.sweet(b+'c4',4,4),.75,cut=s('b14')-.02,fade=.2);bgm(s('b14'),tu.sweet(b+'c5',4,0),.6,cut=s('b15')-.02,fade=.2);bgm(s('b15'),tu.sad(b+'c6'),.7,cut=v('b16')-.05,fade=.2)
 for k,n,d in(('b13',7,.16),('b14',4,.32),('b15',2,.6)):cut_(k);crunch(s(k)+.15,n,d,.45)
-whoosh(v('b16')-.1,.5,.5);thud(v('b16')+.35,.5);cut_('b17');boom(s('b17'),.5);cut_('b18');bgm(v('b18')+.8,tu.tiny(b+'c7',4,2),.55,cut=v('b19')-.1,fade=.15);hei('b19');cut_('b20','b21')
+whoosh(v('b16')-.05,.6,.4);thud(v('b16')+.5,.4);cut_('b17');boom(s('b17'),.5);cut_('b18');bgm(v('b18')+.8,tu.tiny(b+'c7',4,2),.55,cut=v('b19')-.1,fade=.15);hei('b19');cut_('b20','b21')
 shrink('b21','p2','c8')
 # 3 1cm
 bgm(s('c0')+.1,tu.mount(b+'d0'),.7,cut=s('c1')+.0,fade=.5)
@@ -111,17 +111,19 @@ while x<s('f9'):tap(x,.16+.1*r.random(),500+400*r.random(),float(r.uniform(-.7,.
 bgm(v('f9')-.1,tu.sweet(b+'g2',4,7),.6,cut=v('f10')-.1,fade=.1);cut_('f10');bgm(v('f10')-.1,tu.tiny(b+'g3',8,4),.5,cut=v('f11')-.1,fade=.1);steps(v('f10')+.2,e('f10')+.1,.13,.2,240);ding(e('f10')+.1,2093,.1)
 boom(v('f11')-.05,.6);crunch(e('f11')+.1,7,.18,.5);bgm(v('f12')-.35,tu.sad(b+'g4'),.8);cut_('f13');hei('f13');pop(v('f13')+1.8,280,.3)
 for k in range(3):tap(m['f13b']+.2+k*.63,.5,140)
-cut_('f14');boom(v('f14')+1.4,.9);bgm(v('f15')-.05,tu.down(b+'g5',v('f16')-v('f15')),.5,cut=v('f16')-.1,fade=.05);pop(v('f16')-.05);slide(e('f17')+.1,.9,300,1700,.14);boom(e('f17')+.1,.7)
+cut_('f14');boom(v('f14')+1.4,.9);bgm(v('f15')-.05,tu.down(b+'g5',v('f16')-v('f15')),.5,cut=v('f16')-.1,fade=.05);pop(v('f16')-.05);cut_('f18');creak(s('f18')+.1,.85,.2)
+for k in range(7):tap(s('f18')+.12+k*.12,.3,700+k*40)
+thud(s('f18')+.95,.6);slide(e('f18')+.1,.9,300,1700,.14);boom(e('f18')+.1,.7)
 # 7 アリの巣
 thud(s('g0')+.55,.6);slide(s('g0')+.6,.8,240,520,.06)
 for k in range(5):plop(s('g0')+.9+k*.8,1100,.06,.5)
-patter(s('g0')+1.2,s('g3'),.05,.16);hei('g2');cut_('g3');boom(v('g3')-.05,.7);cut_('g4');bgm(s('g4')+.05,tu.march(b+'h0',12,0),.6,cut=v('g9')-.25,fade=.6);hei('g4');patter(s('g4'),v('g9')-.3,.13);pop(v('g6')+.1);steps(e('g8'),e('g8')+1.,.3,.25)
+patter(s('g0')+1.2,s('g3'),.05,.16);hei('g2');cut_('g3');boom(v('g3')-.05,.7);cut_('g4');bgm(s('g4')+.05,tu.march(b+'h0',12,0),.6,cut=v('g9')-.25,fade=.6);hei('g4');patter(s('g4'),v('g9')-.3,.13);pop(v('g5b')+.1);pop(v('g6')+.1);pop(s('g7')+.2);steps(e('g8'),e('g8')+1.,.3,.25)
 whoosh(s('g9'),.4,.3);thud(s('g9')+.35,.3);creak(v('g9')+.8,.6,.12);crunch(e('g10')+.3,8,.19,.42,0);bgm(v('g11')-.05,tu.sweet(b+'h1',8,5),.9,cut=s('g13')-.1,fade=.4);cut_('g11','g12')
 bgm(s('g13')+.05,tu.dream(b+'h2',6),1.15,cut=v('g14')-.05,fade=.4,fin=.3);cut_('g14','g15');boom(v('g15')-.05,.8);rumble(s('g15'),e('g15'),.2);cut_('g16');bgm(s('g16'),tu.march(b+'h3',4,0),.55,cut=nx('g16')-.05,fade=.5);steps(s('g16'),nx('g16'),.26,.2);patter(s('g16'),nx('g16'),.1)
 # 8 もとの大きさ
 slide(s('h1')+.45,1.1,180,1500,.15);thud(s('h1')+1.5,.9);surf(s('h1'),s('h3'),.10);bgm(v('h1')-.05,music.tag(b+'i0'),.6)
 q=tt(1.);add(fx,e('h1')+1.15,lp(np.sign(np.sin(2*np.pi*(70*q+8*np.sin(q*22)))),420)*np.sin(np.pi*q)*(.6+.4*np.sin(q*36)),.45)   # おなかの音
-cut_('h3');bgm(v('h3')-.1,of,.42,cut=v('h4')-.4,fade=.1);tap(v('h3')+.95,.7,900);ding(v('h3')+.95,2637,.09);cut_('h4');bgm(v('h4')-.2,music.dread(b+'i1',m['h4b']-v('h4')+.2),.6,cut=m['h4b']-.05,fade=.1);boom(m['h4b']-.08,.8);cut_('h5')
+cut_('h3');bgm(v('h3')-.1,of,.42,cut=v('h4')-.4,fade=.1);[tap(v('h3')+1.05+k*.09,.5,900+k*60) for k in range(8)];ding(v('h3')+1.95,2637,.09);cut_('h4');bgm(v('h4')-.2,music.dread(b+'i1',m['h4b']-v('h4')+.2),.6,cut=m['h4b']-.05,fade=.1);boom(m['h4b']-.08,.8);cut_('h5')
 thud(m['stamp']-.62,1.1);cues['stampT']=m['stamp']-.62;bgm(e('h5')+.1,music.tag(b+'i2'),.8)
 # 9 次の日
 cut_('i1');bgm(s('i1')+.1,tu.dream(b+'j0',8),1.05,cut=v('i2')-.1,fade=.3,fin=.3);surf(s('i1'),s('fin'),.10);tap(s('i1')+2.6,.4,130)

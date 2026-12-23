@@ -1,0 +1,5 @@
+const big=(s,x,y,z,col,r=0)=>at(x,y,1,()=>{sh(24,12,.7);tx(s,0,0,z,'#15131c',{f:DG,sw:z*.24,st:'#15131c'});c.shadowColor='transparent';tx(s,0,0,z,col,{f:DG})},r);
+const half=(f,q)=>{c.save();c.beginPath();if(q){c.moveTo(1130,-10);c.lineTo(1940,-10);c.lineTo(1940,1100);c.lineTo(850,1100)}else{c.moveTo(-10,-10);c.lineTo(1130,-10);c.lineTo(850,1100);c.lineTo(-10,1100)}c.clip();f();c.restore()};
+window.THUMB=[
+()=>{half(()=>{c.drawImage(IM.cityN,-300,-60,2260,1213)},0);half(()=>{c.drawImage(IM.mway,0,-160,2300,1300);c.fillStyle='#070a18';for(let i=0;i<16;i++)c.fillRect(830+i*72,820-hash(i+3)*170,70,500)},1);line([[1130,-10],[850,1100]],16,'#faf7ee');doll(990,1180,1.75,{m:'wow',aL:2.4,aR:2.4});finish(.4);big('電気',330,150,210,'#fff',-.04);big('ぜんぶ',1530,170,200,YE,.03);big('OFF',1530,410,235,YE,.03)},
+()=>{c.drawImage(IM.mway,-100,-100,2200,1300);c.fillStyle='#070a18';for(let i=0;i<28;i++)c.fillRect(-20+i*72,900-hash(i+3)*170,70,500);doll(1490,1100,1.7,{m:'wow',aL:2.4,aR:2.4});finish(.4);big('電気を ぜんぶ',620,180,170,'#fff',-.03);big('止めた町の夜',640,390,170,YE,-.03)}];
