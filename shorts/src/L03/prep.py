@@ -3,7 +3,7 @@ import json,os,html
 import numpy as np
 from PIL import Image,ImageFilter,ImageChops,ImageDraw,ImageEnhance,ImageOps
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..');M=R+'/build/mat/';O=R+'/src/long/mat/';L=Image.LANCZOS
-sel={**json.load(open(M+'sel_L03.json')),**json.load(open(M+'sel_L03b.json'))};info=json.load(open(M+'info.json'));used={};rng=np.random.default_rng(3);se=None
+sel={**json.load(open(M+'sel_L03.json')),**json.load(open(M+'sel_L03b.json')),**json.load(open(M+'sel_L03c.json'))};info=json.load(open(M+'info.json'));used={};rng=np.random.default_rng(3);se=None
 def pid(n):k=n.rstrip('0123456789');return sel[k][int(n[len(k):])]
 def photo(n,why):used[n]=why;return Image.open(f'{M}oi/{pid(n)}.jpg').convert('RGB')
 def cut(n,why,box=None):
@@ -63,6 +63,11 @@ grade(fit(photo('wood23','木のつくえ'),2200,1180),(1.02,.96,.86),(4,0,0),.8
 grade(fit(photo('soil4','土'),2200,1180),(.62,.50,.42),(6,2,0),.7).convert('RGB').save(O+'soil.webp',quality=82)
 grade(fit(photo('soil14','庭の土'),2200,1180),(1.0,.95,.85),(0,0,0),.8).convert('RGB').save(O+'soilD.webp',quality=82)
 save(border(rz(cut('dish0','皿'),1200)),'plate')
+save(border(rz(clean(cut('dog16','犬')),620)),'dog');save(border(rz(clean(cut('dog6','犬の顔')),900)),'dogF');save(border(rz(clean(cut('mug1','マグカップ')),640)),'mug')
+fit(photo('floor20','居間'),2200,1180,centering=(.5,.35)).filter(ImageFilter.GaussianBlur(9)).save(O+'living.webp',quality=82)
+fit(photo('floor10','出口のある部屋'),2200,1180,centering=(.5,.3)).filter(ImageFilter.GaussianBlur(7)).save(O+'hall.webp',quality=82)
+grade(fit(photo('floor1','床板'),2200,1180),(1.0,.9,.82),(0,0,0),.85).convert('RGB').save(O+'floorW.webp',quality=82)
+fit(photo('blade18','草'),2200,1180).save(O+'lawn.webp',quality=80)
 with open(R+'/src/L03/素材.md','w') as f:
     f.write('# 第3号の素材\n\n## 写真（Flickr の公開写真。Google の Open Images Dataset 経由。表記は CC BY 2.0）\n切り抜き・合成・色の変更・ふち付け・ぼかしあり。公開前に、元ページでライセンスが今も同じか確認する。\n\n| 使った場所 | 作品名 | 作者 | 元ページ |\n|---|---|---|---|\n')
     for n,why in used.items():s,a,t,u,l=info[pid(n)];assert 'licenses/by/2.0' in l;f.write(f'| {why} | {html.unescape(t).strip()} | {html.unescape(a).strip()} | {u} |\n')
