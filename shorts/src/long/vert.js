@@ -9,7 +9,7 @@ function vtext(p,l,y,z,mw){const ch=[];let hi=0;for(const q of l){if(q=='[')hi=1
 window.vrender=(id,u)=>{const o=SHORTS[id],pl=vplan(id);V=V||Object.assign(document.createElement('canvas'),{width:VW,height:VH});const p=V.getContext('2d');let t=null,x=u;for(const[a,b]of pl.segs){if(x<b-a){t=a+x;break}x-=b-a}
  const main=document.getElementById('c');p.setTransform(1,0,0,1,0,0);
  if(t===null){vend(p,o,x);return V}
- const k=vline(t),cm=o.cam[k]||[960],w=cm[1]||720,cx=typeof cm[0]=='function'?cm[0](t):cm[0],sc=VW/w,x0=cl(cx-w/2,0,W-w),TOP=356,room=VH-TOP,full=1080*sc>=1390,h=Math.min(1080,room/sc),dh=h*sc,y0=full?0:(1080-h)/2,dy=full?TOP:Math.max(TOP+30,900-dh/2);window.HX=full?x0+175:Math.max(300,x0+172);render(t);
+ const k=vline(t),cm=o.cam[k]||[960],w=cm[1]||720,cx=typeof cm[0]=='function'?cm[0](t):cm[0],sc=VW/w,x0=cl(cx-w/2,0,W-w),TOP=356,room=VH-TOP,full=1080*sc>=1390,h=Math.min(1080,room/sc),dh=h*sc,y0=full?0:(1080-h)/2,dy=full?TOP:Math.max(TOP+30,900-dh/2);window.HX=full?x0+175:Math.max(300,x0+172);window.VX=x0;render(t);
  // すき間は、同じ場面をぼかして埋める
  const q=vrender.q||(vrender.q=Object.assign(document.createElement('canvas'),{width:27,height:48}));const g=q.getContext('2d');g.drawImage(main,Math.max(0,x0+w/2-304),0,608,1080,0,0,27,48);p.imageSmoothingEnabled=true;p.imageSmoothingQuality='high';p.filter='blur(46px)';p.drawImage(q,-80,-80,VW+160,VH+160);p.filter='none';p.fillStyle='rgba(12,12,34,.38)';p.fillRect(0,0,VW,VH);
  const edge=(yy,s)=>{p.save();p.shadowColor='rgba(8,8,20,.55)';p.shadowBlur=24;p.fillStyle='#f3ecdb';p.beginPath();p.moveTo(-20,yy-s*30);for(let i=0;i<=20;i++)p.lineTo(i*54,yy+s*(9+hash(i+(s>0?9:40))*12));p.lineTo(VW+20,yy-s*30);p.fill();p.restore()};
