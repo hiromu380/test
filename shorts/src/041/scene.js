@@ -1,0 +1,27 @@
+// No.041「部屋がせまい」 押しちぢめても中身の量は同じなので、重さは変わらない。地球を半径 約9mm（8.9mm）まで縮めると、光も出られないブラックホールになる（シュワルツシルト半径）
+const ST=[['本だな','#a5683a',560,FLR,190,360],['ソファ','#e5727a',790,FLR,300,170],['箱','#d9a25f',760,FLR-170,150,130],['箱','#c98f4c',905,FLR-170,140,120],['ピアノ','#3b4668',930,FLR-290,270,170],['箱','#d9a25f',560,FLR-360,170,130],['ふとん','#8fb8ff',740,FLR-300,190,90],['箱','#c98f4c',150,FLR,190,170],['箱','#d9a25f',140,FLR-170,150,140],['冷ぞう庫','#eef2f7',70,FLR-310,160,220]];
+function pile(k,X,Y){ST.forEach(([n,q,x,y,w,h],i)=>{const u=eio(Math.min(1,k*1.15)),s=mix(1,.12,u),cx=mix(x,X+(i%3-1)*18,u),cy=mix(y,Y-Math.floor(i/3)*18,u);at(cx,cy,s,()=>{box(-w/2,-h,w,h,16,q,INK,10);if(s>.3)tx(n,0,-h/2,Math.min(50,w/n.length*.8),n=='冷ぞう庫'?INK:WH,{sw:n=='冷ぞう庫'?0:undefined})})})}
+function plate(x,y,w,h){box(x,y,w,h,12,'#8d99ae',INK,11);c.save();c.beginPath();c.roundRect(x,y,w,h,12);c.clip();c.strokeStyle=YE;c.lineWidth=16;for(let i=-4;i<40;i++){c.beginPath();c.moveTo(x+i*50,y+h);c.lineTo(x+i*50+h,y);c.stroke()}c.restore();c.strokeStyle=INK;c.lineWidth=11;c.beginPath();c.roundRect(x,y,w,h,12);c.stroke()}
+function marble(x,y,r,b){c.save();c.beginPath();c.arc(x,y,r,0,7);c.fillStyle=b?INK:BL;c.fill();c.restore()}
+play(t=>{const tk=talk(t,'client'),k=pr(t,TM.press+.2,TM.press+1.0),KX=720,KY=FLR-4;
+ if(t<TM.earth+.0){quake(t,shake(t,TM.press+1.0,.4,26),()=>{room();box(420,300,230,230,10,'#bfe6ff',INK,10);
+  if(k<1)pile(k,KX,KY-30);else{box(KX-62,KY-120,124,120,10,'#c98f4c',INK,11);c.save();c.beginPath();c.roundRect(KX-58,KY-116,116,112,8);c.clip();['#e5727a','#3b4668','#8fb8ff','#eef2f7','#a5683a','#d9a25f'].forEach((q,i)=>{c.fillStyle=q;c.fillRect(KX-60+(i%3)*40,KY-118+Math.floor(i/3)*58,38,56)});c.restore();c.strokeStyle=INK;c.lineWidth=11;c.beginPath();c.roundRect(KX-62,KY-120,124,120,10);c.stroke()}
+  if(t>=TM.press&&t<S[3]){const o=pr(t,TM.press+1.05,TM.press+1.4),u=eio(k);plate(mix(-1500,-740,1)+mix(-700,0,u)*.0+mix(-420,KX-80-20,u)*1+720-o*700,FLR-330,40,330);plate(mix(1090,KX+66,u)+o*500,FLR-330,40,330);plate(KX-100,mix(180,KY-160,u)-o*900,200,40)}
+  const lf=t>=TM.lift&&t<TM.zen,L=on(t,4)&&t<TM.lift;let m='angry',o={talk:tk},x=330;if(t<TM.press)m=t<S[2]+1?'angry':'flat';else if(t<S[3])m='wow';else if(on(t,3)){m='ok';o.up=.95}else if(L)m='flat';
+  if(lf){x=570;m='angry';o.rot=-.32+Math.sin(t*44)*.02;o.arm=1}else if(t>=TM.zen){x=570;o.up=.6+.3*Math.sin(t*14)}
+  const w=t>=S[4]+.9&&t<TM.lift?trav(t,S[4]+.9,TM.lift-.05,330,570):null;cust(w?w.x:x,FLR-272,1.02,m,{...o,wk:w&&w.wk});
+  if(lf){c.lineCap='round';for(const[w2,q2]of[[20,INK],[10,'#f4e2b8']]){c.lineWidth=w2;c.strokeStyle=q2;c.beginPath();c.moveTo(x+92,FLR-370);c.lineTo(KX,KY-120);c.stroke()}}
+  if(lf)for(let i=0;i<4;i++){const u=(t*1.6+i/4)%1;fade(1-u,()=>{c.fillStyle='#6cc3ff';c.beginPath();c.arc(x-130-u*70,FLR-400+i*16-u*40,8,0,7);c.fill()})}})}
+ else{night();const q=t-TM.earth,u=pr(q,.35,2.2),bh=t>=TM.bh+1.2,X=640,Y=700;if(q<2.3){const r=mix(280,17,Math.pow(eio(u),.7));globeF(mix(CX+130,X,u),Y,r,1+t*.5);if(u>0&&u<1)for(let i=0;i<8;i++){const a=i*Math.PI/4,d=r+34+Math.sin(t*14)*12;arrow(mix(CX+130,X,u)+Math.cos(a)*(d+76),Y+Math.sin(a)*(d+76),mix(CX+130,X,u)+Math.cos(a)*d,Y+Math.sin(a)*d,YE,16)}}
+  else{ // 拡大鏡で見たビー玉
+   const z=eio(pr(t,S[8]-.1,S[8]+.35)),R=230,cx=X+20,cy=640;
+   if(z<=0){globeF(X,Y,17,1);c.strokeStyle=YE;c.lineWidth=7;for(let i=0;i<8;i++){const a=i*Math.PI/4+t;c.beginPath();c.moveTo(X+Math.cos(a)*36,Y+Math.sin(a)*36);c.lineTo(X+Math.cos(a)*54,Y+Math.sin(a)*54);c.stroke()}}
+   else at(cx,cy,z,()=>{c.fillStyle='#e8f4ff';c.strokeStyle=INK;c.lineWidth=30;c.beginPath();c.arc(0,0,R,0,7);c.fill();c.stroke();c.strokeStyle='#cfd6e2';c.lineWidth=14;c.stroke();c.save();c.beginPath();c.arc(0,0,R-10,0,7);c.clip();
+     if(!bh){globeF(0,0,120,1);c.strokeStyle=RE;c.lineWidth=9;c.beginPath();c.moveTo(0,0);c.lineTo(120,0);c.stroke();tx('約9mm',62,-36,50,RE,{st:WH})}
+     else{const g=c.createRadialGradient(0,0,60,0,0,230);g.addColorStop(0,'#1a1140');g.addColorStop(1,'#6a55b8');c.fillStyle=g;c.fillRect(-R,-R,2*R,2*R);const e=pr(t,TM.eye+.35,TM.eye+.6),bl=(t>TM.eye+1.0&&t<TM.eye+1.12);c.fillStyle='#17130f';c.beginPath();c.arc(0,0,120,0,7);c.fill();if(e>0){c.save();c.beginPath();c.arc(0,0,130,0,7);c.restore();c.save();c.scale(1,bl?.12:e);c.fillStyle='#fffdf2';c.beginPath();c.ellipse(0,-6,62,40,0,0,7);c.fill();c.fillStyle='#2f8f83';c.beginPath();c.arc(-14,-4,25,0,7);c.fill();c.fillStyle='#17130f';c.beginPath();c.arc(-14,-4,12,0,7);c.fill();c.restore()}c.save();c.rotate(-.18);c.strokeStyle='#ff9f1c';c.lineWidth=20;c.beginPath();c.ellipse(0,30,186,44,0,-.12*Math.PI,1.12*Math.PI);c.stroke();c.strokeStyle='#ffd60a';c.lineWidth=6;c.stroke();c.restore()}
+     c.restore();c.save();c.rotate(.8);box(R+14,-22,180,44,20,'#7a4a24',INK,11);c.restore()})}
+  let m=q<2.3?'wow':'flat',o={talk:tk,rot:Math.sin(t*1.4)*.06};if(q>.2&&q<2.3)o.up=.8;if(on(t,7))m='flat';if(t>=TM.eye)m='wow';if(t>=S[9])m='flat';
+  cust(q<2.3?mix(150,230,eio(pr(q,0,1))):230,790+Math.sin(t*2)*12,1.0,m,o)}
+ header();if(on(t,4)){const w=t>=TM.lift?1:0;card('重さ','500kg のまま',CX,330,720)}if(on(t,8)&&t<TM.bh)card('地球の 半径','約9mm',CX,310,700);
+ pop2(t,'ギュギュギュ',TM.press+.2,TM.press+.95,CX,330,120);pop2(t,'ガシャン！！',TM.press+1.0,S[3],CX,330,140,{col:RE});pop2(t,'ふんぬーー！',TM.lift,S[5],340,640,84,{col:WH});pop2(t,'ギュゥゥゥ……',TM.earth+.35,TM.earth+2.2,CX+110,1200,110);pop2(t,'ポロッ',TM.earth+2.3,S[7],660,560,120,{col:WH});pop2(t,'パチッ',TM.eye+.35,S[9],850,350,120);
+ clerkIn(t,150,1130)},()=>[[TM.press+.1,S[3]],[TM.lift+.1,S[5]],[TM.earth+.1,S[7]],[TM.eye+.1,S[9]]]);

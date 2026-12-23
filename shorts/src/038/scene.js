@@ -1,0 +1,27 @@
+// No.038「鏡が逆」 ふつうの鏡は左右を入れかえていない。鏡に向かって右の物は右、左の物は左に映り、入れかわるのは前と後ろ。鏡に映る顔と、他の人から見える顔は左右が逆
+const tuft=(x,y,s,e,t)=>at(x,y,1,()=>{c.scale(s*e,s);c.fillStyle='#5b3a20';c.strokeStyle=INK;c.lineWidth=9;c.lineJoin='round';c.beginPath();c.moveTo(-30,24);c.quadraticCurveTo(-10,-50,64,-66+Math.sin(t*5)*4);c.quadraticCurveTo(38,-34,62,-16);c.quadraticCurveTo(30,-8,34,34);c.closePath();c.fill();c.stroke()});
+// 上半身。back: 後ろ姿。hs: [左手,右手] の位置（肩からの差。null で下げる）、e: 寝ぐせとほくろの側
+function bust(x,y,s,t,o){at(x,y,s,()=>{c.lineCap=c.lineJoin='round';box(-150,120,300,420,110,'#ffb703',INK,14);if(!o.front){tuft(92,-128,1.25,1,t)}
+ c.fillStyle='#ffe0c2';c.strokeStyle=INK;c.lineWidth=14;c.beginPath();c.arc(0,-20,150,0,7);c.fill();c.stroke();
+ if(o.front){const e=o.e;c.save();c.translate(0,0);c.scale(e,1);c.translate(0,0);c.fillStyle=INK;for(const a of[-48,48]){c.beginPath();c.arc(a,-26,o.m=='wow'?22:15,0,7);c.fill()}c.lineWidth=12;c.beginPath();c.moveTo(-76,-84);c.lineTo(-26,-78);c.moveTo(26,-100);c.lineTo(78,-88);c.stroke();c.beginPath();c.arc(74,32,10,0,7);c.fill();c.beginPath();if(o.talk||o.m=='wow'){c.fillStyle='#8a2f3a';c.ellipse(4,56,28,34,0,0,7);c.fill();c.stroke()}else if(o.m=='ok'){c.arc(4,30,36,.15*Math.PI,.85*Math.PI);c.stroke()}else{c.moveTo(-28,58);c.lineTo(36,54);c.stroke()}c.restore();tuft(e*92,-128,1.25,e,t)}
+ [-1,1].forEach((e,i)=>{const h=o.hs[i];if(!h)return;for(const[w,q]of[[54,INK],[30,o.front?'#ffb703':'#ffb703']]){c.lineWidth=w;c.strokeStyle=q;c.beginPath();c.moveTo(e*128,190);c.quadraticCurveTo(e*235,(190+h[1])/2+30,h[0],h[1]);c.stroke()}c.fillStyle='#ffe0c2';c.strokeStyle=INK;c.lineWidth=11;c.beginPath();c.arc(h[0],h[1],36,0,7);c.fill();c.stroke()})})}
+function mirror(f){box(170,240,740,700,40,'#a5683a',INK,14);c.save();c.beginPath();c.roundRect(208,278,664,624,18);c.fillStyle='#dff3fb';c.fill();c.clip();c.fillStyle='rgba(255,255,255,.35)';c.beginPath();c.moveTo(230,560);c.lineTo(520,270);c.lineTo(600,270);c.lineTo(230,640);c.fill();f();c.restore();c.strokeStyle=INK;c.lineWidth=10;c.beginPath();c.roundRect(208,278,664,624,18);c.stroke()}
+play(t=>{const tk=talk(t,'client');c.fillStyle='#bfe8df';c.fillRect(-60,206,W+120,H);c.strokeStyle='#a5d8cd';c.lineWidth=6;for(let i=0;i<9;i++){c.beginPath();c.moveTo(i*140,206);c.lineTo(i*140,H);c.stroke()}for(let i=0;i<13;i++){c.beginPath();c.moveTo(0,240+i*140);c.lineTo(W,240+i*140);c.stroke()}
+ const diag=on(t,5);
+ if(diag&&t>=TM.zengo){ // 横から見た図
+  box(60,300,960,800,40,WH,INK,11);const u=eio(pr(t,TM.zengo,TM.zengo+.45));box(522,430,36,470,10,'#8fd4ff',INK,9);tx('鏡',CX,372,64,INK,{sw:0});
+  const prof=(x,d,al)=>{c.save();c.globalAlpha=al;c.translate(x,640);c.scale(d,1);c.lineJoin='round';box(-88,125,176,190,70,'#ffb703',INK,12);c.fillStyle='#ffe0c2';c.strokeStyle=INK;c.lineWidth=12;c.beginPath();c.arc(0,0,118,-.16*Math.PI,1.88*Math.PI);c.moveTo(104,-58);c.lineTo(152,6);c.lineTo(112,34);c.stroke();c.beginPath();c.arc(0,0,118,0,7);c.fill();c.beginPath();c.moveTo(104,-50);c.lineTo(152,6);c.lineTo(108,34);c.fill();c.fillStyle=INK;c.beginPath();c.arc(62,-22,13,0,7);c.fill();c.lineWidth=11;c.beginPath();c.moveTo(56,56);c.lineTo(92,52);c.stroke();c.fillStyle='#5b3a20';c.beginPath();c.moveTo(-70,-94);c.quadraticCurveTo(-120,-190,-40,-196);c.quadraticCurveTo(-52,-150,-6,-116);c.closePath();c.fill();c.stroke();c.restore()};
+  prof(280,1,1);prof(mix(280,800,u),mix(1,-1,u)||.02,.35+.65*u);
+  if(u>.95){for(const[x,d]of[[280,1],[800,-1]]){tx('前',x+d*130,1005,72,RE,{sw:0});tx('うしろ',x-d*78,1005,56,BL,{sw:0})}}}
+ else{const fl=t<TM.flip+.35?1:mix(1,-1,eio(pr(t,TM.flip+.35,TM.flip+.75))),nor=diag||t<TM.flip+.35,e=diag?1:fl;let hs=[null,null],m='flat';
+  if(on(t,3)&&t<TM.are-.1)m='ok';
+  // 手は、鏡の中の寝ぐせ（左）へ伸びる
+  if(t>=S[3]&&t<S[5]){const k=eio(pr(t,S[3]+.1,S[3]+.6)),w=Math.sin(t*13)*24;if(t<TM.are+.75)hs=[[mix(-190,-120,k)+w*.6,mix(180,-150,k)+w],null];else{const q=eio(pr(t,TM.are+.75,TM.are+.95));hs=[[-126+w,-146+Math.abs(w)*.8],t>=TM.miss+.2?[mix(190,-20,eio(pr(t,TM.miss+.2,TM.miss+.5)))+w*.7,mix(180,-196,eio(pr(t,TM.miss+.2,TM.miss+.5)))+Math.abs(w)]:null]}m=t<TM.are?'ok':'wow';if(on(t,4))m='wow'}
+  if(on(t,6))m='flat';if(t>=TM.gaan)m='wow';if(t>=S[8])m='wow';if(diag&&t<TM.zengo)hs=[null,[170,-70]];
+  const ref=nor?hs:[hs[1]&&[-hs[1][0],hs[1][1]],hs[0]&&[-hs[0][0],hs[0][1]]],z=t>=S[6]?1+.16*eio(pr(t,S[6],S[6]+.8)):1;
+  quake(t,shake(t,TM.gaan+.1,.5,22),()=>{mirror(()=>{if(t>=TM.gaan){c.fillStyle='#7f8fd0';c.fillRect(200,270,700,650);c.strokeStyle='#5366b3';c.lineWidth=9;for(let i=0;i<16;i++){c.beginPath();c.moveTo(220+i*42,270);c.lineTo(220+i*42,340+hash(i)*150);c.stroke()}}
+    c.save();c.translate(CX,680);c.scale(Math.abs(fl)<.05&&!diag?.05:Math.abs(diag?1:fl),1);bust(0,0,.92*z,t,{front:true,e:e<0?-1:1,m,talk:tk&&t>=S[3],hs:ref});c.restore()});
+   bust(CX,1130,.92,t,{hs});box(200,1300,680,760,60,'#8a5a30',INK,14);box(250,1350,580,700,36,'#a5683a',INK,8);
+   if(diag){const k=pr(t,S[5]+.5,S[5]+.9);for(const[l,x,q]of[['右',800,RE],['左',280,BL]]){at(x,560,back(k),()=>tx(l,0,0,110,q,{f:DG,st:WH}));at(x,1010,back(k),()=>tx(l,0,0,110,q,{f:DG,st:WH}));fade(k,()=>{c.setLineDash([18,14]);c.strokeStyle=q;c.lineWidth=12;c.beginPath();c.moveTo(x,925);c.lineTo(x,650);c.stroke();c.setLineDash([])})}}})}
+ header();pop2(t,'クルッ',TM.flip+.3,S[3],CX,330,130);pop2(t,'スカッ スカッ',TM.miss,S[4],CX,330,120,{col:WH});pop2(t,'ガーン！！',TM.gaan+.1,S[8],CX,350,160,{col:RE});
+ clerkIn(t,150,1130)},()=>[[TM.flip+.1,S[3]],[TM.miss+.05,S[4]],[TM.gaan+.1,S[8]]]);

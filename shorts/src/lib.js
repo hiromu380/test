@@ -143,3 +143,11 @@ function bubble(x,y,s=1){c.fillStyle='rgba(190,230,255,.22)';c.strokeStyle='#cfe
 function clip(x,y,w,h,f){c.save();c.beginPath();c.rect(x,y,w,h);c.clip();f();c.restore()}
 // 夜空の背景に、柱などの下の端を溶かす
 function melt(x,w,y0=1130,y1=1370){c.save();const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0c1238');g.addColorStop(1,'#26326e');c.fillStyle=g;for(let y=y0;y<y1;y+=8){c.globalAlpha=Math.min(1,(y-y0)/(y1-y0-40));c.fillRect(x,y,w,8)}c.restore()}
+// ---- No.033 以降の部品 ----
+// 車。足もと（タイヤの下）の中央が (x,y)、右向き。o: d 進んだ距離(px)、mood/talk/up 運転する客（null なら無人）、rot
+function carF(x,y,s,col='#1f8fff',o={}){at(x,y,s,()=>{c.strokeStyle=INK;c.lineWidth=11;c.lineJoin='round';c.fillStyle='#d5efff';c.beginPath();c.moveTo(-150,-150);c.lineTo(-105,-275);c.lineTo(85,-275);c.lineTo(150,-150);c.closePath();c.fill();if(o.mood){c.save();c.clip();cust(10,-155,.72,o.mood,{talk:o.talk,up:o.up||0});c.restore()}c.beginPath();c.moveTo(-150,-150);c.lineTo(-105,-275);c.lineTo(85,-275);c.lineTo(150,-150);c.closePath();c.stroke();
+ c.fillStyle=col;c.beginPath();c.roundRect(-240,-160,480,120,[30,46,24,24]);c.fill();c.stroke();box(196,-136,40,34,10,'#ffe98a',INK,8);box(-238,-136,26,34,8,RE,INK,8);
+ for(const e of[-135,135]){c.fillStyle='#2b3350';c.beginPath();c.arc(e,-42,46,0,7);c.fill();c.stroke();c.fillStyle='#cfd6e2';c.beginPath();c.arc(e,-42,20,0,7);c.fill();c.save();c.translate(e,-42);c.rotate((o.d||0)/46/s);c.lineWidth=7;c.beginPath();c.moveTo(-18,0);c.lineTo(18,0);c.moveTo(0,-18);c.lineTo(0,18);c.stroke();c.restore();c.lineWidth=11}},o.rot||0)}
+function room(){c.fillStyle='#ffeccc';c.fillRect(-60,206,W+120,H);c.fillStyle='#ffe0b0';for(let i=-1;i<9;i++)c.fillRect(i*150-20,206,75,H);c.fillStyle='#c08a55';c.fillRect(-60,FLR,W+120,H);c.fillStyle='#9a6c40';c.fillRect(-60,FLR,W+120,20)}
+function tears(t,x,y,s=1){for(const e of[-1,1])for(let i=0;i<4;i++){const u=(t*1.1+i/4+(e>0?.12:0))%1;fade(1-u*.6,()=>{c.fillStyle='#6cc3ff';c.beginPath();c.arc(x+e*(30+u*62)*s,y+(u*u*210-u*50)*s,(9-u*2)*s,0,7);c.fill()})}}
+function treeF(x,y,s){at(x,y,s,()=>{box(-16,-170,32,170,6,'#a5683a',INK,8);c.fillStyle='#4fae5c';c.strokeStyle=INK;c.lineWidth=8;c.beginPath();c.arc(0,-220,85,0,7);c.fill();c.stroke()})}

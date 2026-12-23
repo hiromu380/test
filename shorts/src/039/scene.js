@@ -1,0 +1,21 @@
+// No.039「体重が減らない」 重力は場所で少し違い、東京あたりで50.00kgを示すはかりは赤道で約90g軽くなる（自転の遠心力と地球のふくらみ）。自転が約17倍（1日 約84分）になると、赤道では重さが0になる。体の中身は減らない
+const BELLY=k=>()=>{c.fillStyle='#ffb703';c.strokeStyle=INK;c.lineWidth=9;c.beginPath();c.ellipse(0,112,82+k*6,64+k*4,0,0,7);c.fill();c.stroke();c.lineWidth=7;c.beginPath();c.arc(0,122,6,0,7);c.stroke()};
+function scaleF(x,y,s,v){at(x,y,s,()=>{box(-210,-56,420,56,18,'#e9edf3',INK,11);box(-206,-400,30,360,4,'#8d99ae',INK,8);box(-430,-500,320,116,20,'#22304f',INK,10);tx(v,-270,-440,68,'#8ff0c0',{sw:0})})}
+function palm(x,y,s){at(x,y,s,()=>{c.lineCap='round';for(const[w,q]of[[46,INK],[26,'#a5683a']]){c.strokeStyle=q;c.lineWidth=w;c.beginPath();c.moveTo(0,0);c.quadraticCurveTo(30,-200,-10,-380);c.stroke()}c.fillStyle='#4fae5c';c.strokeStyle=INK;c.lineWidth=8;for(const a of[-2.9,-2.3,-1.57,-.85,-.25]){c.save();c.translate(-10,-380);c.rotate(a);c.beginPath();c.moveTo(0,0);c.quadraticCurveTo(100,-60,210,10);c.quadraticCurveTo(100,14,0,0);c.fill();c.stroke();c.restore()}})}
+function mikan(x,y,s){at(x,y,s,()=>{c.fillStyle='#ff9f1c';c.strokeStyle=INK;c.lineWidth=10;c.beginPath();c.ellipse(0,0,86,74,0,0,7);c.fill();c.stroke();c.fillStyle='#4fae5c';c.lineWidth=7;c.beginPath();c.moveTo(0,-70);c.quadraticCurveTo(30,-124,80,-104);c.quadraticCurveTo(54,-64,0,-70);c.fill();c.stroke()})}
+play(t=>{const tk=talk(t,'client'),X=560,q=Math.max(0,t-TM.spin),sp=pr(t,TM.spin+.1,TM.spin+2.3),kg=50*(1-Math.pow(sp,2)),zero=t>=TM.spin+2.3,trop=t>=TM.eq+.3;
+ if(!trop){room();box(80,330,250,250,10,'#bfe6ff',INK,10);scaleF(X,FLR,1,'50.00kg');cust(X,FLR-56-270,1.08,'angry',{talk:tk,on:BELLY(1)})}
+ else if(on(t,7)){ // 地球が速く回って、赤道の人が浮く
+  night();const R=290,Y=800,a=t*3.4;globeF(CX,Y,R,a%6.283,0,true);c.strokeStyle=YE;c.lineWidth=8;c.setLineDash([20,16]);c.beginPath();c.ellipse(CX,Y,R,R*.16,0,0,Math.PI);c.stroke();c.setLineDash([]);c.save();c.translate(CX+R+86+Math.sin(t*3)*8,Y);c.rotate(Math.PI/2);cust(0,0,.42,'wow',{up:.8,on:BELLY(1)});c.restore();c.save();c.strokeStyle='#8ff0c0';c.lineWidth=20;c.lineCap='round';c.beginPath();c.ellipse(CX,Y-R-46,150,34,0,.15*Math.PI,.95*Math.PI);c.stroke();c.restore();arrow(CX+138,Y-R-30,CX+172,Y-R-62,'#8ff0c0',16)}
+ else{ // 赤道。太陽は回転に合わせて空を横切る
+  const g=c.createLinearGradient(0,206,0,FLR);g.addColorStop(0,'#2f9df4');g.addColorStop(1,'#c6eeff');c.fillStyle=g;c.fillRect(-60,206,W+120,H);const fast=t>=TM.spin,ph=fast?(q<2.3?q*q*.32:1.69+(q-2.3)*1.2)%1:0,sx=fast?mix(200,1240,(ph+.0)%1):200;if(!fast)sunF(200,420,86,'ok',t);else for(const o of[0,-1]){const p=(ph+.0)+o;sunF(200+p*1180+(o?0:0),420-Math.sin(Math.max(0,Math.min(1,p+.1))*Math.PI)*70,86,'ok',t)}
+  if(fast)for(let i=0;i<4;i++)cloud(((i*360+q*q*420+(q>2.3?0:0))%1500)-200,520+i%2*110,.4,.8);
+  c.fillStyle='#2b8fe0';c.fillRect(-60,980,W+120,120);c.fillStyle='#ffe2a3';c.fillRect(-60,1070,W+120,H);c.fillStyle='#f5cf85';c.fillRect(-60,1070,W+120,12);palm(965,FLR+10,1.25);
+  const wind=fast?Math.min(1,sp*1.2):0;if(fast){c.save();c.strokeStyle=WH;c.lineCap='round';c.lineWidth=7;c.globalAlpha=.65*wind;for(let i=0;i<12;i++){const x=((hash(i)*1500+q*q*500+q*700)%1600)-260,y=560+hash(i+8)*560;c.beginPath();c.moveTo(x,y);c.lineTo(x+170,y);c.stroke()}c.restore()}
+  const v=t<S[3]+.1?50-.09*pr(t,TM.eq+.7,TM.eq+1.1):49.91;scaleF(X-60,FLR+20,1,fast?(zero?'0.00kg':(49.91*(1-sp*sp)).toFixed(2)+'kg'):v.toFixed(2)+'kg');
+  const li=zero?46+Math.sin(t*2.6)*16:0;let m=t<S[4]?'flat':t<TM.motto?'wow':'angry',o={talk:tk,on:BELLY(1)};if(fast)m=t<S[6]?'wow':'ok';if(on(t,6))o.up=.95;else if(fast&&t<S[6])o.up=.3+.5*sp;if(t>=S[8]){m='flat';o.arm=null}if(zero)o.rot=Math.sin(t*1.7)*.06;if(t>=TM.motto&&t<S[5])o.up=.6+.2*Math.sin(t*14);
+  cust(X-60,FLR+20-56-270-li,1.08,m,o);
+  if(on(t,4))at(735,640,back(pr(t,S[4],S[4]+.25)),()=>{mikan(0,0,1.15);tx('約90g',0,140,72,YE)})
+  if(t>=S[8]+.5&&t<S[9]){const b=Math.sin(t*7)*10;arrow(180+b,FLR-190-li,355+b,FLR-190-li,RE,20)}}
+ header();if(on(t,3))card('赤道での 体重','−約90g',CX,330,760);if(on(t,7)&&t>=TM.day)card('1日の 長さ','84分',CX,330,700);pop2(t,'ポンッ',TM.eq+.3,TM.eq+1.1,CX,330,130);pop2(t,'ギュルルルル！',TM.spin+.15,TM.spin+2.2,CX,330,120);pop2(t,'ふわっ',TM.spin+2.35,S[7],CX,330,130,{col:WH});
+ clerkIn(t,150,1130)},()=>[[TM.eq+.1,S[3]],[TM.spin+.1,S[6]]]);
