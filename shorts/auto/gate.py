@@ -25,6 +25,13 @@ else:
         if float(x) > 2.5: bad(f"無音が {x} 秒続く")
     for x in re.findall(r"freeze_duration: ([\d.]+)", e):
         if float(x) > 3.2: bad(f"絵が {x} 秒止まっている")
+n = int(re.sub(r"\D", "", no)); f = f"{R}/src/{no}/script.json"
+if (n >= 4 if no[0] == "E" else 43 <= n < 1000) and os.path.exists(f):   # 新しい形（No.043・E04 から）
+    if "hook" not in json.load(open(f, encoding="utf-8")): bad("出だしが新しい形ではない（hook がない）")
+    f = f"{R}/build/{no}/timing.json"
+    if os.path.exists(f):
+        s = json.load(open(f))["S"]
+        if s[2] > 6: bad(f"本編が始まるまで {s[2]:.1f} 秒（6秒以内にする）")
 if os.path.exists(md):
     t = open(md, encoding="utf-8").read(); ti = re.search(r"## タイトル\n(.+)", t)[1]; tg = re.search(r"## タグ.*\n(.+)", t)[1].split(",")
     if len(ti) > 100: bad(f"タイトルが {len(ti)} 文字")

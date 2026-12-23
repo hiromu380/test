@@ -9,6 +9,11 @@ HI = ("clerk", ["はい", "[物理法則お客様相談室]です"], [("はい�
 def C(sub, *v, **x): return ("clerk", sub, v, x)
 def K(sub, *v, **x): return ("client", sub, v, x)
 def ask(sub, *v): return K(sub, ("ねえ！", "k", dict(s=1.1, i=1.7, gap=.18)), *v[:-1], (v[-1][0], "k", dict(end="beat1", gap=1.0)))
+def ask2(sub, *v): return K(sub, *v[:-1], (v[-1][0], "k", dict(s=1.3, end="beat1", gap=.5)))   # 新しい形の苦情。短く早口に
+def end2(word, *pre): return C([], *pre, (word, "d", dict(s=.92, p=-.05, v=1, mark="stamp", gap=.9)), lead=.12)
+def hook(cry, est=False, **o):   # 新しい出だし。最初の1行: お客様の叫び → 係の短いあいさつ。EP に open=hook("いたーーい！"), hook="S8+.1"（先に見せる本編の時刻）を書く
+    n = "お見積り課" if est else "相談室"
+    return C([f"[{cry}]"], (cry, "k", dict(st=6, gap=.1, **o)), (f"はい、{n}です。", "e" if est else "c", dict(s=1.25, mark="hi", gap=.12)), then=[["hi", [f"はい [{n}]です"]]], lead=.05)
 def end(word, *pre): return C([], *pre, (word, "d", dict(s=.92, p=-.05, v=1, mark="stamp", gap=1.2)), lead=.12)
 EP = {}
 EP["005"] = dict(title="冬が寒い", q=["冬が", "寒い"], stamp="廃止です", lines=[
@@ -570,8 +575,9 @@ if __name__ == "__main__":
         if not e["lines"]: continue
         out = []
         last = ("clerk", [], [(e["greet"][2], "d", dict(gap=1.3))], dict(lead=.35)) if "greet" in e else ("", [], [], {})
+        if "hook" in e: last[3].setdefault("rest", 1.1)
         for who, sub, voice, x in [e.get("open", HI), *e["lines"], last]:
             out.append(json.dumps(dict(speaker=who, sub=sub, **x, voice=[[t, {**T[k], **o}] for t, k, o in voice]), ensure_ascii=False))
-        d = dict(no=ep, title=e["title"], q=e["q"], stamp=e["stamp"], **(dict(greet=e["greet"][:2]) if "greet" in e else dict(next=e.get("next") or [f"{int(ep)+1:03d}", NEXT[ep]])), cast=cast if ep.isdigit() else {**cast, "clerk": {"id": 16, "name": "九州そら"}}, sheet=[".1", "beat1+.6", *e["sheet"].split(), *([] if "greet" in e else ["stamp+.5"]), "total-.3"])
+        d = dict(no=ep, title=e["title"], q=e["q"], stamp=e["stamp"], **(dict(hook=e["hook"]) if "hook" in e else {}), **(dict(greet=e["greet"][:2]) if "greet" in e else dict(next=e.get("next") or [f"{int(ep)+1:03d}", NEXT[ep]])), cast=cast if ep.isdigit() else {**cast, "clerk": {"id": 16, "name": "九州そら"}}, sheet=[".1", "beat1+.6", *e["sheet"].split(), *([] if "greet" in e else ["stamp+.5"]), "total-.3"])
         os.makedirs(f"{ROOT}/src/{ep}", exist_ok=True)
         open(f"{ROOT}/src/{ep}/script.json", "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False)[:-1] + ',\n"lines":[\n' + ",\n".join(out) + "\n]}\n")

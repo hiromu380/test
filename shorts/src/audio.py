@@ -33,7 +33,7 @@ for i, l in enumerate(lines):
         voices.append((t, x)); t += len(x) / SR
         if "end" in o: marks[o["end"]] = t
         t += o.get("gap", .2)
-    if not l["voice"]: t += 1.7
+    if not l["voice"]: t += l.get("rest", 1.7)
     E.append(t)
 total = t
 N = int(total * SR) + 1
@@ -57,7 +57,8 @@ EST = EP.startswith("E")   # お見積り課（別シリーズ）は、着信音
 if EST: chin(.05); chin(S[-1] + .15)
 else:
     ring(0.02)
-    if "greet" not in script: ring(S[-1] + .15, .55); ring(S[-1] + .95, .55)
+    if "hook" in script: ring(S[-1] + .15, .55)   # 新しい形: 1回だけ鳴らして、最初の着信音につなげる
+    elif "greet" not in script: ring(S[-1] + .15, .55); ring(S[-1] + .95, .55)
 thud(marks.get("stamp", S[-2] + .1), 1.0)   # ハンコ。stamp の印があればその瞬間に押す
 cues, mutes = {}, []   # fx.py が効果音を足し、BGM を止める区間と映像用の合図を返す
 exec(open(f"{ROOT}/src/{EP}/fx.py", encoding="utf-8").read())

@@ -106,7 +106,9 @@ function globeF(x,y,r,rot,tilt=0,axis=false){c.save();c.translate(x,y);c.rotate(
  c.fillStyle=BL;c.beginPath();c.arc(0,0,r,0,7);c.fill();c.save();c.clip();c.fillStyle='#58c46a';for(const[lo,la,p,q]of[[0,-.42,.5,.3],[.75,.2,.36,.46],[1.9,-.3,.62,.36],[2.7,.5,.3,.22],[3.7,-.15,.42,.42],[4.9,.25,.4,.5],[5.5,-.55,.4,.2]]){const a=lo+rot,z=Math.cos(a);if(z<=-.1)continue;c.beginPath();c.ellipse(Math.sin(a)*r*.95,la*r,p*r*Math.max(.12,z)*.8,q*r*.75,0,0,7);c.fill()}c.restore();c.strokeStyle=INK;c.lineWidth=8;c.beginPath();c.arc(0,0,r,0,7);c.stroke();c.restore()}
 function snow(t,k){if(k<=0)return;c.save();c.fillStyle=WH;c.globalAlpha=k;for(let i=0;i<60;i++){const x=(hash(i)*W+Math.sin(t*1.3+i)*30+W)%W,y=(hash(i+50)*FLR+t*(90+90*hash(i+9)))%FLR;if(y<214)continue;c.beginPath();c.arc(x,y,5+7*hash(i+3),0,7);c.fill()}c.restore()}
 // 1話分の進行。scene: 本編を描く関数、quiet: 字幕を消す区間 [[開始,終了]]
-function play(scene,quiet=()=>[]){window.render=t=>{c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;const n=S.length-1;if(t<S[2])intro(t);else if(t<S[n-1])scene(t);else outro(t);if(!quiet().some(([a,b])=>t>=a&&t<b))sub(t)}}
+// M.hook: 新しい出だし（No.043〜）。最初の1行のあいだ、本編のその時刻（例 'S8+.1'）の絵を先に見せる
+function when(e){const[,k,d]=/^([A-Za-z]\w*?)([+-][\d.]+)?$/.exec(e),i=/^([SE])(\d+)$/.exec(k);return(i?TM[i[1]][i[2]]:TM[k])+Number(d||0)}
+function play(scene,quiet=()=>[]){window.render=t=>{c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;const n=S.length-1;if(M.hook&&t<S[1])scene(when(M.hook)+t);else if(t<S[2])intro(t);else if(t<S[n-1])scene(t);else outro(t);if(!quiet().some(([a,b])=>t>=a&&t<b))sub(t)}}
 
 // ---- No.012 の動物（No.020 でも使う） ----
 function hen(x,y,s,t,run){at(x,y+(run?-Math.abs(Math.sin(t*18))*14:0),s,()=>{c.strokeStyle=INK;c.lineWidth=8;c.lineCap='round';c.lineJoin='round';const w=run?Math.sin(t*26)*22:0;c.strokeStyle='#e08a1e';c.lineWidth=11;c.beginPath();c.moveTo(-14,-52);c.lineTo(-18+w,0);c.lineTo(-38+w,0);c.moveTo(22,-52);c.lineTo(24-w,0);c.lineTo(4-w,0);c.stroke();c.strokeStyle=INK;c.lineWidth=8;
