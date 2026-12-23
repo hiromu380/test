@@ -60,14 +60,33 @@ function tag(s,x,y,k,col=WH){at(x,y,k,()=>{c.font=`800 50px ${F}`;const w=c.meas
 const FLR=1200;
 function eio(u){return u*u*(3-2*u)}
 const on=(t,i)=>t>=S[i]&&t<S[i+1],talk=(t,who)=>{const i=S.findIndex((s,n)=>t>=s&&t<E[n]);return i>=0&&L[i].speaker==who&&TM.mouth[Math.floor(t*30)]>.045};
-// 客。mood: ok/flat/angry/wow。o: up 両手, ph 走る足の位相, rot, face 顔色, talk 口パク, arm 片手だけ上げる
-function cust(x,y,s,mood,o={}){at(x,y,s,()=>{const up=o.up||0,f=[-1,1].map(e=>o.ph==null?[e*(24+up*14),250]:[e*8+Math.cos(o.ph+(e>0?Math.PI:0))*62,240-Math.max(0,Math.sin(o.ph+(e>0?Math.PI:0)))*46]);
- const lim=()=>{c.beginPath();for(const[i,e]of[[0,-1],[1,1]]){const u=o.arm===e?1:up;c.moveTo(e*24,165);c.lineTo(f[i][0],f[i][1]);c.moveTo(e*45,45);c.lineTo(e*(70+u*45),110-u*170)}c.stroke()};
- c.lineCap='round';c.lineWidth=34;c.strokeStyle=WH;lim();c.lineWidth=20;c.strokeStyle=INK;lim();
- c.fillStyle=o.shirt||'#ffb703';c.lineWidth=9;c.beginPath();c.roundRect(-55,0,110,175,40);c.fill();c.stroke();c.fillStyle=o.face||'#ffe0c2';c.beginPath();c.arc(0,-70,68,0,7);c.fill();c.stroke();
+// 客。mood: ok/flat/angry/wow。o: up 両手, wk 歩き（gait の o）, rot, face 顔色, talk 口パク, arm 片手だけ上げる
+function cust(x,y,s,mood,o={}){at(x,y,s,()=>{const up=o.up||0,g=o.wk&&gait(o.wk,s),fs=g?g.dir*13:0,hand=e=>{const u=o.arm===e?1:up;c.moveTo(e*45,45);c.lineTo(e*(70+u*45),110-u*170)};
+ const ink=(f,w=20)=>{c.lineCap=c.lineJoin='round';c.lineWidth=w+14;c.strokeStyle=WH;f();c.lineWidth=w;c.strokeStyle=INK;f()};
+ // 奥の手足 → 体 → 手前の手足
+ if(g){const free=e=>!up&&o.arm!==e,n=-g.dir;ink(()=>g.leg(1));ink(()=>g.leg(0));c.save();g.lean();ink(()=>{if(free(-n))g.arm(1);else{c.beginPath();hand(-n);c.stroke()}if(!free(n)){c.beginPath();hand(n);c.stroke()}else g.arm(0)})}
+ else ink(()=>{c.beginPath();for(const e of[-1,1]){c.moveTo(e*24,165);c.lineTo(e*(24+up*14),250);hand(e)}c.stroke()});
+ const bw=g?48:55;c.lineJoin='miter';c.fillStyle=o.shirt||'#ffb703';c.lineWidth=9;c.strokeStyle=INK;c.beginPath();c.roundRect(-bw,0,bw*2,175,40);c.fill();c.stroke();if(g&&!up&&o.arm!==-g.dir){c.lineJoin='round';c.lineWidth=20;g.arm(0);c.lineWidth=9}
+ c.fillStyle=o.face||'#ffe0c2';c.beginPath();c.arc(0,-70,68,0,7);c.fill();c.stroke();c.save();c.translate(fs,0);
  c.fillStyle=INK;for(const e of[-22,22]){c.beginPath();c.arc(e,-72,mood=='wow'?11:8,0,7);c.fill()}c.lineWidth=7;
  if(mood=='angry'){c.beginPath();c.moveTo(-40,-104);c.lineTo(-12,-92);c.moveTo(40,-104);c.lineTo(12,-92);c.stroke()}
- c.beginPath();if(o.talk||mood=='wow'&&o.talk!==false){c.ellipse(0,-36,17,22,0,0,7);c.fill()}else if(mood=='ok')c.arc(0,-52,16,.15*Math.PI,.85*Math.PI);else{c.moveTo(-14,-38);c.lineTo(14,-38)}c.stroke();if(o.on)o.on()},o.rot||0)}
+ c.beginPath();if(o.talk||mood=='wow'&&o.talk!==false){c.ellipse(0,-36,17,22,0,0,7);c.fill()}else if(mood=='ok')c.arc(0,-52,16,.15*Math.PI,.85*Math.PI);else{c.moveTo(-14,-38);c.lineTo(14,-38)}c.stroke();c.restore();if(o.on)o.on(fs);if(g)c.restore()},o.rot||0)}
+// 歩き・走り。足は「地面を進んだ距離」から決めるので、足がすべらない。
+// o.d: 進んだ距離(px)、o.dir: 1 右へ／-1 左へ、o.run: 走る、o.st: 歩幅の倍率、o.k: 動きの大きさ 0〜1（歩き始めと止まるとき）、o.sl: 地面の坂（ラジアン。右上がりが正）
+const HIP=160,FOOT=250,LEG=48.5; // 腰の高さ、足もと、ももとすねの長さ（体の座標）
+function gait(o,s){const run=o.run,dir=o.dir||1,k=o.k??1,A=(run?52:42)*(o.st||1),D=run?.38:.6,cyc=2*A/D,p=o.d/s/cyc,md=x=>x-Math.floor(x),tn=Math.tan(o.sl||0);
+ const foot=i=>{const u=md(p+i*.5);let x,h=0,r=0;if(u<D){x=A*(1-2*u/D);r=u>D*.75?(u/D-.75)*1.6:0}else{const w=(u-D)/(1-D),q=w*w*(3-2*w);x=mix(-A,A,q);h=(run?50:24)*Math.sin(Math.PI*Math.pow(w,run?.72:.85));r=(run?1.15:.55)*Math.sin(Math.PI*Math.pow(w,.6))*(1-w)+(w>.7?-(w-.7)*.7:0)}
+  return{x:x*k*dir,y:FOOT-h*k-x*k*dir*tn,r:r*k,st:u<D}};
+ const F=[foot(0),foot(1)];let hy=HIP+(run?7:1)*k-(run?8*(1+Math.cos(4*Math.PI*(p-(D+.5)/2)))*k:0);for(const f of F)if(f.st)hy=Math.max(hy,f.y-Math.sqrt(Math.max(0,4*LEG*LEG-f.x*f.x))+.5);
+ const bend=(ax,ay,bx,by,l,e)=>{const dx=bx-ax,dy=by-ay,q=Math.min(2*l-.1,Math.hypot(dx,dy))||1,h=Math.sqrt(l*l-q*q/4),n=Math.hypot(dx,dy)||1;return[(ax+bx)/2+e*h*dy/n,(ay+by)/2-e*h*dx/n]};
+ const lean=(run?.15:.045)*k*dir;
+ return{dir,p,F,leg(i){const f=F[i],[a,b]=bend(0,hy,f.x,f.y,LEG,dir);c.beginPath();c.moveTo(0,hy);c.lineTo(a,b);c.lineTo(f.x,f.y);c.lineTo(f.x+dir*17*Math.cos(f.r),f.y+17*Math.sin(f.r)-dir*17*tn*(f.st?1:0));c.stroke()},
+  // 上半身は腰を中心に前へかたむける
+  lean(){c.translate(0,hy);c.rotate(lean);c.translate(0,-HIP)},
+  arm(i){const w=-Math.cos(2*Math.PI*(p+i*.5-(run?.02:0)))*k,a=(run?.95:.6)*w,e=(run?1.75:.35+.25*Math.max(0,w)),x0=dir*(i?6:-4),y0=52,x1=x0+dir*Math.sin(a)*40,y1=y0+Math.cos(a)*40;c.beginPath();c.moveTo(x0,y0);c.lineTo(x1,y1);c.lineTo(x1+dir*Math.sin(a+e)*38,y1+Math.cos(a+e)*38);c.stroke()}}}
+// 歩いて移動する。時刻 a〜b で x0 → x1。最初と最後だけゆっくり。{x, wk} を返す（動いていないとき wk は null）
+const trap=(u,k=.14)=>{const v=1/(1-k);return u<k?v*u*u/2/k:u>1-k?1-v*(1-u)*(1-u)/2/k:v*(u-k/2)};
+function trav(t,a,b,x0,x1,o={}){const x=mix(x0,x1,trap(pr(t,a,b)));return{x,wk:t>a&&t<b&&x0!=x1?{d:Math.abs(x-x0),dir:Math.sign(x1-x0),k:Math.min(1,(t-a)/.1,(b-t)/.14),...o}:null}}
 // 図の横に出る小さな客（話しているときだけ）
 function side(t,mood,o={}){const i=S.findIndex((s,n)=>t>=s&&t<E[n]);if(i>=0&&L[i].speaker=='client')cust(900,1080,.72*back(pr(t,S[i],S[i]+.2)),mood,{talk:talk(t,'client'),...o})}
 function clerkIn(t,x=150,y=1130){const i=S.findIndex((s,n)=>t>=s&&t<E[n]);if(i>=0&&L[i].speaker=='clerk')cl0(t,x,y,.42,true)}
@@ -118,7 +137,7 @@ function cloudG(x,y,s,col){c.fillStyle=col;c.beginPath();for(const[dx,dy,r]of[[-
 function house(x,y,s){at(x,y,s,()=>{box(-130,-190,260,190,6,'#fff3dc',INK,9);c.fillStyle='#d9534f';c.strokeStyle=INK;c.lineWidth=9;c.lineJoin='round';c.beginPath();c.moveTo(-170,-180);c.lineTo(0,-310);c.lineTo(170,-180);c.closePath();c.fill();c.stroke();box(-100,-150,80,70,6,'#9fd6ff',INK,8);box(30,-130,70,130,6,'#a5683a',INK,8)})}
 // ---- No.021 以降の部品（cust の o.shirt: 服の色、o.on: 体の座標で上に描き足す関数） ----
 const SHIRT=['#5aa9e6','#7bc67e','#ef8fa8','#b79ced','#f28f6b','#8fd3c8'];
-const OLD=()=>{c.fillStyle='#f1f1f1';c.strokeStyle=INK;c.lineWidth=7;for(const e of[-1,1]){c.beginPath();for(const[x,y,r]of[[62,-92,24],[70,-62,22],[46,-124,20]]){c.moveTo(e*x+r,y);c.arc(e*x,y,r,0,7)}c.stroke();c.fill()}c.lineWidth=6;c.beginPath();for(const e of[-1,1]){c.moveTo(e*22+20,-72);c.arc(e*22,-72,20,0,7)}c.moveTo(-3,-72);c.lineTo(3,-72);c.stroke();c.fillStyle='#fff';c.lineWidth=5;c.beginPath();c.moveTo(-30,-48);c.quadraticCurveTo(0,-62,30,-48);c.quadraticCurveTo(0,-38,-30,-48);c.fill();c.stroke()};
+const OLD=(fs=0)=>{c.fillStyle='#f1f1f1';c.strokeStyle=INK;c.lineWidth=7;for(const e of[-1,1]){c.beginPath();for(const[x,y,r]of[[62,-92,24],[70,-62,22],[46,-124,20]]){c.moveTo(e*x+r,y);c.arc(e*x,y,r,0,7)}c.stroke();c.fill()}c.save();c.translate(fs,0);c.lineWidth=6;c.beginPath();for(const e of[-1,1]){c.moveTo(e*22+20,-72);c.arc(e*22,-72,20,0,7)}c.moveTo(-3,-72);c.lineTo(3,-72);c.stroke();c.fillStyle='#fff';c.lineWidth=5;c.beginPath();c.moveTo(-30,-48);c.quadraticCurveTo(0,-62,30,-48);c.quadraticCurveTo(0,-38,-30,-48);c.fill();c.stroke();c.restore()};
 function fishF(x,y,s,rot=0,flip=1,col='#ff8a3c',mood='ok'){at(x,y,s,()=>{c.scale(flip,1);c.fillStyle=col;c.strokeStyle=INK;c.lineWidth=9;c.lineJoin='round';c.beginPath();c.moveTo(62,0);c.lineTo(118,-44);c.lineTo(118,44);c.closePath();c.fill();c.stroke();c.beginPath();c.ellipse(0,0,84,48,0,0,7);c.fill();c.stroke();c.fillStyle=WH;c.beginPath();c.arc(-42,-10,17,0,7);c.fill();c.lineWidth=6;c.stroke();c.fillStyle=INK;c.beginPath();c.arc(-45,-9,mood=='ok'?8:5,0,7);c.fill();c.lineWidth=7;c.beginPath();if(mood=='ok')c.arc(-66,12,12,.1,1.6);else c.ellipse(-68,16,7,10,0,0,7);c.stroke()},rot)}
 function bubble(x,y,s=1){c.fillStyle='rgba(190,230,255,.22)';c.strokeStyle='#cfeaff';c.lineWidth=9*s;c.beginPath();c.arc(x,y,108*s,0,7);c.fill();c.stroke()}
 function clip(x,y,w,h,f){c.save();c.beginPath();c.rect(x,y,w,h);c.clip();f();c.restore()}

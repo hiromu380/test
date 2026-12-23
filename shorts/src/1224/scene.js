@@ -30,7 +30,7 @@ play(t=>{if(t<S[5]||t>=S[9]){const come=TM.come+.12,bk=TM.hush+.45,ld=TM.come+.3
    const here=t>=come&&t<TM.go+.05;
    let m='flat',up=0,x=t>=S[9]?650:CXX,bow=0,arm=0;if(t<TM.wait)m='angry';else if(t<S[3])m='flat';else if(t<S[5])m=t>=S[4]?'wow':'flat';
    else if(t<TM.come){m='angry';up=.7+.2*Math.sin(t*14)}else if(t<S[11])m=t<ld?'flat':t<ld+.6?'wow':'flat';else if(t<S[12])m=t>=TM.mob?'wow':'flat';else if(t<TM.go){m='wow';up=.75+.25*Math.sin(t*20)}else if(t<TM.pre)m='flat';else if(t<bk){m='angry';up=.75+.2*Math.sin(t*16)}else m=t<bk+.75?'wow':'ok';
-   cust(x+(on(t,4)?Math.sin(t*16)*26:0),FLR-250,1,m,{up,talk:talk(t,'client')});
+   cust(x,FLR-250,1,m,{up,wk:on(t,4)?{d:0,k:0,dir:Math.sin((t-S[4])*8)<0?1:-1}:null,talk:talk(t,'client')});
    if(here){const u=pr(t,come,ld),y=mix(-200,FLR-250,u*u);santa(300,y,1.04,{bow:t>=TM.come+1.25&&t<TM.come+1.75||on(t,10)&&t>=E[10]-.65})}
    if(t>=TM.go+.03&&t<TM.go+.26)zip(300,1050,-120,460,pr(t,TM.go+.1,TM.go+.26));if(t>=bk+.05)gift(330,FLR+50,1.35*back(pr(t,bk+.05,bk+.3)));if(t>=bk&&t<bk+.24)zip(-120,460,330,1080,pr(t,bk+.08,bk+.24))});
   header();

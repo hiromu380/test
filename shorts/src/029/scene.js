@@ -10,11 +10,11 @@ play(t=>{const tk=talk(t,'client'),cr=eio(pr(t,TM.clear+.15,TM.clear+1.1)),bl=pr
  else{park();const seen=t>=TM.eyes+.1,k=back(pr(t,TM.eyes+.1,TM.eyes+.4));
   if(!seen){fade(1-cr,()=>cust(X,Y,1.08,t<TM.clear?'angry':'ok',{talk:tk}));if(cr>0)ghost(X,Y-(on(t,3)?Math.abs(Math.sin(t*8))*26:0),1.08,cr*.8)}
   // オニ: 左から来て、通りすぎて、止まって、ふり返る
-  const o=TM.oni,on1=t>=o;let ox=-150,ph=null,om='flat',jump=0;if(on1){const a=pr(t,o+.05,o+1.25),b=pr(t,o+1.85,o+2.35);ox=mix(-140,385,a);if(a<1)ph=-t*12;if(t>=o+1.25)om='flat';if(b>0)ox=mix(385,420,b);if(b>0&&b<1)ph=-t*10;if(t>=o+3.0){om='wow';jump=1}}
+  const o=TM.oni,on1=t>=o;let ox=-150,wk=null,om='flat',jump=0;if(on1){const a=trav(t,o,o+1.3,-85,385,{st:1.2}),b=trav(t,o+1.85,o+2.35,385,420,{st:.6});ox=a.x;wk=a.wk;if(t>=o+1.25)om='flat';if(t>=o+1.85){ox=b.x;wk=b.wk}if(t>=o+3.0){om='wow';jump=1}}
   const bob=t>=S[8]&&t<S[9]?-Math.abs(Math.sin(t*8))*24:0,shy=on1&&t<S[10]?Math.sin(t*50)*2:0;
   let lk=[0,0];if(on1){const d=Math.max(-1,(ox-X)/260);lk=[14*Math.max(-1,d),0];if(t>=o+1.35&&t<o+2.9)lk=[Math.sin((t-o)*5.5)>0?12:-12,-6*(t<o+2.1)];if(t>=o+2.4)lk=[-14,0]}
   if(seen)at(X+shy,Y+bob+0,1.08*k,()=>EY(t,lk));if(on(t,10)&&tk)at(X,Y,1.08,()=>{});
-  if(on1)cust(ox,Y,1.08,om,{shirt:'#e5484d',face:'#ffb9a0',ph,on:oniK,arm:jump?1:null,talk:jump&&t<S[10]?undefined:false});
+  if(on1)cust(ox,Y,1.08,om,{shirt:'#e5484d',face:'#ffb9a0',wk,on:oniK,arm:jump?1:null,talk:jump&&t<S[10]?undefined:false});
   if(t>=o+1.3&&t<o+3.0){const u=(t-o-1.3);tx('じーっ',ox-30,Y-250,76,WH,{f:DG})}
   if(t>=S[10])at(X,Y-280,back(pr(t,S[10],S[10]+.2)),()=>tx('！？',0,0,110,RE,{f:DG}))}
  header();pop2(t,'スゥ……',TM.clear+.3,S[3],X,560,120,{col:WH});pop2(t,'ポンッ',TM.eyes+.1,TM.eyes+.9,X,620,120);pop2(t,'みーつけた！',TM.oni+3.0,S[10],CX,470,140,{col:RE});pop2(t,'テクテク',TM.oni+.1,TM.oni+1.2,260,700,76,{col:WH});

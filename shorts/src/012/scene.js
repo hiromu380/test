@@ -7,7 +7,7 @@ play(t=>{const ch=t>=TM.chase,go=ch?t-TM.chase:0,scr=go*900,fall=t-TM.rex-.1,lan
  else if(rx){rexD(760,ry,.96,{j:t<S[6]+0?0:t<S[7]+.8?.9*Math.abs(Math.sin(t*6)):t>=TM.look+.3?.5*pr(t,TM.look+.9,TM.look+1.2):0,look:t<TM.look+.3?14:-12});hen(500,FLR+12,.62,t,false)}
  else if(t>=TM.bird-.15)at(790,FLR,back(pr(t,TM.bird-.15,TM.bird+.1)),()=>hen(0,0,1.5,t,false));
  const x=ch?330+Math.sin(t*2.6)*26:330,m=t<TM.bird?'angry':t<S[5]?'flat':t<TM.rex+.1?'angry':t<land?'wow':t<S[8]?'ok':t<S[10]?'flat':t<TM.look+.9?'flat':'wow';
- cust(x,FLR-262-(ch?Math.abs(Math.sin(t*19))*14:0),1.0,m,{up:ch?.85+.15*Math.sin(t*22):t>=S[7]&&t<S[8]?.85:t>=S[5]&&t<TM.rex?.5:0,ph:ch?-t*19:null,rot:ch?-.14:0,talk:talk(t,'client')});c.restore();
+ cust(x,FLR-(ch?250:262),1.0,m,{up:ch?.85+.15*Math.sin(t*22):t>=S[7]&&t<S[8]?.85:t>=S[5]&&t<TM.rex?.5:0,wk:ch?{d:go*900,dir:-1,run:1,st:1.12}:null,talk:talk(t,'client')});c.restore();
  header();pop2(t,'コケッ',TM.bird-.1,S[3],760,730,120);pop2(t,'ドシーン！',land,S[7],CX,350,150);dots(t,TM.look+.5,TM.chase,x,730);
  if(t>=S[8]&&t<TM.v27)card('体重','約8トン',330,330,480);if(t>=TM.v27&&t<TM.look)card('ティラノ','時速27km',330,330,520);if(t>=S[10]&&t<TM.look+.3)card('お客様','時速20km',330,470,520,BL);
  if(t<TM.chase)clerkIn(t,150,1290-120);if(t>=S[8]&&t<S[9])foot('※体重と速さは推定です。諸説あります')},()=>[[TM.look+.4,TM.chase],[TM.run+.4,TM.kae]]);

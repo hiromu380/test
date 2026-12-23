@@ -7,8 +7,8 @@ function dial(t){const all=t>=TM.all,g=all?mix(100,0,easeIO(pr(t,TM.all+.15,TM.a
  c.fillStyle=WH;c.strokeStyle=INK;c.lineWidth=7;c.beginPath();c.arc(393+294*k,321,35,0,7);c.fill();c.stroke();tx(Math.round(g)+'%',940,324,72,WH,{sw:0,al:'right'})}
 function shoe(x,y,r=0,s=1){at(x,y,s,()=>{c.fillStyle=RE;c.strokeStyle=INK;c.lineWidth=7;c.beginPath();c.moveTo(-22,-24);c.lineTo(4,-24);c.quadraticCurveTo(10,-4,38,0);c.quadraticCurveTo(46,16,36,18);c.lineTo(-22,18);c.closePath();c.fill();c.stroke();c.fillStyle=WH;c.fillRect(-20,10,56,7)},r)}
 // 足が動く客。ph: 足の位相（null なら直立）、n: はいている靴の数
-function guy(x,y,mood,up,ph,n,rot=0){at(x,y,1.1,()=>{const f=[-1,1].map(e=>ph==null?[e*26,236]:[e*8+Math.cos(ph+(e>0?Math.PI:0))*62,226-Math.max(0,Math.sin(ph+(e>0?Math.PI:0)))*46]);
-  c.lineCap='round';c.strokeStyle=INK;c.lineWidth=20;for(const[i,e]of[[0,-1],[1,1]]){c.beginPath();c.moveTo(e*24,165);c.lineTo(f[i][0],f[i][1]);c.stroke()}
+function guy(x,y,mood,up,ph,n,rot=0){at(x,y,1.1,()=>{const g=ph==null?null:gait({d:ph,dir:1,run:1,st:.8},1),f=g?g.F.map(q=>[q.x-6,q.y-18]):[-1,1].map(e=>[e*26,236]);
+  c.lineCap=c.lineJoin='round';c.strokeStyle=INK;c.lineWidth=20;for(const[i,e]of[[0,-1],[1,1]]){c.beginPath();if(g){const[a,b]=f[i],dx=a-e*8,dy=b-160,q=Math.hypot(dx,dy)||1,h=Math.sqrt(Math.max(0,46*46-q*q/4));c.moveTo(e*8,160);c.lineTo(e*8+dx/2+h*dy/q,160+dy/2-h*dx/q);c.lineTo(a,b)}else{c.moveTo(e*24,165);c.lineTo(f[i][0],f[i][1])}c.stroke()}
   f.forEach((p,i)=>{if(i>=2-n)shoe(p[0]+(ph==null&&!i?-6:0),p[1],0,ph==null&&!i?1:1)});
   c.beginPath();for(const e of[-1,1]){c.moveTo(e*45,45);c.lineTo(e*(70+up*45),110-up*170)}c.stroke();
   c.fillStyle='#ffb703';c.lineWidth=9;c.beginPath();c.roundRect(-55,0,110,175,40);c.fill();c.stroke();c.fillStyle='#ffe0c2';c.beginPath();c.arc(0,-70,68,0,7);c.fill();c.stroke();
@@ -37,7 +37,7 @@ window.render=t=>{c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;
   const run=t>=TM.run&&t<S[4]-.35,x=xAt(t),y=FL-FT+(run?-Math.abs(Math.sin(t*19))*7:0),thrown=t>=TM.thr,wind=t>=S[7]&&!thrown;
   const mood=t<TM.off+.2?'angry':t<TM.beat2+.7?'ok':t<TM.nee?'flat':t<S[4]?'angry':t<S[5]?'flat':t<S[6]?'angry':t<S[7]?'flat':t<TM.cm5+.3?'ok':t<S[9]?'flat':t<S[10]?'angry':t<S[11]?'flat':t<S[12]?'angry':t<TM.neji+.6?'ok':'wow';
   const up=run&&t<TM.nee?.75+.2*Math.sin(t*16):t>=S[5]&&t<S[6]?.6:wind?1:thrown&&t<TM.cm5?.6:t>=S[11]&&t<S[12]?.7+.3*Math.sin(t*18):d>0&&t>=S[13]&&t<TM.hush?.9:0;
-  if(d<.6)puff(d);guy(x,y,mood,up,run?t*19:null,thrown||wind?1:2,wind?-.12*pr(t,S[7],TM.thr):0);
+  if(d<.6)puff(d);guy(x,y,mood,up,run?t*820:null,thrown||wind?1:2,wind?-.12*pr(t,S[7],TM.thr):0);
   if(wind)shoe(x-128,y-88,-.5,1.1);
   if(thrown){const q=t-TM.thr;if(q<1.2)shoe(x-128-1500*q,y-88-240*q+700*q*q,-.5-q*12,1.1)}
   if(run)for(const e of[-1,1]){c.strokeStyle=WH;c.lineWidth=9;c.lineCap='round';c.beginPath();for(let i=0;i<3;i++){const z=((t*4+i/3)%1);c.moveTo(x+e*(105+z*70),FL-24-i*26);c.lineTo(x+e*(135+z*90),FL-24-i*26)}c.stroke()}
