@@ -1,0 +1,101 @@
+{
+ "settings": {
+  "organization_id": "6b2bb8053a5d622a332c773d",
+  "channel_id": "6b2bb92101be4a856cc696fb",
+  "post_time": "18:00",
+  "first_day": "2027-01-02",
+  "max_scheduled": 10,
+  "max_waiting": 1,
+  "estimate_every": 7
+ },
+ "next": {
+  "no": "042",
+  "title": "背がのびない"
+ },
+ "next_estimate": {
+  "no": "E04",
+  "title": "家に温泉がほしい"
+ },
+ "episodes": [
+  {
+   "no": "033",
+   "title": "電池がすぐ切れる",
+   "status": "予約済み",
+   "asset_id": "6b2bbe597da54533a7704705",
+   "post_id": "6b2bc218cdc497646c7b73ff",
+   "due_at": "2027-01-02T18:00:00+09:00"
+  },
+  {
+   "no": "034",
+   "title": "赤信号ばっかり",
+   "status": "予約済み",
+   "asset_id": "6b2bbe5a0c3ad4ba41876cbc",
+   "post_id": "6b2bc2c92ab7af1bfcc799f8",
+   "due_at": "2027-01-03T18:00:00+09:00"
+  },
+  {
+   "no": "035",
+   "title": "まばたきがじゃま",
+   "status": "予約済み",
+   "asset_id": "6b2bbe5b454820e5b6e07755",
+   "post_id": "6b2bc2cceabbcce40bd2d6ff",
+   "due_at": "2027-01-04T18:00:00+09:00"
+  },
+  {
+   "no": "036",
+   "title": "カギが見つからない",
+   "status": "予約済み",
+   "asset_id": "6b2bbe5bd8bcdc39d5a1fde6",
+   "post_id": "6b2bc2ceeabbcce40bd2d702",
+   "due_at": "2027-01-05T18:00:00+09:00"
+  },
+  {
+   "no": "037",
+   "title": "雪だるまがとける",
+   "status": "予約済み",
+   "asset_id": "6b2bbe5c7da54533a7704709",
+   "post_id": "6b2bc2d2cdc497646c7bbfb8",
+   "due_at": "2027-01-06T18:00:00+09:00"
+  },
+  {
+   "no": "038",
+   "title": "鏡が逆",
+   "status": "予約済み",
+   "asset_id": "6b2bbe5c454820e5b6e07759",
+   "post_id": "6b2bc2d42ab7af1bfcc7a1f7",
+   "due_at": "2027-01-07T18:00:00+09:00"
+  },
+  {
+   "no": "039",
+   "title": "体重が減らない",
+   "status": "予約済み",
+   "asset_id": "6b2bbe5dd3540aa17ca1576f",
+   "post_id": "6b2bc2d6eabbcce40bd2dadc",
+   "due_at": "2027-01-08T18:00:00+09:00"
+  },
+  {
+   "no": "040",
+   "title": "3分待てない",
+   "status": "予約済み",
+   "asset_id": "6b2bbe5d8ba4d97570312888",
+   "post_id": "6b2bc2d92bffa8fa055b2f4c",
+   "due_at": "2027-01-09T18:00:00+09:00"
+  },
+  {
+   "no": "041",
+   "title": "部屋がせまい",
+   "status": "予約済み",
+   "asset_id": "6b2bbe5e0c3ad4ba41876cc4",
+   "post_id": "6b2bc2dbeabbcce40bd2dae2",
+   "due_at": "2027-01-10T18:00:00+09:00"
+  },
+  {
+   "no": "E03",
+   "title": "富士山を動かしたい",
+   "status": "予約済み",
+   "asset_id": "6b2bbe5f4c7707e612f2b484",
+   "post_id": "6b2bc2ddcdc497646c7bc0a3",
+   "due_at": "2027-01-11T18:00:00+09:00"
+  }
+ ]
+}

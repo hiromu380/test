@@ -1,3 +1,5 @@
 node_modules/
 build/
 out/*/long.mp4
+# No.042 からは、完成した動画を Git に入れない（台本と絵から書き出し直せる。動画は Buffer に送る）
+out/*/short.mp4
