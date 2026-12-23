@@ -74,13 +74,13 @@ function cust(x,y,s,mood,o={}){at(x,y,s,()=>{const up=o.up||0,g=o.wk&&gait(o.wk,
 // 歩き・走り。足は「地面を進んだ距離」から決めるので、足がすべらない。
 // o.d: 進んだ距離(px)、o.dir: 1 右へ／-1 左へ、o.run: 走る、o.st: 歩幅の倍率、o.k: 動きの大きさ 0〜1（歩き始めと止まるとき）、o.sl: 地面の坂（ラジアン。右上がりが正）
 const HIP=160,FOOT=250,LEG=48.5; // 腰の高さ、足もと、ももとすねの長さ（体の座標）
-function gait(o,s){const run=o.run,dir=o.dir||1,k=o.k??1,A=(run?52:42)*(o.st||1),D=run?.38:.6,cyc=2*A/D,p=o.d/s/cyc,md=x=>x-Math.floor(x),tn=Math.tan(o.sl||0);
+function gait(o,s){const run=o.run,dir=o.dir||1,k=o.k??1,A=(run?52:42)*(o.st||1),D=run?.38:.6,cyc=2*A/D,p=o.d/s/cyc,md=x=>x-Math.floor(x),tn=Math.tan(o.sl||0),LG=mix(45.5,LEG,k);
  const foot=i=>{const u=md(p+i*.5);let x,h=0,r=0;if(u<D){x=A*(1-2*u/D);r=u>D*.75?(u/D-.75)*1.6:0}else{const w=(u-D)/(1-D),q=w*w*(3-2*w);x=mix(-A,A,q);h=(run?50:24)*Math.sin(Math.PI*Math.pow(w,run?.72:.85));r=(run?1.15:.55)*Math.sin(Math.PI*Math.pow(w,.6))*(1-w)+(w>.7?-(w-.7)*.7:0)}
   return{x:x*k*dir,y:FOOT-h*k-x*k*dir*tn,r:r*k,st:u<D}};
- const F=[foot(0),foot(1)];let hy=HIP+(run?7:1)*k-(run?8*(1+Math.cos(4*Math.PI*(p-(D+.5)/2)))*k:0);for(const f of F)if(f.st)hy=Math.max(hy,f.y-Math.sqrt(Math.max(0,4*LEG*LEG-f.x*f.x))+.5);
+ const F=[foot(0),foot(1)];let hy=HIP+(run?7:1)*k-(run?8*(1+Math.cos(4*Math.PI*(p-(D+.5)/2)))*k:0);for(const f of F)if(f.st)hy=Math.max(hy,f.y-Math.sqrt(Math.max(0,4*LG*LG-f.x*f.x))+.5);
  const bend=(ax,ay,bx,by,l,e)=>{const dx=bx-ax,dy=by-ay,q=Math.min(2*l-.1,Math.hypot(dx,dy))||1,h=Math.sqrt(l*l-q*q/4),n=Math.hypot(dx,dy)||1;return[(ax+bx)/2+e*h*dy/n,(ay+by)/2-e*h*dx/n]};
  const lean=(run?.15:.045)*k*dir;
- return{dir,p,F,leg(i){const f=F[i],[a,b]=bend(0,hy,f.x,f.y,LEG,dir);c.beginPath();c.moveTo(0,hy);c.lineTo(a,b);c.lineTo(f.x,f.y);c.lineTo(f.x+dir*17*Math.cos(f.r),f.y+17*Math.sin(f.r)-dir*17*tn*(f.st?1:0));c.stroke()},
+ return{dir,p,F,leg(i){const f=F[i],[a,b]=bend(0,hy,f.x,f.y,LG,dir);c.beginPath();c.moveTo(0,hy);c.lineTo(a,b);c.lineTo(f.x,f.y);c.lineTo(f.x+dir*17*Math.cos(f.r),f.y+17*Math.sin(f.r)-dir*17*tn*(f.st?1:0));c.stroke()},
   // 上半身は腰を中心に前へかたむける
   lean(){c.translate(0,hy);c.rotate(lean);c.translate(0,-HIP)},
   arm(i){const w=-Math.cos(2*Math.PI*(p+i*.5-(run?.02:0)))*k,a=(run?.95:.6)*w,e=(run?1.75:.35+.25*Math.max(0,w)),x0=dir*(i?6:-4),y0=52,x1=x0+dir*Math.sin(a)*40,y1=y0+Math.cos(a)*40;c.beginPath();c.moveTo(x0,y0);c.lineTo(x1,y1);c.lineTo(x1+dir*Math.sin(a+e)*38,y1+Math.cos(a+e)*38);c.stroke()}}}
