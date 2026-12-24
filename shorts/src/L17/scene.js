@@ -1,5 +1,5 @@
 // 第17号「月まで 階段で」の時間割。KEY は行の名前 → 絵
-const NAMES=[['もしも',980,560,'a1','#ffe0a0'],['黒井',1560,480,'a2','#fbf7ec',.04],['サテ',1240,640,'a8','#cfe0fa']];
+const NAMES=[['もしも',770,640,'a1','#ffe0a0'],['黒井',1560,480,'a2','#fbf7ec',.04],['サテ',1240,640,'a8','#cfe0fa']];
 const CUT={a0:'i:1300:300',a3:'w:kraft',a4:'w:cream',a6:'w:navy',a8:'w:cream',a9:'w:navy',a10:'w:kraft',a11:'w:cream',a12:'w:kraft',b0:'i:640:700',b3:'w:cream',b7:'w:kraft',b8a:'w:kraft',b8b:'w:cream',b9:'w:navy',b10:'w:cream',b12:'w:kraft',b15:'w:cream',b18:'w:cream',b20:'w:kraft',b22:'w:cream',b24:'w:navy',b26:'w:kraft',c0:'i:640:600',c3:'w:kraft',c6:'w:cream',c7:'w:navy',c8:'w:kraft',c9:'w:cream',c11:'w:kraft',c13:'w:cream',c14:'w:navy',d0:'i:640:600',d2:'w:kraft',d3:'w:navy',d6:'w:cream',d7:'w:navy',d11:'w:kraft',d12:'w:cream',d13:'w:navy',d16:'w:cream',d19:'w:kraft',d20:'w:navy',d21:'w:cream',d22:'w:kraft',e0:'i:640:600',e2:'w:kraft',e4:'w:navy',e5:'w:cream',e7:'w:navy',e9:'w:cream',e11:'w:navy',e12a:'w:navy',e12d:'w:kraft',e13:'w:cream',e14:'w:navy',f0:'i:640:600',f2:'w:cream',f5:'w:navy',f7:'w:kraft',f8:'w:cream',f9:'w:kraft',f10:'w:navy',f12:'w:navy',f14:'w:cream',f15:'w:kraft',f16:'w:navy',g0:'i:700:600',g1:'w:kraft',g2:'w:cream',g5:'w:kraft',g6:'w:cream',g7:'w:navy',g7a:'w:cream',g8:'w:navy',g10:'w:cream',g12:'w:kraft',g14:'w:cream',h0:'i:960:560',h3:'w:navy',h5:'w:cream',h7:'w:kraft',h9:'w:cream',h12:'w:navy',h14:'w:cream',h15:'w:navy',h17:'w:kraft',h18:'w:cream',h19:'w:kraft',h20:'w:navy',j0:'i:1000:600',j4:'w:cream',m0:'i:960:560',m2:'w:kraft',m3:'w:cream',fin:'w:navy'};
 const HB=[['#a65a2c','#b56a3b'],['#2f6fa8','#3b7fba'],['#3d5a8c','#4a689c'],['#2c3a78','#36468a'],['#7a3f6e','#8a4d7d'],['#8a6d2c','#997b38']];
 const HOLD=(t,n,u)=>holdCard(t,u,HB[n-1],['のぼって います','まだ 富士山','くうき うすめ','落ちながら 1周','しりとり 1回戦','さか立ち中'][n-1],b=>{const y=b*22,m=Math.floor(u*2)*1;
@@ -39,7 +39,7 @@ const KEY={
  a8(t){niwa(t,()=>{fig(500,905,1.1,{m:'wow'});fieldS(1240,440,.85)},{mx:1640,my:180})},
  a9(t){const u=len('a9'),z=eio(pr(u,.1,.95));cam(mix(1180,1080,z),mix(720,540,z),mix(1.75,1.02,z),()=>niwa(t,()=>{fig(700,905,.8,{back:1,aL:.3,aR:mix(.3,2.4,pr(u,.5,.7))})},{st:eio(pr(u,.08,.8)),mx:1235,my:200,mr:70}))},
  a10(t){sk(t,'a10',{})},
- a11(t){niwa(t,()=>{kanban(560,905,1.1,['月 → 階段','60年まえ から']);fieldS(860,330,.66,{});},{st:1,mx:1235,my:200,mr:70})},
+ a11(t){niwa(t,()=>{kanban(560,905,1.1,['月までの 階段','60年まえ から']);fieldS(860,330,.66,{});},{st:1,mx:1235,my:200,mr:70})},
  a12(t){niwa(t,()=>{ere(1360,905,.9,{sign:t>v_('a13')?1:0});fig(860,905,1.1,{m:'ok',aR:1.7})})},
  a13(t){niwa(t,()=>{ere(1360,905,.9,{sign:1});fig(860,905,1.1,{m:'flat',aR:.3})});kuro(t,560,300,.62)},
  a14(t){const u=Z('a14');niwa(t,()=>{fig(700+Math.max(0,u-1.2)*190,905-Math.abs(Math.sin(t*6.5))*(u>1.2?9:0),.95,{m:'flat',wk:u>1.2?Math.sin(t*6.5)*.38:0,aL:.4,aR:1.35});const[X,Y]=handR(700+Math.max(0,u-1.2)*190,905,.95,1.35);kusi(X,Y,.82);hand(X,Y,23)},{st:1,mx:1235,my:200,mr:70})},
@@ -203,8 +203,8 @@ const KEY={
  h17(t){sk(t,'h17',{m:'angry'})},
  h18(t){const u=pr(t,v_('h18')+.5,v_('h18')+1.1);getu(t,()=>{ere(1330,905,.95,{op:eio(u),lab:'▼ 地球'});fig(800,905,1,{m:'wow',aL:.6,aR:.6});fieldS(560,300,.62)},{back:()=>chi(1620,170,80)})},
  h19(t){sk(t,'h19',{m:'angry'})},
- h20(t){const u=Z('h20');uchu(t);chi(960,1400,mix(560,600,u/3));for(let i=0;i<12;i++){const e=(t*1.5+hash(i))%1;line([[hash(i+4)*W,mix(1200,-200,e)],[hash(i+4)*W,mix(1200,-200,e)-140]],6,'rgba(255,255,255,.45)')}line([[960,-50],[960,1200]],24,'#faf7ee');line([[960,-50],[960,1200]],12,'#8892a8');at(960+Math.sin(t*9)*2,790,1,()=>ere(0,0,.95,{op:.999,lab:'▼ 地球',in:()=>fig(0,-14,.78,{m:'ok'})}));kuro(t,1500,330,.72);cardN(420,430,pv('h20',.25,.4),'約80日',{z:120,col:RE})},
- h21(t){const u=Z('h21');uchu(t);chi(960,1360,mix(600,680,u/2));for(let i=0;i<12;i++){const e=(t*1.5+hash(i))%1;line([[hash(i+4)*W,mix(1200,-200,e)],[hash(i+4)*W,mix(1200,-200,e)-140]],6,'rgba(255,255,255,.45)')}cam(960,560,1.35,()=>{line([[960,-50],[960,1200]],24,'#faf7ee');line([[960,-50],[960,1200]],12,'#8892a8');at(960,800,1,()=>ere(0,0,.95,{op:.999,lab:'▼ 地球',in:()=>fig(0,-14,.78,{m:'ok',aL:2.5,aR:2.5})}))})},
+ h20(t){const u=Z('h20');uchu(t);chi(960,1400,mix(560,600,u/3));for(let i=0;i<12;i++){const e=(t*1.5+hash(i))%1;line([[hash(i+4)*W,mix(1200,-200,e)],[hash(i+4)*W,mix(1200,-200,e)-140]],6,'rgba(255,255,255,.45)')}line([[960,-50],[960,780]],24,'#faf7ee');line([[960,-50],[960,780]],12,'#8892a8');at(960+Math.sin(t*9)*2,790,1,()=>ere(0,0,.95,{op:.999,lab:'▼ 地球',in:()=>fig(0,-14,.78,{m:'ok'})}));kuro(t,1500,330,.72);cardN(420,430,pv('h20',.25,.4),'約80日',{z:120,col:RE})},
+ h21(t){const u=Z('h21');uchu(t);chi(960,1360,mix(600,680,u/2));for(let i=0;i<12;i++){const e=(t*1.5+hash(i))%1;line([[hash(i+4)*W,mix(1200,-200,e)],[hash(i+4)*W,mix(1200,-200,e)-140]],6,'rgba(255,255,255,.45)')}cam(960,560,1.35,()=>{line([[960,-50],[960,780]],24,'#faf7ee');line([[960,-50],[960,780]],12,'#8892a8');at(960,800,1,()=>ere(0,0,.95,{op:.999,lab:'▼ 地球',in:()=>fig(0,-14,.78,{m:'ok',aL:2.5,aR:2.5})}))})},
  // ---- 9. うち ----
  j0(t){const u=eio(len('j0'));cam(mix(960,1080,u),mix(400,560,u),mix(1.3,1.06,u),()=>uti(t,{m:'ok'}))},
  j1(t){uti(t,{m:'ok'})},

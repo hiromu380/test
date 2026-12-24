@@ -1,5 +1,5 @@
 // 第16号「1円を 毎日2倍」の部品
-window.MATX='koinT zou arai haruS pengK dumpY house town1 skyd snowD snowN lawn floorW wood fuji earthN moonL starN mway hillD spcB bldA bldC bear nekoS'.split(' ');
+window.MATX='koinT zou arai haruS pengK dumpY house town1 skyd snowD snowN lawn floorW wood fuji earthN moonL starN mway hillD spcB bldA bldC bear nekoT'.split(' ');
 const EPNO='第16号',SK={};
 const SHM='o1 o3 a10 a18 b2 b13 b19 c1 c7 c9 c13x c15 c22 d5 d8x d17 d19 d22 e11 e12 g2 g12 g18 h10'.split(' ').filter(k=>k[k.length-1]!='x').join(' ');
 const Z=k=>t2x-s_(k),kuro=(t,x=1560,y=300,k=.5)=>{const i=S.findIndex((s,n)=>t>=s&&t<E[n]);if(i>=0&&LN[i][0]=='clerk'&&t>=TM['v'+i]-.12)clerkS(x,y-(1-back(pr(t,TM['v'+i]-.12,TM['v'+i]+.12)))*520,k)};

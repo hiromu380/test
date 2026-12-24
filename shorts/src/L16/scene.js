@@ -5,7 +5,7 @@ const HB=[['#c8622c','#d6763e'],['#2f7f6f','#3b917f'],['#2f6fa8','#3b7fba'],['#b
 const HOLD=(t,n,u)=>holdCard(t,u,HB[n-1],['まって います','ふえて います','両替 できません','売り切れの はずです','宇宙へ はこびます','あしたも 2倍'][n-1],b=>{const y=b*24;
  if(n==1){for(let i=0;i<4;i++)koin(1210+i*150,(i%2?600:520)-y*(i%2?1:-.4)-20,86,Math.sin(u*3+i)*.3)}
  if(n==2){fuku(1420,900-y,1.9,Math.sin(u*4)*.05);for(let i=0;i<3;i++){const q=(u*.8+i/3)%1;koin(1420+(i-1)*150*q,520-Math.sin(q*3.1)*220,44,u*5+i,.6)}}
- if(n==3)spr('arai',1420,1100-y*.6,560,{id:81,r:Math.sin(u*4)*.04});
+ if(n==3)spr('arai',1430,1345-y*.6,700,{id:81,r:Math.sin(u*4)*.04});
  if(n==4)bou(1420,600-y,1.7,Math.sin(u*3)*.12);
  if(n==5){for(let i=0;i<9;i++){const q=(u*.7+i/9)%1;koin(1420+Math.sin(q*6+i)*150*(1-q),980-q*820,60*(1-q*.6),u*4+i,.5+.5*Math.abs(Math.sin(u*5+i)))}}
  if(n==6)tama(1420,560-y*.5,mix(290,190,(u*.4)%1),{h:.55,a:u*.5})},{bp:[116,132,96,120,138,84][n-1]});
@@ -132,8 +132,8 @@ const KEY={
  e11(t){hira(t,1.04,{m:'wow',aL:2.9+Math.sin(t*14)*.16,aR:2.9-Math.sin(t*14)*.16},{z:1.35})},
  e12(t){hira(t,1.04,{m:'wow',aL:2.7+Math.sin(t*9)*.3,aR:2.7-Math.sin(t*9)*.3},{})},
  e13(t){hira(t,1.04,{m:'wow',aL:3.0,aR:3.0},{f:()=>clerkS(1420,380,.85)})},
- e14(t){hira(t,1.04,{m:'wow',aL:3.0,aR:3.0},{f:()=>{const x=mix(2200,1330,out(pr(Z('e14'),0,.7)));fieldS(x,360,1.0);suiko(x-260,520)}})},
- e15(t){const u=Z('e15'),q=eio(pr(u,.4,3.6));hira(t,mix(1.04,0,q),{m:u>2.6?'ok':'wow',aL:mix(3,.3,pr(u,1.6,3.4)),aR:mix(3,.3,pr(u,1.6,3.4))},{f:()=>{fieldS(1330,360,1.0);suiko(1070,520);if(u<3.7)for(let i=0;i<40;i++){const w=(u*1.3+hash(i))%1,X0=hash(i+60)*1900,Y0=900;koin(mix(X0,1010,w*w),mix(Y0,560,w),26*(1-w*.5),t*7+i,.6)}for(let i=0;i<14;i++){const w=(u*1.5+i/14)%1;if(u>.7)koin(1560+w*300,320-w*w*420,24,t*8+i,.6)}}})},
+ e14(t){hira(t,1.04,{m:'wow',aL:3.0,aR:3.0},{f:()=>{const x=mix(2300,1470,out(pr(Z('e14'),0,.7)));fieldS(x,360,1.0);suiko(x-240,520)}})},
+ e15(t){const u=Z('e15'),q=eio(pr(u,.4,3.6));hira(t,mix(1.04,0,q),{m:u>2.6?'ok':'wow',aL:mix(3,.3,pr(u,1.6,3.4)),aR:mix(3,.3,pr(u,1.6,3.4))},{f:()=>{fieldS(1470,360,1.0);suiko(1230,520);if(u<3.7)for(let i=0;i<40;i++){const w=(u*1.3+hash(i))%1,X0=hash(i+60)*1900,Y0=900;koin(mix(X0,1170,w*w),mix(Y0,560,w),26*(1-w*.5),t*7+i,.6)}for(let i=0;i<14;i++){const w=(u*1.5+i/14)%1;if(u>.7)koin(1700+w*220,320-w*w*420,24,t*8+i,.6)}}})},
  // ---- 6. 宇宙 ----
  f1(t){toori(t,{yu:0,g:()=>spr('house',960,892,470,{id:71}),f:()=>{const u=Z('f1');if(u<1.2)haku(mix(1100,600,u/1.2),905,1.0,{fl:1});else doll(600,905,1.0,{m:'ok',aL:mix(.3,1.6,pr(u,1.3,1.7)),aR:mix(.3,1.6,pr(u,1.3,1.7))})}});hud(t)},
  f2(t){toori(t,{yu:0,g:()=>spr('house',960,892,470,{id:71}),f:()=>doll(600,905,1.0,{m:'flat',aL:.3,aR:.3})});hud(t)},
@@ -191,7 +191,7 @@ const KEY={
  h8(t){cam(1205,610,1.35,()=>omise(t,{},null,{sp:1,no:2}))},
  h9(t){const u=Z('h9'),q=eio(pr(u,.2,.9)),e=u<1.8?0:u<3.0?.18:.36;omise(t,{},{m:u>1.4&&(u*2.2)%1<.5?'wow':'ok',aL:.3,aR:mix(1.2,2.15,q)},{sp:1,no:2,f:()=>{const[a,b]=handR(560,905,1.08,mix(1.2,2.15,q));bou(mix(1000,a+4,q),mix(660,b-90,q),.62,mix(.2,-.12,q),{e});if(q>=1)hand(a,b,20);if(u>1.7&&u<2.6)for(let i=0;i<5;i++)star4(a+Math.cos(i*1.3)*120,b-170+Math.sin(i*1.3)*90,14*(1-pr(u,1.8,2.6)),'#fff')}})},
  h10(t){kao(t,'h10',{m:'ok',aL:1.9,aR:2.7},()=>{const n=shout.m[TM.id.h10]??0,K=[2.35,2.7,2.25,2.9][n],[a,b]=handR(960,[1220,1300,1190,1330][n],K,2.7);})},
- h11(t){omise(t,{px:60},{x:520,m:'worry',aL:.3,aR:2.1},{sp:1,no:2,f:()=>{const[a,b]=handR(520,905,1.08,2.1);bou(a+4,b-90,.62,-.12,{e:.5});hand(a,b,20);clerkS(830,400,.72)}})},
+ h11(t){omise(t,{px:60},{x:520,m:'worry',aL:.3,aR:2.1},{sp:1,no:2,f:()=>{const[a,b]=handR(520,905,1.08,2.1);bou(a+4,b-90,.62,-.12,{e:.5});hand(a,b,20);clerkS(990,330,.66)}})},
  h12(t){ticket2(t,s_('h12'),[['1円 たりない',-190,72],['毎日 2倍に して',-90,72]],'1日目に 買えました',TM.stampT??e_('h12')+.4)},
  // ---- おまけ ----
  m0(t){const u=Z('m0'),e=mix(.5,1,pr(u,.3,1.8));tabe(t,e,{m:(u*2.2)%1<.5&&u<1.8?'wow':'ok'})},
@@ -218,6 +218,6 @@ function niwaH(t,f){toori(t,{sp:1,no:1,g:()=>spr('house',420,892,480,{id:71}),f}
 function tabe(t,e,d={},at_=0){omise(t,{},{x:560,aL:.3,aR:2.15,...d},{sp:1,no:2,f:()=>{const[a,b]=handR(560,905,1.08,2.15);bou(a+4,b-90,.62,-.12,{e,at:1});hand(a,b,20)}})}
 function iceY(a){for(let i=0;i<64;i++){const col=i%16,row=i/16|0;bou(690+col*72+(row%2)*34,880-row*120,.34,(hash(i)-.5)*.6,{col:['#7fd0f0','#f5a3b5','#b9e08a','#ffd84a'][i%4]})}}
 // おわり: ベンチで、みんなで アイス。夜に なって、また「あたり」。そっと かくす
-function fini(t,u,q){const hid=eio(pr(u,11.6,12.2)),aR=mix(1.95,.12,hid),e=Math.min(1,.05+u*.115);toori(t,{sp:1,no:9,f:()=>{paper(()=>c.rect(380,740,1160,34),'#c98d4e',12);for(const X of[460,1460])paper(()=>c.rect(X-16,774,32,130),'#a8703c',10);[['bear',560,330],['pengK',1170,230],['nekoS',1400,220]].forEach(([n,x,w],i)=>{spr(n,x,748,w,{id:i+120,r:Math.sin(t*1.8+i)*.02});bou(x+(i==0?150:112),650,.4,.1,{e:Math.min(1,.05+u*.1+i*.03),col:['#f5a3b5','#b9e08a','#ffd84a'][i]})});const[a,b]=handR(850,905,1.08,aR);if(hid>.5)0;doll(850,905,1.08,{m:u<8?((u*1.6)%1<.25?'wow':'ok'):u<9.0?'wow':u<11.4?'flat':'ok',aL:.3,aR,lean:u>10.6&&u<11.6?Math.sin((u-10.6)*6.3)*.07:0});if(hid<.6){bou(a+4,b-74,.5,-.1,{e,at:1});hand(a,b,20)}}});
+function fini(t,u,q){const hid=eio(pr(u,11.6,12.2)),aR=mix(1.95,.12,hid),e=Math.min(1,.05+u*.115);toori(t,{sp:1,no:9,f:()=>{paper(()=>c.rect(380,740,1160,34),'#c98d4e',12);for(const X of[460,1460])paper(()=>c.rect(X-16,774,32,130),'#a8703c',10);[['bear',560,330],['pengK',1170,230],['nekoT',1400,220]].forEach(([n,x,w],i)=>{spr(n,x,748,w,{id:i+120,r:Math.sin(t*1.8+i)*.02});bou(x+(i==0?150:112),650,.4,.1,{e:Math.min(1,.05+u*.1+i*.03),col:['#f5a3b5','#b9e08a','#ffd84a'][i]})});const[a,b]=handR(850,905,1.08,aR);if(hid>.5)0;doll(850,905,1.08,{m:u<8?((u*1.6)%1<.25?'wow':'ok'):u<9.0?'wow':u<11.4?'flat':'ok',aL:.3,aR,lean:u>10.6&&u<11.6?Math.sin((u-10.6)*6.3)*.07:0});if(hid<.6){bou(a+4,b-74,.5,-.1,{e,at:1});hand(a,b,20)}}});
  if(q>0){mul('#f0a878',.4*Math.sin(q*Math.PI));mul('#5a6cb8',q*.85);fade(pr(u,5.0,6.4),()=>{for(let i=0;i<16;i++)star4(80+hash(i)*1760,40+hash(i+7)*320,7+hash(i+3)*7,'#fff6d8');kuroana(t,1560,190,52)})}
  const k=back(pr(u,8.6,8.85))*(1-pr(u,10.6,10.8));if(k>0)at(420,230,k*1.5,()=>{paper(()=>c.roundRect(-190,-42,380,84,34),'#e3bf86',14);tx('あたり',0,4,70,RE,{f:DG})},-.08)}
