@@ -100,7 +100,7 @@ const KEY={
  e2(t){aikoB(t,.95,()=>doll(420,930,1.35,{m:'flat',aL:.3,aR:.3}),1180)},
  e3(t){aikoB(t,.95,()=>doll(420,930,1.35,{m:'worry',aL:.3,aR:1.3}),1180)},
  e4(t){aite9(t,0);kuro(t,330,320,.6)},
- e5(t){aite9(t,pr(Z('e5'),.2,2.6));if(Z('e5')>2.5)cardN(330,560,back(pr(Z('e5'),2.5,2.7)),'9こ中 3こ',{z:92,col:RE})},
+ e5(t){aite9(t,pr(Z('e5'),.2,2.6));if(Z('e5')>2.5)cardN(330,680,back(pr(Z('e5'),2.5,2.7)),'9こ中 3こ',{z:92,col:RE});kuro(t,330,320,.6)},
  e6(t){hira(t);mure(t,{sit:id=>hash(id*1.7)>.5,up:()=>1});kuro(t,960,280,.75);cardN(1500,260,pv('e6',.25,.2),'40億組',{z:120,col:RE})},
  e7(t){bg('cream');const n=Math.min(20,Math.floor(pr(t,v_('e7')-.1,v_('e7')+1.5)*20+.01));for(let i=0;i<n;i++){const x=300+(i%10)*146,y=390+Math.floor(i/10)*260,s=1+Math.floor(hash(i+4)*3);TE(x-32,y,.62,s,-.05,{sh:0});TE(x+36,y,.62,s,.05,{sh:0,fl:1})}cardN(960,150,1,n+'回',{z:130,col:RE});kuro(t,1660,170,.40)},
  e8(t){kao(t,'e8',{aL:1.9,aR:1.9,m:'wow'})},
