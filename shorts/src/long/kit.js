@@ -18,7 +18,7 @@ function office2(t,o={}){bg('kraft');const sw=Math.sin(t2*1.1)*.01;['001','002',
 const ringing=(t,a,b)=>t>=a&&t<b&&(t-a)%.85<.62;
 // 票とハンコ。L: [文字, y, 大きさ, 色]
 function ticket2(t,a,L,word,st){bg('cream');at(760,500,1,()=>{c.save();sh(30,16,.4);c.fillStyle='#fbf7ec';c.fillRect(-470,-400,940,800);c.restore();c.fillStyle='#2f6f62';c.fillRect(-470,-400,940,104);tx('お問い合わせ票',-430,-346,46,'#f3ead2',{f:SM,al:'left'});tx('特別対応 '+EPNO,430,-346,38,'#f3ead2',{f:SM,al:'right'});for(let i=0;i<5;i++)pen([[-420,-150+i*112],[420,-150+i*112]],2,'#cfc5aa',1,120+i);for(const[s,y,z,col]of L)tx(s,0,y,z,col,{f:DG});
-  const u=pr(t,st-.12,st);if(u>0)at(0,190,mix(2.4,1,out(u)),()=>fade(u,()=>{pen([[-330,-96],[330,-96],[330,96],[-330,96],[-330,-96]],13,RE,1,130);pen([[-306,-74],[306,-74],[306,74],[-306,74],[-306,-74]],5,RE,1,131);tx(word,0,6,124,RE,{f:DG})}),-.09)},-.025);clerkS(1480,640+(1-back(pr(t,a,a+.3)))*500,.86)}
+  const u=pr(t,st-.12,st);if(u>0)at(0,190,mix(2.4,1,out(u)),()=>fade(u,()=>{c.font=`400 124px ${DG}`;const w0=c.measureText(word).width,z=w0>640?Math.floor(124*Math.min(1,780/w0)):124,A=w0>640?w0*z/124/2+46:330;pen([[-A,-96],[A,-96],[A,96],[-A,96],[-A,-96]],13,RE,1,130);pen([[24-A,-74],[A-24,-74],[A-24,74],[24-A,74],[24-A,-74]],5,RE,1,131);tx(word,0,6,z,RE,{f:DG})}),-.09)},-.025);clerkS(1480,640+(1-back(pr(t,a,a+.3)))*500,.86)}
 // 大きな上半身
 function bust(t,d={},n='navy',f){bg(n);if(n=='navy')glow(960,420,900,.35,'160,190,255');else glow(960,420,900,.35,'255,230,170');if(f)f(0);doll(960,1240,2.1,{aL:.3,aR:.3,m:'flat',...d});if(f)f(1)}
 // 上から見て回る地球。a: 角度、R: 半径。o.who: ふちに立つ人、o.nt: 右半分を夜に
