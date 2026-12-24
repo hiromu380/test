@@ -1,5 +1,5 @@
 // 第12号「80億人で じゃんけん」の時間割。KEY は行の名前 → 絵
-const NAMES=[['サテ',1240,250,'a1','#cfe0fa'],['もしも',560,250,'a4','#ffe0a0'],['黒井',1500,170,'a9','#fbf7ec',.04],['ふたご',960,170,'e1','#ffd9e2',-.03]];
+const NAMES=[['サテ',1240,250,'a1','#cfe0fa'],['もしも',560,250,'a4','#ffe0a0'],['黒井',1010,200,'a9','#fbf7ec',.04],['ふたご',960,170,'e1','#ffd9e2',-.03]];
 const CUT={a0:'i:960:560',a4:'w:kraft',a9:'w:cream',a11:'w:navy',a15:'w:kraft',b1:'w:cream',b2:'w:navy',b3:'w:cream',b5:'w:kraft',b6:'w:cream',b8:'w:navy',c1:'w:cream',c3:'w:kraft',c6:'w:navy',c8:'w:cream',c10:'w:kraft',c19:'w:navy',c20:'w:cream',d1:'w:kraft',d4:'w:cream',d9:'w:navy',e1:'i:960:560',e4:'w:cream',e8:'w:kraft',e9:'w:navy',f1:'i:960:560',f3:'w:kraft',f5:'w:cream',f7:'w:navy',f9:'w:cream',g0:'i:960:560',g3:'w:cream',g4:'w:kraft',g6:'w:navy',g10:'w:cream',g13:'w:kraft',h1:'i:960:560',h2:'w:navy',h4:'w:cream',h9:'i:960:560',h13:'w:cream',h16:'w:kraft',h19:'w:cream',j1:'i:960:560',j9a:'w:cream',j10:'w:navy',j16:'w:kraft',k0:'i:960:560',k4:'w:cream',k8:'w:cream',m0:'w:kraft',m9:'w:navy',fin:'w:kraft'};
 const HB=[['#2f7f86','#3a9099'],['#c65c7c','#d6718f'],['#46598f','#566ba4'],['#b58a3a','#c79c4b'],['#1c2450','#28316a'],['#b8452f','#c9583f']];
 const HOLD=(t,n,u)=>holdCard(t,u,HB[n-1],['よびだし中','あいこで しょ','のこり 100万人','となりは 2km','あいては どこ？','いよいよ 決勝'][n-1],b=>{const y=b*22,g=1+Math.floor(u*2.1)%3;
@@ -200,7 +200,7 @@ const KEY={
  k5(t){tukue(t,()=>{doll(520,960,1.5,{m:'worry',aL:.4,aR:1.7});clerkS(1330,430-Math.abs(Math.sin((t-v_('k5'))*6))*20,.95)},{y:850,f:()=>{const[a,b]=handR(520,960,1.5,1.7);dona(a+70,b-60,.7,{m:.35});hand(a,b,30)}})},
  k6(t){const u=Z('k6');fill('#46598f');c.fillStyle='#1b1a22';c.beginPath();c.moveTo(1040,0);c.lineTo(W,0);c.lineTo(W,H);c.lineTo(880,H);c.fill();TE(520,760,2.5,1,.1);clerkS(1480,330,.75);card(1480,740,420,360,'#fffdf6',.03,{f:()=>TE(0,110,1.4,3,0,{sh:0})});if(u>.9)at(520,190,back(pr(u,.9,1.05)),()=>cardN(0,0,1,'まけ',{z:140,col:'#1d5f9a',r:-.08}))},
  k7(t){kao(t,'k7',{aL:2.5,aR:2.5})},
- k8(t){ticket2(t,s_('k8'),[['世界一に',-210,96,INK],['なりたい',-80,96,INK]],'シード',TM.stampT||e_('k8')+.4)},
+ k8(t){ticket2(t,s_('k8'),[['世界一に',-210,96,INK],['なりたい',-80,96,INK]],'世界 2位',TM.stampT||e_('k8')+.4)},
  // ---- おまけ ----
  m0(t){tukue(t,()=>{doll(480,960,1.4,{m:'worry',aL:.12,aR:.12,lean:-.05});clerkS(1330,350,.85)},{y:850,f:()=>dona(1330,785,.55,{m:.35})})},
  m1(t){const u=eio(pr(t,v_('m1')+.4,v_('m1')+1.1));tukue(t,()=>{doll(480,960,1.4,{m:u>.5?'wow':'worry',aL:.2,aR:.3});clerkS(1330,400,.9)},{y:850,f:()=>{hanD(mix(1330,860,u),770,.6,-1);hanD(1330+u*14,770,.6,1)}})},
