@@ -15,6 +15,7 @@ def tts(text,sid,o):
     q.update(speedScale=o.get('s',1.1)/o.get('up',1),intonationScale=o.get('i',1.2),pitchScale=o.get('p',0),outputSamplingRate=SR,outputStereo=False)
     with wave.open(io.BytesIO(post(f'/synthesis?speaker={sid}',json.dumps(q).encode()))) as w:x=np.frombuffer(w.readframes(w.getnframes()),'<i2')/32768
     if 'up' in o:x=np.interp(np.arange(0,len(x)-1,o['up']),np.arange(len(x)),x)     # up: 声を 高くする（ヘリウムの声）
+    if o.get('rev'):x=x[::-1]     # rev: さかさまの声
     on=np.where(np.abs(x)>.01)[0];x=x[max(0,on[0]-1200):on[-1]+2400];return x/np.abs(x).max()*o.get('v',1)
 S,E,V,M,t=[],[],[],{},0.
 ID={}
