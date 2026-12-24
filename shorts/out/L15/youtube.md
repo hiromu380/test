@@ -15,14 +15,13 @@
 ▼目次
 0:00 太陽に 水をかける
 0:12 朝4時25分
-0:42 太陽を けして
+0:29 太陽を けして
 0:47 消防車
 1:22 海の水 ぜんぶ
 1:52 太陽は もえていない
 2:26 太陽と 同じ大きさの水
 2:48 なんで 明るくなるの？
 3:26 太陽を かるくする
-3:51 何兆年も つく
 4:00 地球が 出発
 4:25 中だけ とめる
 4:46 ぱっと けす
@@ -36,7 +35,6 @@
 もしも：苦情を言う人（VOICEVOX:四国めたん）
 黒井：相談室の係（VOICEVOX:青山龍星）
 サテ：現場の係（VOICEVOX:白上虎太郎）
-町の人（VOICEVOX:玄野武宏）
 
 ▼計算の条件
 ・太陽を、ちょくせつ見ないでください。サングラスをかけていても、目をいためます
@@ -56,7 +54,6 @@
 消防車：jay-jerry https://www.flickr.com/photos/jayjerry/4316951350
 カーテン：timothy buckwalter https://www.flickr.com/photos/monochrome/9264832733
 朝の空：seligmanwaite https://www.flickr.com/photos/seligmanwaite/5411326579
-おたま：Deidre Woollard https://www.flickr.com/photos/deidrew/4894823597
 マンボウ：Ilse Reijs and Jan-Noud Hutten https://www.flickr.com/photos/39891373@N07/4163166661
 すわるネコ：Adam D. https://www.flickr.com/photos/adam10414/4984629727
 アイス：stockicide https://www.flickr.com/photos/55095508@N03/5229531953

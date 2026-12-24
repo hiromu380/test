@@ -34,7 +34,7 @@ function katen(x,y,w,h,cu,o={}){const e=mix(.13,.52,cu);for(const s of[-1,1]){co
 function tokei(x,y,w,m,r=0){at(x,y,1,()=>{const i=IM.clock,h=w*i.height/i.width,cy=-h*.365,R=w*.355;spr('clock',0,0,w,{id:55});c.fillStyle='#fbf7ec';c.beginPath();c.arc(0,cy,R,0,7);c.fill();for(let j=0;j<12;j++){const a=j*P2/12,q=j%3?.88:.8;line([[Math.sin(a)*R*q,cy-Math.cos(a)*R*q],[Math.sin(a)*R*.96,cy-Math.cos(a)*R*.96]],w*(j%3?.012:.022),INK)}const A=m/60*P2,B=m/720*P2;line([[0,cy],[Math.sin(B)*R*.5,cy-Math.cos(B)*R*.5]],w*.042,INK);line([[0,cy],[Math.sin(A)*R*.76,cy-Math.cos(A)*R*.76]],w*.026,INK);c.fillStyle=RE;c.beginPath();c.arc(0,cy,w*.03,0,7);c.fill()},r)}
 // ---- 部屋 ----
 const MX=560,MY=120,MW=640,MH=450;   // まど
-const JI=[['a0',265],['a9',272],['c0',330],['d16b',420],['e1',540],['e9',620],['e16',640],['f1',700],['f4',705],['g1',780],['g10',782],['g10c',783],['g10d',783],['g11',788],['g14',800],['g16',830],['g24',850],['g25',851],['j1',900],['j7',960],['j11b',1010],['j13',1050],['k0',1070],['k2',1130],['k4',1150],['m0',1300],['fin',1420]];
+const JI=[['a0',265],['a9',272],['c0',330],['d16b',420],['e1',540],['e9',620],['e16',640],['f1',700],['f4',705],['g1',780],['g10',782],['g10c',783],['g10d',783],['g11',788],['g14',800],['g16',830],['g24',850],['g25',851],['j1',900],['j7',960],['j11b',1010],['j13',1050],['k0',1100],['k2',1195],['k4',1215],['m0',1300],['fin',1420]];
 const jikan=t=>{let v=265;for(const[k,m]of JI){if(k in TM.id&&t>=s_(k))v=m}return v+(t-s_('a0'))*.02%1};
 // sky: asa hi yuu aka dark yoru。sun: [x,y,R,h]（まどの中の位置）
 const soraW={hi:['#5fb0ea','#d6eefb'],shiro:['#fdfeff','#ffffff'],yuu:['#e88a4a','#ffd89a'],aka:['#3a0f1c','#7e2c24'],dark:['#03040c','#080b1a']};

@@ -21,7 +21,7 @@
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
 池：Ladislav Boháč https://www.flickr.com/photos/56013034@N07/15894427780
 カモ：Elma https://www.flickr.com/photos/24710622@N05/3710477146
-トカゲ：Sinead Friel https://www.flickr.com/photos/sineadfriel/8015266338/
+トカゲ（バシリスク。しっぽは描きたし）：Dave Pape https://www.flickr.com/photos/dpape/2733393225
 チーター：Jim Bowen https://www.flickr.com/photos/jamiedfw/3799619174
 ダンプ：blastpaintrestore https://www.flickr.com/photos/blastpaintrestore/14229840535
 さくら：tenaciousme https://www.flickr.com/photos/tenaciousme/437395026
@@ -41,7 +41,7 @@
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
-#もしも #水の上を歩く #片栗粉 #月 #物理法則お客様相談室
+#もしも #水の上を歩く #片栗粉 #月の重力 #物理法則お客様相談室
 
 ## タグ
 アメンボ,表面張力,水の上を歩く,1円玉,くつ,巨大,実験,自由研究,科学,科学 雑学,雑学,面白い雑学,もしも,もしもシリーズ,アニメ 解説,VOICEVOX,青山龍星,四国めたん,物理法則お客様相談室
@@ -65,7 +65,7 @@ https://creativecommons.org/licenses/by/2.0/
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
 池：Ladislav Boháč https://www.flickr.com/photos/56013034@N07/15894427780
 カモ：Elma https://www.flickr.com/photos/24710622@N05/3710477146
-トカゲ：Sinead Friel https://www.flickr.com/photos/sineadfriel/8015266338/
+トカゲ（バシリスク。しっぽは描きたし）：Dave Pape https://www.flickr.com/photos/dpape/2733393225
 チーター：Jim Bowen https://www.flickr.com/photos/jamiedfw/3799619174
 ダンプ：blastpaintrestore https://www.flickr.com/photos/blastpaintrestore/14229840535
 さくら：tenaciousme https://www.flickr.com/photos/tenaciousme/437395026
@@ -85,7 +85,7 @@ https://creativecommons.org/licenses/by/2.0/
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
-#もしも #水の上を歩く #片栗粉 #月 #物理法則お客様相談室
+#もしも #水の上を歩く #片栗粉 #月の重力 #物理法則お客様相談室
 
 ## タグ
 水の上を走る,バシリスク,トカゲ,チーター,時速100km,足が速い,科学,科学 雑学,雑学,面白い雑学,もしも,もしもシリーズ,アニメ 解説,VOICEVOX,青山龍星,四国めたん,物理法則お客様相談室
@@ -109,7 +109,7 @@ https://creativecommons.org/licenses/by/2.0/
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
 池：Ladislav Boháč https://www.flickr.com/photos/56013034@N07/15894427780
 カモ：Elma https://www.flickr.com/photos/24710622@N05/3710477146
-トカゲ：Sinead Friel https://www.flickr.com/photos/sineadfriel/8015266338/
+トカゲ（バシリスク。しっぽは描きたし）：Dave Pape https://www.flickr.com/photos/dpape/2733393225
 チーター：Jim Bowen https://www.flickr.com/photos/jamiedfw/3799619174
 ダンプ：blastpaintrestore https://www.flickr.com/photos/blastpaintrestore/14229840535
 さくら：tenaciousme https://www.flickr.com/photos/tenaciousme/437395026
@@ -129,7 +129,7 @@ https://creativecommons.org/licenses/by/2.0/
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
-#もしも #水の上を歩く #片栗粉 #月 #物理法則お客様相談室
+#もしも #水の上を歩く #片栗粉 #月の重力 #物理法則お客様相談室
 
 ## タグ
 片栗粉,ダイラタンシー,水の上を走る,ダンプカー,実験,自由研究,科学実験,科学,科学 雑学,雑学,面白い雑学,もしも,もしもシリーズ,アニメ 解説,VOICEVOX,青山龍星,四国めたん,物理法則お客様相談室

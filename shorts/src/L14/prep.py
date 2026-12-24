@@ -19,7 +19,7 @@ save(fuyu(blur(J,.6)),'ikeW');save(fuyu(blur(Mm,1.6)),'ikeMW');save(aki(blur(J,.
 g=np.asarray(T.convert('L')).astype(float);g=(g-g.mean())/max(1,g.std())*7;save(Image.fromarray(np.stack([214+g,230+g,240+g],-1).clip(0,255).astype('uint8')),'koriT')
 save(border(rz(grade(A.cut('duckS14','カモ（およぐ）'),(1.25,1.22,1.15),(16,14,12),.95),620)),'kamoS')
 save(border(rz(A.cut('duckling6','カモ（立つ）'),420)),'kamoL')
-a=A.cut('lizard13','トカゲ');a=a.crop((int(a.width*.115),0,a.width,int(a.height*.89)));save(border(rz(grade(clean(a),(1.2,1.2,1.1),(14,14,8),.95),760)),'tokage')
+import sys;sys.path.insert(0,'src/L14');A.sel['basil']=['248141ba395a4781'];from basil import basil;basil(A)
 save(border(rz(A.cut('cheetah11','チーター'),640)),'chiS')
 a=A.cut('dump0','ダンプ');d=ImageDraw.Draw(a);d.rectangle((484,226,572,254),fill=(238,238,232,255));d.polygon(((466,196),(552,204),(552,222),(466,216)),fill=(214,120,16,255));save(border(rz(a,900)),'dumpY')
 save(blur(fit(A.photo('spring1','さくら'),2200,1300),.8),'sakR')

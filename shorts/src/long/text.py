@@ -6,7 +6,12 @@ _r=subprocess.run([sys.executable,'src/long/credits.py',EP],capture_output=True,
 if _r.returncode:sys.exit(_r.stderr)
 cr=_r.stdout.strip()
 tm=lambda k:(lambda x:f'{int(x//60)}:{int(x%60):02d}')(t['S'][t['id'][k]])
-CAST='もしも：苦情を言う人（VOICEVOX:四国めたん）\n黒井：相談室の係（VOICEVOX:青山龍星）\nサテ：現場の係（VOICEVOX:白上虎太郎）\n'+P.TOWN+'（VOICEVOX:玄野武宏）'
+CAST='もしも：苦情を言う人（VOICEVOX:四国めたん）\n黒井：相談室の係（VOICEVOX:青山龍星）\nサテ：現場の係（VOICEVOX:白上虎太郎）'+('\n'+P.TOWN+('' if P.TOWN.endswith('）') else '（VOICEVOX:玄野武宏）') if P.TOWN else '')
+ch=[]      # YouTube の目次は 1つ10秒以上。短い所は あとの見出しを 省く
+for k,l in P.CH:
+    x=t['S'][t['id'][k]]
+    if ch and int(x)-int(t['S'][t['id'][ch[-1][0]]])<10:print('目次を省いた',l);continue
+    ch.append((k,l))
 TAIL='、もしも,もしもシリーズ,アニメ 解説,VOICEVOX,青山龍星,四国めたん,物理法則お客様相談室'[1:]
 def tags(x):
     a=[q for q in dict.fromkeys((x+','+TAIL).split(','))];b=[q for q in a if len(q.replace(' ',''))<2]
@@ -16,7 +21,7 @@ def tags(x):
     return ','.join(a)
 ex=getattr(P,'EXTRA','')
 ph=f'▼写真（CC BY 2.0。切り抜き・色の変更などをしています）\n{cr}\nhttps://creativecommons.org/licenses/by/2.0/\n{ex}楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/'
-def desc(ph):return f"{P.DESC.strip()}\n\nあなたの苦情も、コメント欄の窓口で受付中です。\n\n▼目次\n"+'\n'.join(f'{tm(k)} {l}' for k,l in P.CH)+f"\n\n▼登場人物\n{CAST}\n\n▼計算の条件\n{P.COND.strip()}\n\n{ph}\n\n{P.HASH}"
+def desc(ph):return f"{P.DESC.strip()}\n\nあなたの苦情も、コメント欄の窓口で受付中です。\n\n▼目次\n"+'\n'.join(f'{tm(k)} {l}' for k,l in ch)+f"\n\n▼登場人物\n{CAST}\n\n▼計算の条件\n{P.COND.strip()}\n\n{ph}\n\n{P.HASH}"
 d=desc(ph);pin=''
 if len(d.encode())>4950:   # 入りきらない時: 用途を省く → 作者名だけにして、元ページは固定コメントへ
     c2='\n'.join(l.split('：',1)[-1] for l in cr.split('\n'));d=desc(ph.replace(cr,c2))

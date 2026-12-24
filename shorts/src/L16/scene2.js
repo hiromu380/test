@@ -62,6 +62,8 @@ function heya(t,o={}){const G=()=>{fill('#dfe6cf');for(let i=0;i<14;i++){c.fillS
 const fuku=(x,y,k,r=0)=>at(x,y,k,()=>{paper(()=>{c.moveTo(-60,-210);c.quadraticCurveTo(-30,-190,-34,-160);c.bezierCurveTo(-190,-90,-170,0,-120,0);c.lineTo(120,0);c.bezierCurveTo(170,0,190,-90,34,-160);c.quadraticCurveTo(30,-190,60,-210);c.closePath()},'#c9a66a',16);line([[-40,-164],[40,-164]],14,'#8a5a2a');koin(0,-74,44,-.1)},r);
 // つくえ
 const tukue=(x,y,w)=>{shd(x,y+178,w*1.1,.3);for(const e of[-1,1])paper(()=>c.rect(x+e*(w/2-50)-16,y,32,178),'#a8703c',10);paper(()=>c.roundRect(x-w/2,y-18,w,40,8),'#c98d4e',12)};
+// ふくろの口から 出る 1円玉。(mx,my)=口、dir=向き、y1=とどく所
+const dasu=(t,mx,my,dir,y1,n=9)=>{for(let i=0;i<n;i++){const q=(t*1.5+i/n)%1,s=q*.62,x=mx+dir*(60+hash(i)*110)*s*1.6+(hash(i+7)-.5)*34,y=my+(hash(i+3)-.3)*40*s+1500*s*s;if(y<y1)koin(x,y,24+hash(i+9)*8,t*4*(hash(i+2)-.5)+i,.35+.65*Math.abs(Math.sin(t*6+i)))}};
 // ポチぶくろ
 const poti=(x,y,k,r=0)=>at(x,y,k,()=>{paper(()=>c.rect(-52,-74,104,148),'#fffdf6',10);c.fillStyle=RE;c.fillRect(-52,-74,104,34);tx('お年玉',0,14,30,RE,{f:DG});disc(0,-57,8,YE,2)},r);
 // ダンプカー。1円玉を つむ

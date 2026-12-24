@@ -23,7 +23,6 @@
 消防車：jay-jerry https://www.flickr.com/photos/jayjerry/4316951350
 カーテン：timothy buckwalter https://www.flickr.com/photos/monochrome/9264832733
 朝の空：seligmanwaite https://www.flickr.com/photos/seligmanwaite/5411326579
-おたま：Deidre Woollard https://www.flickr.com/photos/deidrew/4894823597
 マンボウ：Ilse Reijs and Jan-Noud Hutten https://www.flickr.com/photos/39891373@N07/4163166661
 すわるネコ：Adam D. https://www.flickr.com/photos/adam10414/4984629727
 アイス：stockicide https://www.flickr.com/photos/55095508@N03/5229531953
@@ -76,7 +75,6 @@ https://creativecommons.org/licenses/by/2.0/
 消防車：jay-jerry https://www.flickr.com/photos/jayjerry/4316951350
 カーテン：timothy buckwalter https://www.flickr.com/photos/monochrome/9264832733
 朝の空：seligmanwaite https://www.flickr.com/photos/seligmanwaite/5411326579
-おたま：Deidre Woollard https://www.flickr.com/photos/deidrew/4894823597
 マンボウ：Ilse Reijs and Jan-Noud Hutten https://www.flickr.com/photos/39891373@N07/4163166661
 すわるネコ：Adam D. https://www.flickr.com/photos/adam10414/4984629727
 アイス：stockicide https://www.flickr.com/photos/55095508@N03/5229531953
@@ -129,7 +127,6 @@ https://creativecommons.org/licenses/by/2.0/
 消防車：jay-jerry https://www.flickr.com/photos/jayjerry/4316951350
 カーテン：timothy buckwalter https://www.flickr.com/photos/monochrome/9264832733
 朝の空：seligmanwaite https://www.flickr.com/photos/seligmanwaite/5411326579
-おたま：Deidre Woollard https://www.flickr.com/photos/deidrew/4894823597
 マンボウ：Ilse Reijs and Jan-Noud Hutten https://www.flickr.com/photos/39891373@N07/4163166661
 すわるネコ：Adam D. https://www.flickr.com/photos/adam10414/4984629727
 アイス：stockicide https://www.flickr.com/photos/55095508@N03/5229531953

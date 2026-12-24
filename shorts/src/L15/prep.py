@@ -12,7 +12,7 @@ d.rectangle((452,76,592,106),fill=(226,58,72,255))      # 会社の名前を消�
 save(border(rz(a,1000)),'fireR')
 p=A.photo('curtain20','カーテン').crop((80,110,840,740));save(blur(rz(p,1400),.6),'curR')
 p=A.photo('sunrise11','朝の空').crop((0,0,1024,420));save(blur(rz(p,1400),.8),'asaS')
-save(border(rz(clean(A.cut('ladle3','おたま')),620)),'otama')
+exec(open('src/L15/otama.py').read())   # おたまは 自分で描く
 A.credits('第15号','''
 ## そのほか
 地球：NASA Blue Marble　月：NASA's Scientific Visualization Studio　楽器の音：FluidR3 GM　声：VOICEVOX

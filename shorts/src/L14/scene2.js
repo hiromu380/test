@@ -1,5 +1,5 @@
 // 第14号「水の上を 歩きたい」の部品
-window.MATX='ikeJ ikeM ikeT ikeW ikeMW ikeA koriT kamoS tokage chiS dumpY sakR ballY lawn wood town2 parkB bldA bldB bldC bldD trainF sea1 seaE1 skyd skye dawn starN moonG moonL earthN leafO leafY leafG hill snowD cldT rope'.split(' ');
+window.MATX='tokaR ikeJ ikeM ikeT ikeW ikeMW ikeA koriT kamoS tokage chiS dumpY sakR ballY lawn wood town2 parkB bldA bldB bldC bldD trainF sea1 seaE1 skyd skye dawn starN moonG moonL earthN leafO leafY leafG hill snowD cldT rope'.split(' ');
 const EPNO='第14号',SK={};
 const SHM='o1 o3 a8 a13 a17 b2 b6 b9 b15 c4 c8 c17 x7 x9 x14 d3 d10 d15 d17 e1 e13 e15 f3 f12 f16 g12 g16 h12b h14';
 const Z=k=>t2x-s_(k),kuro=(t,x=1560,y=300,k=.5)=>{const i=S.findIndex((s,n)=>t>=s&&t<E[n]);if(i>=0&&LN[i][0]=='clerk'&&t>=TM['v'+i]-.12)clerkS(x,y-(1-back(pr(t,TM['v'+i]-.12,TM['v'+i]+.12)))*520,k)};
@@ -26,11 +26,13 @@ const ball=(x,y,r,o={})=>at(x,y,1,()=>{c.save();sh(14,8,.4);c.drawImage(IM.ballY
 function hasiB(x,y,w,o={}){const h=w*.15,P=u=>[(u-.5)*w,-w*.05-h*(1-(2*u-1)**2)],T=(d,a=0,b=1)=>[...Array(25).keys()].map(i=>{const q=P(mix(a,b,i/24));return[q[0],q[1]+d]});at(x,y,1,()=>{c.save();sh(w*.02,w*.008,.4);const L=(p,q,col)=>line(p,q*w,col);
  L(T(-w*.085),.026,'#faf7ee');L(T(-w*.085),.014,'#a83324');for(const u of[.18,.82]){const p=P(u);L([[p[0],p[1]],[p[0],w*.02]],.044,'#faf7ee');L([[p[0],p[1]],[p[0],w*.02]],.028,'#8a2a1e')}c.restore();
  if(o.f)o.f(P);L(T(0),.05,'#faf7ee');L(T(0),.034,'#8e6238');L(T(-w*.008),.008,'#c08e58');const y1=w*.012;for(let i=0;i<=10;i++){const p=P(i/10);L([[p[0],p[1]+y1],[p[0],p[1]-w*.075]],.022,'#faf7ee')}L(T(y1-w*.085),.028,'#faf7ee');for(let i=0;i<=10;i++){const p=P(i/10);L([[p[0],p[1]+y1],[p[0],p[1]-w*.075]],.012,'#c8402e')}L(T(y1-w*.085),.017,'#d94f3a');for(const i of[0,5,10]){const p=P(i/10);disc(p[0],p[1]-w*.1,w*.014,'#e8b23a',w*.008)}})}
+// 橋の 両はしの 草の岸。(x,y,w) は hasiB と同じ
+function dote(x,y,w,H=300){for(const e of[-1,1]){const p=()=>{const X=u=>x+e*w*u,yy=y-w*.052;c.beginPath();c.moveTo(X(.80),y+H);c.quadraticCurveTo(X(.79),yy+w*.01,X(.74),yy);for(let i=0;i<=8;i++)c.lineTo(X(mix(.72,.455,i/8)),yy+(hash(i+(e>0?20:0))-.5)*w*.006);c.quadraticCurveTo(X(.40),yy+w*.02,X(.385),y+H*.45);c.lineTo(X(.37),y+H);c.closePath()};c.save();sh(14,-4,.35);p();c.fillStyle='#faf7ee';c.lineWidth=Math.max(4,w*.012);c.strokeStyle='#faf7ee';c.stroke();c.fill();c.restore();c.save();p();c.clip();c.fillStyle='#5f8a3c';c.fillRect(x-w,y-w*.1,w*2,H+w*.2);c.drawImage(IM.lawn,x-w*.8,y-w*.09,w*1.6,Math.max(H+w*.1,w*.4));c.restore()}}
 const HX=235,HY=566,HWID=330;   // いつも はしっこに ある橋
 // 池のきし。s: d 昼 e 夕方 n 夜 a 秋 w 冬 s 春 k 片栗粉のあと
 function kishi(t,f,o={}){const s=o.s||'d',n={a:'ikeA',w:'ikeW'}[s]||'ikeJ',G=()=>{pic(n,o.x||0,-60,1.03);
   if(s=='k'||s=='w'){c.save();c.globalAlpha=s=='w'?(o.ice??1)*.72:.86;c.fillStyle=s=='w'?'#e6f0f7':'#f4f0e6';c.beginPath();c.moveTo(-60,566);c.lineTo(1190,566);c.quadraticCurveTo(1300,640,1360,740);c.quadraticCurveTo(1300,860,860,980);c.lineTo(-60,1100);c.closePath();c.fill();c.restore()}
-  if(o.br!==0)still(()=>hasiB(HX+(o.x||0),HY,HWID));if(o.kamo)spr('kamoS',o.kamo[0]+Math.sin(t*.7)*14,o.kamo[1]+Math.sin(t*2)*4,150,{id:71});if(o.ball){const[x,y,r=46]=o.ball;ball(x,y-r*.5+Math.sin(t*2.2)*(s=='w'?0:5),r,{ro:s=='w'?0:Math.sin(t*1.4)*.2});if(s!='w')wan(x,y+r*.36,r*1.5,.5)}if(o.b)o.b();
+  if(o.br!==0)still(()=>{hasiB(HX+(o.x||0),HY,HWID);dote(HX+(o.x||0),HY,HWID,16)});if(o.kamo)spr('kamoS',o.kamo[0]+Math.sin(t*.7)*14,o.kamo[1]+Math.sin(t*2)*4,150,{id:71});if(o.ball){const[x,y,r=46]=o.ball;ball(x,y-r*.5+Math.sin(t*2.2)*(s=='w'?0:5),r,{ro:s=='w'?0:Math.sin(t*1.4)*.2});if(s!='w')wan(x,y+r*.36,r*1.5,.5)}if(o.b)o.b();
   if(s=='e')mul('#ffb27a',.55);if(s=='n'){mul('#33448c',.8);glow(1500,140,420,.35,'200,220,255')}
   rim(s=='w'?'snowD':'lawn',o.gy||868);if(s=='e')mul('#ffd9b8',.35);if(s=='n'){c.save();c.beginPath();c.rect(0,(o.gy||868)-4,W,300);c.clip();mul('#33407c',.75);c.restore()}
   if(s=='s'){c.save();c.beginPath();c.rect(0,0,W,250);c.clip();c.restore();for(let i=0;i<26;i++){const X=((hash(i)*2300-t*(90+hash(i+3)*80))%2200+2200)%2200-120,Y=((hash(i+9)*1100+t*(60+hash(i+5)*50))%1050);at(X,Y,1,()=>{c.fillStyle='#ffd3de';c.beginPath();c.ellipse(0,0,13,8,0,0,7);c.fill()},t*2+i)}}
@@ -57,7 +59,7 @@ function kiro(x0,x1,y,h=64,o={}){paper(()=>{c.moveTo(x0,y-h);c.lineTo(x1-h*1.2,y
 const asiX=wk=>[Math.sin(.06+wk)*122,(1-Math.cos(.06+wk))*122];
 function bkutu(x,y,k,t,on=1,wk=0){const[ax,ay]=asiX(wk);for(const e of[-1,1])at(x+e*(30+ax)*k,y-ay*k,k,()=>{if(on)for(let i=0;i<4;i++){const q=(t*7+i/4)%1;fade(1-q,()=>disc(-30-q*70,-6+(hash(i)-.5)*20,18-10*q,['#ffb13a','#ff7a2a'][i%2],0.01))}paper(()=>c.roundRect(-34,-34,82,34,14),'#c8402e',9);c.fillStyle='#ffd84a';c.fillRect(-30,-14,72,7)})}
 // トカゲが走る
-function toka(x,y,k,t){const q=Math.sin(t*22);for(const e of[-1,1])line([[x-40*k,y-120*k],[x-40*k+e*q*70*k,y-60*k],[x+10*k+e*q*90*k,y-8*k]],24*k,e<0?'#5b5536':'#7a7348');spr('tokage',x,y-60*k,520*k,{r:-.42,id:31})}
+function toka(x,y,k,t){const q=Math.sin(t*22),hx=x-20*k,hy=y-150*k;for(const e of[-1,1])line([[hx,hy],[hx+(40+e*q*70)*k,y-84*k],[hx+(-6+e*q*100)*k,y-10*k]],26*k,e<0?'#3f5a34':'#5f7c42');spr('tokaR',hx-105*k,hy+96*k,640*k,{r:-.10+Math.sin(t*22)*.02,id:31})}
 // ボウルの片栗粉。u: てを入れた深さ、m: かたい
 function bouru(x,y,k,f){at(x,y,k,()=>{shd(0,150,900,.35);if(f){c.save();c.beginPath();c.rect(-900,-1200,1800,1290);c.clip();f();c.restore()}paper(()=>{c.moveTo(-360,-60);c.quadraticCurveTo(-330,150,-150,160);c.lineTo(150,160);c.quadraticCurveTo(330,150,360,-60);c.closePath()},'#4a7fb0',18);c.fillStyle='#faf7ee';c.beginPath();c.ellipse(0,-60,368,74,0,0,Math.PI);c.fill();c.fillStyle='#e9e2d2';c.beginPath();c.ellipse(0,-62,340,58,0,0,Math.PI);c.fill();c.fillStyle='#4a7fb0';c.beginPath();c.moveTo(-352,-50);c.quadraticCurveTo(0,80,352,-50);c.quadraticCurveTo(320,40,0,60);c.quadraticCurveTo(-320,40,-352,-50);c.fill()})}
 // 月の上の 池とドーム
