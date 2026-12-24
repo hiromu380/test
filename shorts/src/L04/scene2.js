@@ -1,6 +1,6 @@
 // 第4号「電気をぜんぶ止めて」の舞台と小道具
 window.MATX='plate kitchen living hall floorW lawn wood garden soil soilD dish skyd skye bear owl hen fuji clock hillD cityN mway starN corr fridgeC fridgeO iceA iceB iceC iceD iceE cndl cndl3 bulb flashl cowS cowF cowR past barn jar tap dam plantP pylonP aptP cooker roofG wallS futon riceD'.split(' ');
-const EPNO='第4号',SK={a4:'a4b',a7:'a7b',a8:'a8b',c12:'c12b',d20:'d20b',e3:'e3b',f8:'f8b',g8:'g8b',g17:'g17b',g23:'g23b'};
+const EPNO='第4号',SK={b12:'b12b',e20a:'e20b',f8c:'f8d',a4:'a4b',a7:'a7b',a8:'a8b',c12:'c12b',d20:'d20b',e3:'e3b',f8:'f8b',g8:'g8b',g17:'g17b',g23:'g23b'};
 const SHM='a10 a15 b11 b13 c7 c9 c15 c21 d11 e14 e22 e30 f14 g3 g7 g14 g16';
 const MK=document.createElement('canvas');MK.width=48;MK.height=26;const MX=MK.getContext('2d');
 // 夜の町。lit: 明かりがついた割合(0〜1)、mode: 'far' 遠くから順に / 'one' 1けんずつ

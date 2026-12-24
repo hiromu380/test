@@ -52,7 +52,7 @@ const KEY={
  b0(t){const u=t-s_('b0'),y=mix(-260,520,out(pr(u,.35,1.5)));sea(t,4,{v:.6});c.save();c.globalAlpha=.5;c.drawImage(IM.shal,-140,640,2200,800);c.restore();if(u>.3){swimD(t,900,y,1.1,{m:'wow'},1);awa(900,y-80,t,12,1.7)}},
  b1(t){go(t,{coin:[1240,640,96],f:()=>{swimD(t,660,420,1.05,{m:'wow',rot:2.3},.9);awa(560,300,t,6)}})},
  b2(t){go(t,{coin:[1300,700,96],f:()=>{const x=mix(560,760,len('b2'));swimD(t*1.5,x,430,1.05,{m:'angry',rot:2.2},.85);awa(x-90,300,t,8)}})},
- b3(t){sea(t,8,{v:.6});coinF(t,760,mix(330,600,len('b3')),130);line([[1080,250],[1080,690]],12,'#fff');for(const y of[250,690])line([[1050,y],[1110,y]],12,'#fff');cardN(1370,470,back(pr(t,v_('b3')+.5,v_('b3')+.7)),'1秒で 40cm',{z:92});kuro(t,1640,860,.42)},
+ b3(t){sea(t,8,{v:.6});coinF(t,760,mix(330,600,len('b3')),130);line([[1080,250],[1080,690]],12,'#fff');for(const y of[250,690])line([[1050,y],[1110,y]],12,'#fff');cardN(1370,470,back(pr(t,v_('b3')+.5,v_('b3')+.7)),'1秒で 43cm',{z:92});kuro(t,1640,860,.42)},
  b4(t){shout(t,{aL:2.5,aR:2.5,m:'ok'})},
  b5(t){sea(t,9,{v:1});clerkS(560,500,.95);cardN(1320,440,back(pr(t,v_('b5')+.5,v_('b5')+.7)),'約7時間',{z:190,col:RE})},
  b6(t){go(t,{coin:[1350,680,96],f:()=>{swimD(t*.6,760,450,1.2,{m:'flat',rot:2.3},.6);awa(660,310,t,4)}})},
