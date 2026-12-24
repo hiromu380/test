@@ -1,5 +1,5 @@
 // 第15号「太陽を 消したい」の部品
-window.MATX='fireR curR asaS otama clock hen floorW town1 lawn starN mway earthN moonL sea1 seabed sand maguro turt mola sunfish iceC pengK inuS bear house hillD skyd boatR ikeT rope snowD marsG nekoZ nekoS'.split(' ');
+window.MATX='fireR curR asaS otama clock hen floorW town1 lawn starN mway earthN moonL sea1 seabed sand maguro turt mola sunfish iceC pengK inuS bear house hillD skyd boatR ikeT rope snowD marsG nekoZ nekoT'.split(' ');
 const EPNO='第15号',SK={};
 const SHM='o1 o3 a5 a8 a14 b9 b12 b14 c1 c9 d1 d4 d8 d10 d14 d18 d19 e3 e15 e23 e27 g5 g13 g19 g25 g27 j3 j5 j11 k5 k7 k8';
 const Z=k=>t2x-s_(k),kuro=(t,x=1560,y=300,k=.5)=>{const i=S.findIndex((s,n)=>t>=s&&t<E[n]);if(i>=0&&LN[i][0]=='clerk'&&t>=TM['v'+i]-.12)clerkS(x,y-(1-back(pr(t,TM['v'+i]-.12,TM['v'+i]+.12)))*520,k)};

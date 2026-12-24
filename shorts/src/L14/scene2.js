@@ -30,11 +30,14 @@ function hasiB(x,y,w,o={}){const h=w*.15,P=u=>[(u-.5)*w,-w*.05-h*(1-(2*u-1)**2)]
 function dote(x,y,w,H=300){for(const e of[-1,1]){const p=()=>{const X=u=>x+e*w*u,yy=y-w*.052;c.beginPath();c.moveTo(X(.80),y+H);c.quadraticCurveTo(X(.79),yy+w*.01,X(.74),yy);for(let i=0;i<=8;i++)c.lineTo(X(mix(.72,.455,i/8)),yy+(hash(i+(e>0?20:0))-.5)*w*.006);c.quadraticCurveTo(X(.40),yy+w*.02,X(.385),y+H*.45);c.lineTo(X(.37),y+H);c.closePath()};c.save();sh(14,-4,.35);p();c.fillStyle='#faf7ee';c.lineWidth=Math.max(4,w*.012);c.strokeStyle='#faf7ee';c.stroke();c.fill();c.restore();c.save();p();c.clip();c.fillStyle='#5f8a3c';c.fillRect(x-w,y-w*.1,w*2,H+w*.2);c.drawImage(IM.lawn,x-w*.8,y-w*.09,w*1.6,Math.max(H+w*.1,w*.4));c.restore()}}
 const HX=235,HY=566,HWID=330;   // いつも はしっこに ある橋
 // 池のきし。s: d 昼 e 夕方 n 夜 a 秋 w 冬 s 春 k 片栗粉のあと
+// 画面の外（カメラが横にずれる分）まで 暗くする
+const mulW=(col,a=1)=>{c.save();c.globalCompositeOperation='multiply';c.globalAlpha*=a;c.fillStyle=col;c.fillRect(-600,-600,W+1200,H+1200);c.restore()};
+const kisiP=()=>{c.moveTo(1120,900);c.quadraticCurveTo(1118,868,1170,862);c.lineTo(2000,838);c.lineTo(2000,1140);c.lineTo(1230,1140);c.quadraticCurveTo(1190,980,1120,900);c.closePath()};
 function kishi(t,f,o={}){const s=o.s||'d',n={a:'ikeA',w:'ikeW'}[s]||'ikeJ',G=()=>{pic(n,o.x||0,-60,1.03);
   if(s=='k'||s=='w'){c.save();c.globalAlpha=s=='w'?(o.ice??1)*.72:.86;c.fillStyle=s=='w'?'#e6f0f7':'#f4f0e6';c.beginPath();c.moveTo(-60,566);c.lineTo(1190,566);c.quadraticCurveTo(1300,640,1360,740);c.quadraticCurveTo(1300,860,860,980);c.lineTo(-60,1100);c.closePath();c.fill();c.restore()}
   if(o.br!==0)still(()=>{hasiB(HX+(o.x||0),HY,HWID);dote(HX+(o.x||0),HY,HWID,16)});if(o.kamo)spr('kamoS',o.kamo[0]+Math.sin(t*.7)*14,o.kamo[1]+Math.sin(t*2)*4,150,{id:71});if(o.ball){const[x,y,r=46]=o.ball;ball(x,y-r*.5+Math.sin(t*2.2)*(s=='w'?0:5),r,{ro:s=='w'?0:Math.sin(t*1.4)*.2});if(s!='w')wan(x,y+r*.36,r*1.5,.5)}if(o.b)o.b();
-  if(s=='e')mul('#ffb27a',.55);if(s=='n'){mul('#33448c',.8);glow(1500,140,420,.35,'200,220,255')}
-  rim(s=='w'?'snowD':'lawn',o.gy||868);if(s=='e')mul('#ffd9b8',.35);if(s=='n'){c.save();c.beginPath();c.rect(0,(o.gy||868)-4,W,300);c.clip();mul('#33407c',.75);c.restore()}
+  if(s=='e')mulW('#ffb27a',.55);if(s=='n'){mulW('#33448c',.8);glow(1500,140,420,.35,'200,220,255')}
+  rim(s=='w'?'snowD':'lawn',o.gy||868);if(s=='e')mulW('#ffd9b8',.35);if(s=='n'){c.save();c.beginPath();c.rect(-600,(o.gy||868)-4,W+1200,300);c.clip();mulW('#33407c',.75);c.restore()}
   if(s=='s'){c.save();c.beginPath();c.rect(0,0,W,250);c.clip();c.restore();for(let i=0;i<26;i++){const X=((hash(i)*2300-t*(90+hash(i+3)*80))%2200+2200)%2200-120,Y=((hash(i+9)*1100+t*(60+hash(i+5)*50))%1050);at(X,Y,1,()=>{c.fillStyle='#ffd3de';c.beginPath();c.ellipse(0,0,13,8,0,0,7);c.fill()},t*2+i)}}
   if(s=='a')for(let i=0;i<12;i++){const X=((hash(i)*2300-t*(70+hash(i+3)*70))%2200+2200)%2200-120,Y=((hash(i+9)*1100+t*(90+hash(i+5)*60))%1080);spr(['leafO','leafY'][i%2],X,Y,70,{r:t*1.6+i,ay:.5,id:i+300,b:6})}
   if(s=='w')yuki(t);if(f)f()};if(o.z)cam(o.z[0],o.z[1],o.z[2],G);else G()}

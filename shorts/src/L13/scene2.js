@@ -1,5 +1,5 @@
 // 第13号「流しそうめんで 地球1周」の部品
-window.MATX='niwJ takeF menT snwM sabE takT hakoD earthN hall skyd skye dawn starN wood fuji camel gull sea1 seaE1 moon trainS bldA bldB bldC bldD trainF cldT snowD lawn plate'.split(' ');
+window.MATX='niwJ takeF menT snwM sabE takT hakoD earthN hall skyd skye dawn starN wood fuji camel gullW sea1 seaE1 moon trainS bldA bldB bldC bldD trainF cldT snowD lawn plate'.split(' ');
 const EPNO='第13号',SK={};
 const SHM='o1 o3 a7 a11 a12 b5 b8 b13 c2 c5 c10 c20 d9 d13 d16 e4 e8 e17 e20 f5 f13 g8 g16 h7 h13 h14 h16 j8 k4';
 const Z=k=>t2x-s_(k),kuro=(t,x=1560,y=300,k=.5)=>{const i=S.findIndex((s,n)=>t>=s&&t<E[n]);if(i>=0&&LN[i][0]=='clerk'&&t>=TM['v'+i]-.12)clerkS(x,y-(1-back(pr(t,TM['v'+i]-.12,TM['v'+i]+.12)))*520,k)};
@@ -98,3 +98,6 @@ function kika(x,y,k,t,o={}){at(x,y,k,()=>{shd(0,6,760,.4);paper(()=>{c.moveTo(-3
 function tokei(x,y,r,h,m){disc(x,y,r,'#fffdf6',14);for(let i=0;i<12;i++){const a=i*P2/12;line([[x+Math.cos(a)*r*.80,y+Math.sin(a)*r*.80],[x+Math.cos(a)*r*.9,y+Math.sin(a)*r*.9]],r*.05,INK)}const H=(a,l,w,q)=>line([[x,y],[x+Math.sin(a)*l,y-Math.cos(a)*l]],w,q);H(h/12*P2,r*.5,r*.09,INK);H(m/60*P2,r*.76,r*.055,RE);disc(x,y,r*.05,INK,0)}
 const kasa=(x,y,k)=>at(x,y,k,()=>{line([[0,0],[0,250]],12,'#5a4632');paper(()=>{c.moveTo(-230,10);c.quadraticCurveTo(-190,-170,0,-180);c.quadraticCurveTo(190,-170,230,10);c.quadraticCurveTo(170,-26,115,10);c.quadraticCurveTo(58,-26,0,10);c.quadraticCurveTo(-58,-26,-115,10);c.quadraticCurveTo(-170,-26,-230,10);c.closePath()},'#c94f3a',14)});
 const pira=(x,y,w,col='#d9a860')=>{const h=w*.62;paper(()=>{c.moveTo(x-w/2,y);c.lineTo(x,y-h);c.lineTo(x+w/2,y);c.closePath()},col,12);c.beginPath();c.moveTo(x,y-h);c.lineTo(x+w/2,y);c.lineTo(x+w*.16,y);c.closePath();c.fillStyle='rgba(90,50,10,.35)';c.fill();for(let i=1;i<6;i++){const q=i/6;line([[x-w/2*q,y-h*(1-q)],[x+w/2*q,y-h*(1-q)]],2,'rgba(110,70,20,.4)')}};
+/* 飛んでいるカモメ：足は出さず、羽ばたく羽を紙で足す（x,yは おなかの下） */
+function gullF(t,x,y,w){const h=w*.842,f=Math.sin(Math.floor(t*12)/12*13),wing=(k,col,s)=>{c.save();c.translate(x+.05*w,y-.36*h);c.rotate(k);c.scale(s,s);paper(()=>{c.moveTo(-.17*w,0);c.quadraticCurveTo(-.10*w,-.42*w,.20*w,-.72*w);c.quadraticCurveTo(.24*w,-.30*w,.17*w,.02*w);c.closePath()},col,9);c.beginPath();c.moveTo(.055*w,-.585*w);c.lineTo(.20*w,-.72*w);c.quadraticCurveTo(.225*w,-.56*w,.222*w,-.47*w);c.closePath();c.fillStyle='#4a4f58';c.fill();c.restore()};
+ wing(.55+f*.55,'#b9bec6',.86);c.save();c.beginPath();c.rect(x-w,y-h*2,w*2,h*2);c.clip();spr('gullW',x,y+.345*h,w,{id:829,fl:1});c.restore();wing(.15+f*.75,'#d9dde2',1)}
