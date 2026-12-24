@@ -50,7 +50,6 @@
 マグカップ：TheDeliciousLife https://www.flickr.com/photos/thedelicious/4165101137
 皿：Exclusive Distribution https://www.flickr.com/photos/exclusive-distribution/9413663273
 土：designm.ag https://www.flickr.com/photos/designmag/3387776371
-ふとん：David Murray https://www.flickr.com/photos/davemurr/7530932758
 屋上の床：GaBiTo_11 https://www.flickr.com/photos/67259318@N06/6122224855
 ショートケーキ：ayako https://www.flickr.com/photos/ayk/6960943
 戻ってくる波：Chris Kuga https://www.flickr.com/photos/126928999@N04/18246792538
@@ -111,7 +110,6 @@ https://creativecommons.org/licenses/by/2.0/
 マグカップ：TheDeliciousLife https://www.flickr.com/photos/thedelicious/4165101137
 皿：Exclusive Distribution https://www.flickr.com/photos/exclusive-distribution/9413663273
 土：designm.ag https://www.flickr.com/photos/designmag/3387776371
-ふとん：David Murray https://www.flickr.com/photos/davemurr/7530932758
 屋上の床：GaBiTo_11 https://www.flickr.com/photos/67259318@N06/6122224855
 ショートケーキ：ayako https://www.flickr.com/photos/ayk/6960943
 戻ってくる波：Chris Kuga https://www.flickr.com/photos/126928999@N04/18246792538
@@ -171,7 +169,6 @@ https://creativecommons.org/licenses/by/2.0/
 マグカップ：TheDeliciousLife https://www.flickr.com/photos/thedelicious/4165101137
 皿：Exclusive Distribution https://www.flickr.com/photos/exclusive-distribution/9413663273
 土：designm.ag https://www.flickr.com/photos/designmag/3387776371
-ふとん：David Murray https://www.flickr.com/photos/davemurr/7530932758
 屋上の床：GaBiTo_11 https://www.flickr.com/photos/67259318@N06/6122224855
 ショートケーキ：ayako https://www.flickr.com/photos/ayk/6960943
 戻ってくる波：Chris Kuga https://www.flickr.com/photos/126928999@N04/18246792538

@@ -150,7 +150,7 @@ const KEY={
  g0(t){const u=len('g0');go(t,ALL,{m:'flat',aL:.3,aR:.3},{k:.94,lit:0,cy:mix(300,540,eio(u)),z0:1.3,z1:1,u:eio(u)})},
  g1(t){near(t,ALL,{m:'ok',aL:.3,aR:.3},{k:.94,lit:0,z1:1.55,u:len('g1')})},
  g2(t){wide(t,ALL,{m:'flat',aL:.3,aR:.3},{k:.94,lit:0});kuro(t,1640,310,.46)},
- g3(t){cam(960,mix(420,380,len('g3')),1.0,()=>soto(t,{gy:1180,ie:0,sx:1240,sy:330,f:()=>doll(640,1200,1.5,{back:1,aL:.3,aR:2.4})}))},
+ g3(t){cam(960,mix(420,380,len('g3')),1.0,()=>soto(t,{gy:1180,ie:0,sx:1240,sy:330,f:()=>doll(640,1200,1.5,{back:1,aL:.3,aR:2.4})}));rim('navy',928)},
  g4(t){bg('cream');clerkS(960,330,.5);for(const[x,D,s]of[[520,0,'空気がある'],[1400,1,'空気がない']]){panel(x,560,640,520,D?'#04060f':'#6db3ea',()=>{if(D)c.drawImage(IM.starN,-400,-300,900,700);sunD(120,-60,64,0,{gl:2})});cardN(x,250,1,s,{z:60,r:0,col:D?INK:'#1d5f9a'})}},
  g5(t){near(t,ALL,{m:'worry',aL:.3,aR:1.8},{k:.94,lit:0})},
  g6(t){const u=eio(pr(t,v_('g6')+.2,v_('g6')+1.4));bg('cream');clerkS(1600,300,.52);const Y=880,h=560;for(let i=0;i<3;i++)card(1120,Y-93-i*187,420,176,'#e8d6b0',0,{f:()=>{for(const e of[-1,0,1])card(e*120,0,76,92,'#8fc0e6')}});c.save();sh(20,-6,.35);c.fillStyle='#fff';c.beginPath();c.moveTo(240,Y);const y=Y-h*u;c.lineTo(240,y);for(let i=0;i<=12;i++)c.lineTo(240+i*46,y+hash(i)*14);c.lineTo(792,Y);c.closePath();c.fill();c.restore();c.save();c.beginPath();c.rect(248,y+16,536,h*u);c.clip();c.drawImage(IM.yuki,200,240,1500,700);c.restore();line([[170,Y],[1420,Y]],14,INK);if(u>.05){line([[860,Y],[860,y]],10,RE);for(const q of[Y,y])line([[836,q],[884,q]],10,RE)}cardN(516,560,back(pr(t,v_('g6')+1.0,v_('g6')+1.25)),'約10m',{z:120,col:RE})},

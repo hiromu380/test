@@ -22,7 +22,7 @@ const KEY={
  o1(t){cake(0,{z:1.0,x:-60,f:()=>doll(600,905,1.35,{m:t<v_('o1')?'flat':'worry',aL:.25,aR:.25,lean:.03})})},
  o2(t){D5(t);kuro(t,1600,300,.55)},
  o3(t){shout(t,{aL:2.6,aR:2.7})},
- o4(t){const u=eio(pr(t,s_('o4')+.2,E[TM.id.o4]));fill('#2b2440');for(let i=0;i<26;i++){const q=(u*3.2+hash(i))%1;calen(200+hash(i+3)*1540,mix(1250,-250,q),.55+.5*hash(i+7),'日',RE,(hash(i)-.5)*1.4+q*3)}dialC(960,470,300,17-u*48);kuro(t,1600,300,.5)},
+ o4(t){const u=eio(pr(t,s_('o4')+.2,E[TM.id.o4]));fill('#2b2440');for(let i=0;i<26;i++){const q=(u*3.2+hash(i))%1;if(mix(1250,-250,q)<840)calen(200+hash(i+3)*1540,mix(1250,-250,q),.55+.5*hash(i+7),'日',RE,(hash(i)-.5)*1.4+q*3)}dialC(960,470,300,17-u*48);kuro(t,1600,300,.5)},
  ttl(t){const u=t-s_('ttl');high(t,120);sunD(1420,640,150,1);for(let i=0;i<7;i++){const k=u<1.3?u:1.3;spr(i%2?'birdA':'birdB',300+i*230+k*60,300+hash(i)*320-k*20,150+hash(i+2)*90,{ay:.5,id:950})}[...'日曜日を'].forEach((q,i)=>at(430+i*215,300,back(pr(u,.1+i*.09,.35+i*.09)),()=>{sh(20,10,.6);tx(q,0,0,205,'#fff',{f:DG,sw:36,st:'#15131c'})},(hash(i+5)-.5)*.12));at(960,650,back(pr(u,1.15,1.35)),()=>{sh(24,12,.6);tx('止めたい',0,0,300,RE,{f:DG,sw:52,st:'#fff'})},-.02)},
  // ---- 1. 日曜日の夕方 ----
  a0(t){const u=len('a0');high(t,mix(260,60,eio(u)));sunD(1180,mix(560,640,u),110,1);for(let i=0;i<5;i++)spr('birdA',mix(-200,900,u)+i*170,420+hash(i)*200-Math.sin(t*2+i)*14,130+hash(i+2)*50,{ay:.5,id:950+i})},

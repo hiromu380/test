@@ -21,11 +21,11 @@
 2:44 おやつ食べほうだい
 3:26 夜をさがしに、約2700km
 3:47 止まった海を歩く
-4:39 200日目の日曜日
-5:11 ひとりで、さかあがり
-5:40 365日目の日曜日
-6:39 月曜日が来ます
-7:27 つぎの日
+4:42 200日目の日曜日
+5:14 ひとりで、さかあがり
+5:42 365日目の日曜日
+6:42 月曜日が来ます
+7:30 つぎの日
 
 ▼登場人物
 もしも：苦情を言う人（VOICEVOX:四国めたん）
@@ -76,7 +76,6 @@ Ian Hong https://www.flickr.com/photos/99133032@N06/16038193569
 TheDeliciousLife https://www.flickr.com/photos/thedelicious/4165101137
 Exclusive Distribution https://www.flickr.com/photos/exclusive-distribution/9413663273
 designm.ag https://www.flickr.com/photos/designmag/3387776371
-David Murray https://www.flickr.com/photos/davemurr/7530932758
 GaBiTo_11 https://www.flickr.com/photos/67259318@N06/6122224855
 ayako https://www.flickr.com/photos/ayk/6960943
 Chris Kuga https://www.flickr.com/photos/126928999@N04/18246792538

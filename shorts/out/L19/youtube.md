@@ -16,26 +16,26 @@
 0:00 海が ない
 0:11 潮干狩り
 0:34 海の水 ぜんぶ抜いて
-0:56 海が 玉になる
-1:21 あさい海の底
-1:33 瀬戸内海を 歩く
-1:59 地面が 終わる所
-2:11 4000mの すべりだい
-2:24 ふかい海の底
-2:56 インターネットの線
-3:23 底は 約50度
-3:41 うちは 富士山8合目
-3:56 海の玉から ストロー
-4:21 えんとつの お湯
-4:41 ハワイの 足もと
-5:05 波の音がない夜
-5:31 いちばん深い所
-5:50 1万900mへ おりる
-6:08 アサリの いる所
-6:25 水のない川
-6:51 海が もどる
-7:11 6時間後
-7:33 おまけ
+0:58 海が 玉になる
+1:23 あさい海の底
+1:35 瀬戸内海を 歩く
+2:00 地面が 終わる所
+2:13 4000mの すべりだい
+2:26 ふかい海の底
+2:58 インターネットの線
+3:25 底は 約50度
+3:42 うちは 富士山8合目
+3:58 海の玉から ストロー
+4:23 えんとつの お湯
+4:42 ハワイの 足もと
+5:06 波の音がない夜
+5:33 いちばん深い所
+5:52 1万900mへ おりる
+6:10 アサリの いる所
+6:27 水のない川
+6:53 海が もどる
+7:12 6時間後
+7:35 おまけ
 
 ▼登場人物
 もしも：苦情を言う人（VOICEVOX:四国めたん）
@@ -63,7 +63,7 @@
 ・アサリのいる所：潮の満ち引きする所から、深さ約10mくらいまでの、砂や泥の浅い海です
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-U.S. Fish and Wildlife Service Headquarters、Remus Pereni、isamiga76、Conal Gallagher、nagranee、Jason Cartwright、abnederveld、downing.amanda、Sandip Bhattacharya、Salvation Army USA West、*Yaco*、Ilse Reijs and Jan-Noud Hutten、doctorho、Derek Keats、Robert Young、mozzercork、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Lwp Kommunikáció、Global Water Forum、Thomas Shahan、Brian J. Geiger、Umair、MdAgDept、georgereyes、stuff by anna、jackoscage（元ページは、固定コメントにあります）
+U.S. Fish and Wildlife Service Headquarters、Remus Pereni、isamiga76、Conal Gallagher、nagranee、Jason Cartwright、abnederveld、downing.amanda、Steven Straiton、Sandip Bhattacharya、Salvation Army USA West、*Yaco*、Ilse Reijs and Jan-Noud Hutten、doctorho、Derek Keats、Robert Young、mozzercork、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Lwp Kommunikáció、Global Water Forum、Thomas Shahan、Brian J. Geiger、Umair、MdAgDept、georgereyes、stuff by anna、jackoscage（元ページは、固定コメントにあります）
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -82,6 +82,7 @@ https://creativecommons.org/licenses/by/2.0/
 谷：Jason Cartwright https://www.flickr.com/photos/jasoncartwright/4726039561
 サンゴ：abnederveld https://www.flickr.com/photos/abnederveld/16389449879
 バケツ：downing.amanda https://www.flickr.com/photos/tinkerroll21/2684633384
+砂漠：Steven Straiton https://www.flickr.com/photos/st33vo/17279726545
 マンボウ：Sandip Bhattacharya https://www.flickr.com/photos/sandipb/14324812415
 へや：Salvation Army USA West https://www.flickr.com/photos/tsausawest/8655866982
 サメ：*Yaco* https://www.flickr.com/photos/yacoco/4885153608
