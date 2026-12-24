@@ -31,7 +31,6 @@
 カモメ：jans canon https://www.flickr.com/photos/43158397@N02/4133597665
 ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
 犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
-犬の顔：Ian Hong https://www.flickr.com/photos/99133032@N06/16038193569
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
 シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
@@ -79,7 +78,6 @@ https://creativecommons.org/licenses/by/2.0/
 カモメ：jans canon https://www.flickr.com/photos/43158397@N02/4133597665
 ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
 犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
-犬の顔：Ian Hong https://www.flickr.com/photos/99133032@N06/16038193569
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
 シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
@@ -127,7 +125,6 @@ https://creativecommons.org/licenses/by/2.0/
 カモメ：jans canon https://www.flickr.com/photos/43158397@N02/4133597665
 ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
 犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
-犬の顔：Ian Hong https://www.flickr.com/photos/99133032@N06/16038193569
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
 シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
