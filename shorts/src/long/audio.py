@@ -12,8 +12,9 @@ def tts(text,sid,o):
     q=json.loads(post(f'/audio_query?speaker={sid}&text={urllib.parse.quote(text)}'))
     if 'k' in o:q['accent_phrases']=json.loads(post(f"/accent_phrases?speaker={sid}&is_kana=true&text={urllib.parse.quote(o['k'])}"))
     if '--kana' in sys.argv:print(text,'→',q['kana'])
-    q.update(speedScale=o.get('s',1.1),intonationScale=o.get('i',1.2),pitchScale=o.get('p',0),outputSamplingRate=SR,outputStereo=False)
+    q.update(speedScale=o.get('s',1.1)/o.get('up',1),intonationScale=o.get('i',1.2),pitchScale=o.get('p',0),outputSamplingRate=SR,outputStereo=False)
     with wave.open(io.BytesIO(post(f'/synthesis?speaker={sid}',json.dumps(q).encode()))) as w:x=np.frombuffer(w.readframes(w.getnframes()),'<i2')/32768
+    if 'up' in o:x=np.interp(np.arange(0,len(x)-1,o['up']),np.arange(len(x)),x)     # up: 声を 高くする（ヘリウムの声）
     on=np.where(np.abs(x)>.01)[0];x=x[max(0,on[0]-1200):on[-1]+2400];return x/np.abs(x).max()*o.get('v',1)
 S,E,V,M,t=[],[],[],{},0.
 ID={}
