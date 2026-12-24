@@ -145,7 +145,7 @@ const KEY={
  f3(t){shout(t,{aL:2.8,aR:2.8,m:'ok'})},
  f4(t){hosi(t,()=>{const J=(x,h,d,p)=>HY(x)+tobi(t,h,d,p);doll(960,J(960,300,2.1,.3),.95,{m:'ok',aL:2.4,aR:2.4,wk:.2});spr('inuS',560,J(560,250,1.8,1.0),240,{id:822,fl:1});spr('pengK',1330,J(1330,310,2.0,.1),180,{id:823});spr('capS',1640,J(1640,250,1.9,.7)+20,400,{id:820})},{b:()=>{}})},
  f5(t){hosi(t,()=>{doll(960,HY(960)+tobi(t,290,2.1,1.0),1.2,{m:'ok',aL:2.6,aR:2.6,wk:.25})})},
- f6(t){uchu();at(520,520,1,()=>{c.drawImage(IM.earthN,-230,-230,460,460)});pudS(1400,mix(520,440,.5),225,1);const q=Math.sin(t*1.5)*.02+.10;line([[430,mix(800,860,.5)+40],[1490,mix(800,760,.5)-20]],20,'#d9dfe8');c.fillStyle='#d9dfe8';c.beginPath();c.moveTo(960,820);c.lineTo(900,930);c.lineTo(1020,930);c.fill();kuro(t,960,280,.5)},
+ f6(t){const q=-.085+Math.sin(t*1.5)*.012,u=back(pr(t,s_('f6')+.05,s_('f6')+.4));uchu();c.fillStyle='#d9dfe8';c.beginPath();c.moveTo(960,800);c.lineTo(885,930);c.lineTo(1035,930);c.fill();c.save();c.translate(960,800);c.rotate(q*u);line([[-600,0],[600,0]],24,'#d9dfe8');at(-430,-222,1,()=>{c.drawImage(IM.earthN,-215,-215,430,430)});pudS(430,-222,210,1);c.restore();kuro(t,960,280,.5)},
  f6a(t){hosi(t,()=>{doll(560,HY(560)+6,1.05,{back:1,aL:.3,aR:2.5});const u=len('f6a');at(1200,mix(330,210,u),1,()=>kuma(0,240,520),Math.sin(t*1.4)*.2+.15);at(1200,mix(330,210,u),1,()=>0)})},
  f7(t){hosi(t,()=>{doll(960,HY(960)+6,1.25,{m:'worry',aL:.3,aR:.9,lean:.14})})},
  f8(t){bg('kraft');dan(t,pr(t,v_('f8')+.4,v_('f8')+.7),0);clerkS(420,460,.8)},
