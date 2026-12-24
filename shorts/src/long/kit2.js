@@ -40,5 +40,5 @@ window.render=t=>{t2=Math.floor(t*12)/12;t2x=t;c.setTransform(1,0,0,1,0,0);c.glo
  if(!SUB2.ok){for(const k in SK)SUB2[TM.id[k]]=SK[k];SUB2.ok=1;shout.m={};SHM.split(' ').forEach((k,n)=>shout.m[TM.id[k]]=[2,1,0,3,2,1,0,3][n%8]);render.k=Object.keys(KEY).map(k=>{if(!(k in TM.id))throw Error('行がない '+k);return[s_(k),k]}).sort((a,b)=>a[0]-b[0])}
  let k=null;for(const[a,q]of render.k)if(t>=a-.001)k=q;let h=0;for(let n=1;n<12;n++)if(('ec'+n)in TM.id&&J('ec'+n))h=n;if(h)HOLD(t,h,t-s_('ec'+h));else KEY[k](t);
  for(const[n,x,y,q,col,r]of NAMES)name(t,n,x,y,v_(q)+.1,e_(q)+.3,col,r);finish(window.GR??1);
- for(const q in CUT){const v=CUT[q];if(v[0]=='w')wipe(t,s_(q),v.slice(2),.42);if(v[0]=='i'){const u=pr(t,s_(q),s_(q)+.45),[,x=960,y=560]=v.split(':');if(u<1&&t>=s_(q)){c.fillStyle='#0c0a10';c.beginPath();c.rect(0,0,W,H);c.arc(+x,+y,1900*eio(u)+1,0,P2,true);c.fill()}}}
+ for(const q in CUT){const v=CUT[q];if(window.VS0!==undefined&&Math.abs(s_(q)-VS0)<.5)continue;if(v[0]=='w')wipe(t,s_(q),v.slice(2),.42);if(v[0]=='i'){const u=pr(t,s_(q),s_(q)+.45),[,x=960,y=560]=v.split(':');if(u<1&&t>=s_(q)){c.fillStyle='#0c0a10';c.beginPath();c.rect(0,0,W,H);c.arc(+x,+y,1900*eio(u)+1,0,P2,true);c.fill()}}}
  if(!window.NOSUB)sub(t)};

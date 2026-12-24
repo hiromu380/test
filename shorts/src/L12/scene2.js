@@ -58,12 +58,12 @@ function hira(t,o={}){const s=o.s||'d',hy=o.hy??430,I={d:'skyd',e:'skye',n:'star
  if(TIN[s]){c.save();c.globalCompositeOperation='multiply';c.globalAlpha*=TIN[s][1];c.fillStyle=TIN[s][0];c.fillRect(-900,hy-6,W+1800,1200);c.restore()}}
 // 人の海。d: のこっている割合、sit(i,x,j) up(i,x,j) → 手 0〜3
 function mure(t,o={}){const R=o.rows||14,hy=o.hy??430,by=o.by??935;for(let j=0;j<R;j++){const q=j/(R-1),k=(.045+.80*q**1.75)*(o.k||1),y=mix(hy+10,by,q**1.95),s=148*k*(o.sp||1),n=Math.ceil(2300/s);
-  for(let i=0;i<n;i++){const id=j*997+i;if(o.d!==undefined&&hash(id*3.1)>=o.d)continue;const x=(i-(n-1)/2)*s+(j%2?s/2:0)+(hash(id)-.5)*s*.35+960-(o.x||0)*k;if(x<-150||x>W+150)continue;if(o.hole&&y>o.hole[2]&&x>o.hole[0]&&x<o.hole[1])continue;
+  for(let i=0;i<n;i++){const id=j*997+i;if(o.d!==undefined&&hash(id*3.1)>=o.d)continue;let x=(i-(n-1)/2)*s+(j%2?s/2:0)+(hash(id)-.5)*s*.35+960;if(o.x){const sp=n*s;x=(((x-o.x*k+190)%sp)+sp)%sp-190}if(x<-150||x>W+150)continue;if(o.hole&&y>o.hole[2]&&x>o.hole[0]&&x<o.hole[1])continue;
    const si=o.sit?o.sit(id,x,j):0,h=si?0:o.up?o.up(id,x,j):0,b=si?0:Math.abs(Math.sin(t2*(o.v||3)+id))*(o.b??5)*k;hitoS(x,y-b,k,hash(id*2.3+.7)*28,{sit:si,h,m:si?'sad':h?'wow':'ok'})}
   if(o.mid&&j==(o.mj??R-3))o.mid()}if(o.haze!==0){const g=c.createLinearGradient(0,hy,0,hy+120);g.addColorStop(0,'rgba(225,232,232,.55)');g.addColorStop(1,'rgba(225,232,232,0)');c.fillStyle=g;c.fillRect(0,hy-30,W,150)}}
 // のこりの人数の札
-const nin=n=>n>=1e8?(n>=1e9?Math.round(n/1e8):(n/1e8).toFixed(1).replace('.0',''))+'億人':n>=1e4?Math.round(n/1e4)+'万人':Math.round(n)+'人';
-const NK=n=>[8e9,4e9,2e9,1e9,5.2e8,2.6e8,1.3e8,6.5e7,3.2e7,1.6e7,8.1e6,4e6,2e6,1e6,5e5,2.5e5,1.3e5,6.3e4,3.2e4,1.6e4,7900,4000,2000,1000,500,250,120,62,31,15,8,4,2,1][n];
+const nin=n=>n>=1e8?(n>=1e9?Math.round(n/1e8):(n/1e8).toFixed(1).replace('.0',''))+'億人':n>=1e4?(n<1e5?(n/1e4).toFixed(1).replace('.0',''):Math.round(n/1e4))+'万人':Math.round(n)+'人';
+const NK=n=>[8e9,4e9,2e9,1e9,5e8,2.5e8,1.3e8,6.3e7,3.1e7,1.6e7,7.8e6,3.9e6,2e6,1e6,5e5,2.4e5,1.2e5,6.1e4,3.1e4,1.5e4,7600,3800,1900,950,500,250,120,60,30,15,8,4,2,1][n];
 const noko=(t,n,o={})=>at(330,112,1,()=>{const s=typeof n=='string'?n:nin(NK(n));c.save();sh(14,8,.45);c.fillStyle=WH;c.fillRect(-250,-60,600,120);c.restore();c.fillStyle='#2f7f86';c.fillRect(-250,-60,206,120);big_('のこり',-147,2,52,'#fff');let z=78;c.font=`400 ${z}px ${DG}`;z=Math.min(z,z*350/c.measureText(s).width);tx(s,332,4,z,INK,{f:DG,al:'right'});if(o.w)note(o.w+'回 勝った',-60,112,56,{r:-.02,tape:0,bg:'#ffe58a'})},-.02);
 // もしも＋手
 const ate=(x,y,k,s,d={},o={})=>{doll(x,y,k,{aL:.35,aR:2.75,...d});const[a,b]=handR(x,y,k,d.aR??2.75);TE(a,b+18*k,.62*k,s,.12,o)};
@@ -74,11 +74,12 @@ const hako=(x,y,k,f)=>at(x,y,k,()=>{paper(()=>{c.moveTo(-300,-150);c.lineTo(-250
 // 相談室のつくえ
 function tukue(t,f,o={}){pic('hall',0,0,1);mul('#fff0d8',.35);if(f)f();c.save();sh(24,-8,.4);c.fillStyle='#8a5a34';c.fillRect(-60,o.y||800,2040,400);c.drawImage(IM.wood,-60,o.y||800,2040,500);c.restore();c.fillStyle='rgba(50,22,6,.28)';c.fillRect(-60,o.y||800,2040,14);if(o.f)o.f()}
 // ネコの うで（前足）。u: 0 グー 1 パー
-function ude(x,y,k,u,r=0){at(x,y,k,()=>{const T=(X,Y,R)=>c.arc(X,Y,R,0,7),q=u,fg='#a08a68';paper(()=>{c.moveTo(-62,330);c.lineTo(-56,20);c.quadraticCurveTo(0,-20,56,20);c.lineTo(62,330);c.closePath()},fg,18);c.save();c.beginPath();c.rect(-64,40,128,300);c.clip();c.strokeStyle='#4a3b2a';c.lineWidth=17;for(let i=0;i<5;i++){c.beginPath();c.moveTo(-70,90+i*56);c.quadraticCurveTo(0,64+i*56,70,92+i*56);c.stroke()}c.restore();
+function ude(x,y,k,u,r=0,L=330){at(x,y,k,()=>{const T=(X,Y,R)=>c.arc(X,Y,R,0,7),q=u,fg='#a08a68';paper(()=>{c.moveTo(-62,L);c.lineTo(-56,20);c.quadraticCurveTo(0,-20,56,20);c.lineTo(62,L);c.closePath()},fg,18);c.save();c.beginPath();c.rect(-64,40,128,L-30);c.clip();c.strokeStyle='#4a3b2a';c.lineWidth=17;for(let i=0;i<(L-50)/56;i++){c.beginPath();c.moveTo(-70,90+i*56);c.quadraticCurveTo(0,64+i*56,70,92+i*56);c.stroke()}c.restore();
  const toe=[[-66,-46],[-24,-86],[24,-86],[66,-46]];paper(()=>{T(0,-6,80);for(const[X,Y]of toe){c.moveTo(X*(.62+q*.62)+34,Y*(.55+q*.75));T(X*(.62+q*.62),Y*(.55+q*.75),30+q*6)}},'#cdb893',18);
  if(q>.5){c.fillStyle='#f0a0a4';c.beginPath();c.moveTo(-40,22);c.quadraticCurveTo(-44,-22,0,-30);c.quadraticCurveTo(44,-22,40,22);c.quadraticCurveTo(0,40,-40,22);c.fill();for(const[X,Y]of toe){c.beginPath();c.ellipse(X*1.2,Y*1.26,15,19,X*.006,0,7);c.fill()}}else{c.strokeStyle='#7d6a4c';c.lineWidth=6;for(const e of[-24,0,24]){c.beginPath();c.moveTo(e,-62);c.lineTo(e,-30);c.stroke()}}},r+jit(8800,.015))}
 const nekoA=(t,x,y,k,u,o={})=>{at(x,y,k,()=>{shd(0,6,620,.4);paper(()=>c.roundRect(-330,-30,660,78,34),'#b3263a');c.save();c.globalAlpha=.25;c.fillStyle='#5c0f1c';c.fillRect(-320,14,640,24);c.restore();spr('nekoS',0,14,470,{id:881,fl:o.fl});if(u>=0)ude(-150,-250+(o.uy||0),.78,u,-.12+(o.r||0))})};
-const neruN=(t,x,y,k)=>at(x,y,k,()=>{shd(0,10,760,.4);paper(()=>c.roundRect(-380,-40,760,80,34),'#b3263a');spr('nekoZ',10,66,640,{id:882,r:-.30+Math.sin(t*1.6)*.008});for(let i=0;i<3;i++){const w=(t*.45+i/3)%1;fade(Math.sin(w*3.14),()=>big_('z',-190-w*80,-330-w*160,50+w*50,'#fff',{r:-.15}))}});
+const NR=-.46;
+const neruN=(t,x,y,k)=>at(x,y,k,()=>{shd(0,10,760,.4);paper(()=>c.roundRect(-480,-40,880,80,34),'#b3263a');spr("nekoZ",10,34,640,{id:882,r:NR+Math.sin(t*1.6)*.008});for(let i=0;i<3;i++){const w=(t*.45+i/3)%1;fade(Math.sin(w*3.14),()=>big_('Z',-250-w*80,-330-w*150,54+w*50,'#fff',{r:.06}))}});
 // 上から見た人の点。n: のこりの数
 const ten=(n,N=4096,o={})=>{const a=[];for(let i=0;i<N&&a.length<n;i++){const j=(i*1597+331)%4096;a.push([hash(j)*1500+210,hash(j+4100)*760+70,j])}return a};
 const onigiri=(x,y,k,r=0)=>at(x,y,k,()=>{paper(()=>{c.moveTo(0,-90);c.quadraticCurveTo(22,-90,34,-64);c.lineTo(94,50);c.quadraticCurveTo(100,80,66,82);c.lineTo(-66,82);c.quadraticCurveTo(-100,80,-94,50);c.lineTo(-34,-64);c.quadraticCurveTo(-22,-90,0,-90)},'#fffdf6',16);c.fillStyle='#20302a';c.fillRect(-34,16,68,68)},r);
