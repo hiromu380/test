@@ -1,5 +1,5 @@
 // 第20号「酸素を 2倍に」の部品
-window.MATX='kabu kabuB kabuT tonD haneA kingyo semi kaA youT ringoH ringoB morokA morokB morokC kirikA moriA skyd skye skyn sky lawn soilD hillD hill starN mway earth earthN moonL moonG house floorW wood heyaR bear pengK inuS nekoS fuji cldN cumI rice phone snowD snowE leafO leafY jel town1 field2 sand sakR baketu plate cooker'.split(' ');
+window.MATX='kabu kabuB kabuT tonD haneA kingyo semi kaA youT ringoH ringoB morokA morokB morokC kirikA moriA skyd skye skyn sky lawn soilD hillD hill starN mway earth earthN moonL moonG house floorW wood heyaR bear pengK inuS nekoT fuji cldN cumI rice phone snowD snowE leafO leafY jel town1 field2 sand sakR baketu plate cooker'.split(' ');
 const EPNO='第20号',SK={};
 const SHM='o1 a1 a4 a8 a9 b1 b6 b15 c1 c5 c10 d3 d8 e4 e5b e11 e15 e17 e22 f0d f1 f3 g6 g10 h3 h3a h5';
 const SU=()=>false;
