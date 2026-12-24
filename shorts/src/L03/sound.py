@@ -73,7 +73,7 @@ bgm(v('c8')-.1,tu.tiny(b+'d3',8,0),.42,cut=v('c10')-.15,fade=.05);cut_('c9');who
 cut_('c12');bgm(s('c12')+.05,tu.sweet(b+'d4',8,5),.7,cut=v('c14')-.1,fade=.05);hei('c13');pen(v('c13')+.4,.5);pop(v('c13')+.8);pop(v('c13')+1.05)
 wind(v('c14')+.2,s('c16')+.2,.26);cut_('c14','c15');slide(v('c15')+1.,max(.8,e('c15')-v('c15')-.9),700,240,.05)
 cut_('c16');steps(s('c16'),s('c16')+.8,.12,.35);crunch(s('c16')+.8,14,.17,.5);bgm(s('c16'),tu.gust(b+'d5',nx('c16')-s('c16')),.42,cut=nx('c16')-.2,fade=.2);thud(nx('c16')-.32,.5)
-bgm(s('c17')+.2,tu.cozy(b+'d6',12),.9,cut=v('c20')+.3,fade=.8,fin=.8);cut_('c18');hei('c18');paper(m['c18b'],.4);cut_('c19');crunch(v('c19'),4,.12,.3);plop(v('c19')+.85,200,.4);
+bgm(s('c17')+.2,tu.cozy(b+'d6',12),.9,cut=v('c20')+.3,fade=.8,fin=.8);cut_('c18');hei('c18');paper(m['c18b'],.4);cut_('c19');steps(v('c19')+1.35,m['c19b'],.12,.3);plop(v('c19')+.85,200,.4);
 for k in range(int((e('c19')+.2-m['c19b'])/.52)):plop(m['c19b']+.1+k*.52,170,.3)
 bgm(v('c21')-.1,of,.4,cut=v('c22')-.1,fade=.1);cut_('c20','c21');hei('c21');pen(v('c21')+.1,.5);paper(m['c21b'],.4);pop(m['c21b']+1.2);cut_('c22');hei('c23')
 cut_('c24')
