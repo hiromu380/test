@@ -10,11 +10,6 @@ save(border(rz(A.cut('star5','ヒトデ'),300)),'hitode')
 save(border(rz(A.cut('udon0','うどん'),520)),'udon')
 p=A.photo('gcan0','谷');save(rz(p,1500),'canyA',88)
 p=A.photo('cora0','サンゴ');save(rz(p,1500),'coraA',88)
-A.credits('第19号','''
-## そのほか
-地球：NASA Blue Marble　月：NASA's Scientific Visualization Studio　楽器の音：FluidR3 GM　声：VOICEVOX
-海の玉（海の写真を 丸く切って 水の光を 重ねたもの）・くま手・海底ケーブル・えんとつ・おわんなどは自分で描いたもの。アサリは 二枚貝の写真で 代用した。使い回し：空・海・砂・魚・動物・家・飛行機など（作者は投稿文に入れる）。
-''')
 # バケツ: ぎざぎざの底を 丸い底に
 b=A.cut('pail0','バケツ');a=np.asarray(b).copy();h,w=a.shape[:2];X=np.arange(w);yb=h-52+18*np.sqrt(np.clip(1-((X-w*.5)/(w*.42))**2,0,1))
 a[...,3]=np.where(np.arange(h)[:,None]>yb[None],0,a[...,3]);u=Image.new('RGBA',(w,h));ImageDraw.Draw(u).polygon([(26,330),(38,h-78)]+[(38+i*(w-120)/20,h-78+40*(1-(i/10-1)**2)**.5) for i in range(21)]+[(w-60,330)],fill=(46,150,180,255));u.alpha_composite(b);save(border(rz(u.crop((0,0,w,h-36)),420)),'baketu')
@@ -35,3 +30,8 @@ a=np.concatenate([np.clip(a,0,255),(np.clip((1-d)*450,0,1)*255)[...,None]],-1);s
 # 海の底の 砂と どろ
 d=Image.open(O+'dune.webp').convert('RGB');d=ImageOps.fit(d.crop((0,int(d.height*.70),d.width,d.height)),(1600,620),L);a=np.asarray(d).astype(float);g=a.mean(-1,keepdims=True);d=Image.fromarray(np.clip((g/g.mean())**1.05*np.array([224,196,152.]),0,255).astype('uint8'));save(d,'sunaA',86)
 a=np.asarray(blur(d,1)).astype(float);g=a.mean(-1,keepdims=True);g=(g-g.mean())*.55+178;save(Image.fromarray(np.clip(g*np.array([1.0,.955,.86]),0,255).astype('uint8')),'doroA',86)
+A.credits('第19号','''
+## そのほか
+地球：NASA Blue Marble　月：NASA's Scientific Visualization Studio　楽器の音：FluidR3 GM　声：VOICEVOX
+海の玉（海の写真を 丸く切って 水の光を 重ねたもの）・くま手・海底ケーブル・えんとつ・おわんなどは自分で描いたもの。アサリは 二枚貝の写真で 代用した。使い回し：空・海・砂・魚・動物・家・飛行機など（作者は投稿文に入れる）。
+''')
