@@ -1,7 +1,7 @@
 // ロング動画の共通部品その2（第4号から）。各号は KEY（行の名前→絵）、CUT（切りかえ）、HOLD（アイキャッチ）、SK・SHM・NAMES を用意する
 let t2x=0;const J=(a,b)=>t2x>=s_(a)&&t2x<(S[TM.id[b||a]+1]??T),pu=(k,d=.4,x=0)=>eio(pr(t2x,s_(k)+x,s_(k)+x+d)),pv=(k,d=.25,x=0)=>back(pr(t2x,v_(k)+x,v_(k)+x+d)),len=k=>pr(t2x,s_(k),E[TM.id[k]]);
 const blurD=(px,f)=>{c.save();c.filter=`blur(${px}px)`;f();c.restore()};
-const pic=(n,x=0,y=0,z=1)=>c.drawImage(IM[n],-140+x,-50+y,2200*z,1180*z);
+const pic=(n,x=0,y=0,z=1)=>{if(z==1&&y<0&&y>-80)z=(1144-y)/1180;c.drawImage(IM[n],-140+x-(z-1)*(z<1.03?1100:0),-50+y,2200*z,1180*z)};
 const mul=(col,a=1)=>{c.save();c.globalCompositeOperation='multiply';c.globalAlpha*=a;c.fillStyle=col;c.fillRect(0,0,W,H);c.restore()};
 const shd=(x,y,w,a=.35)=>{const g=c.createRadialGradient(0,0,0,0,0,w/2);g.addColorStop(0,`rgba(30,14,4,${a})`);g.addColorStop(1,'rgba(30,14,4,0)');c.save();c.translate(x,y);c.scale(1,.16);c.fillStyle=g;c.beginPath();c.arc(0,0,w/2,0,7);c.fill();c.restore()};
 const flat=(n,x,y,w,ky,id=1)=>{const i=IM[n];c.save();c.translate(x,y);c.scale(1,ky);sh(26,26,.4);c.drawImage(i,-w/2,-w*i.height/i.width/2,w,w*i.height/i.width);c.restore()};
@@ -33,7 +33,7 @@ function lite(n,x,y,w,a=1){const i=IM[n],h=w*i.height/i.width;c.save();c.globalC
 // アイキャッチの札。u: 始まってからの秒
 function holdCard(t,u,B,label,f,o={}){fill(B[0]);for(let i=0;i<14;i++){c.save();c.translate(1330,470);c.rotate(i*P2/14+t2*.25);c.fillStyle=B[1];c.beginPath();c.moveTo(0,0);c.lineTo(2300,-250);c.lineTo(2300,250);c.fill();c.restore()}f(Math.abs(Math.sin(u/(60/(o.bp||132))*Math.PI)));
  [...'保留中'].forEach((q,i)=>at(250+i*215,330+(i==1?20:0)-(u%1<.12?6:0),back(pr(u,.08+i*.2,.26+i*.2)),()=>{c.save();sh(16,9,.45);c.fillStyle=WH;c.fillRect(-98,-104,196,208);c.restore();tx(q,0,6,160,i==2?RE:INK,{f:DG})},[-.07,.04,-.03][i]+jit(i+1300,.02)));
- if(label)at(465,600,back(pr(u,.9,1.1)),()=>{c.save();sh(12,7,.4);c.fillStyle=YE;c.fillRect(-320,-62,640,124);c.restore();tx(label,0,4,label.length>9?62:76,INK,{f:DG})},-.02)}
+ if(label)at(465,600,back(pr(u,.9,1.1)),()=>{c.save();sh(12,7,.4);c.fillStyle=YE;c.fillRect(-320,-62,640,124);c.restore();{let z=76;c.font=`400 ${z}px ${DG}`;z=Math.min(z,z*590/c.measureText(label).width);tx(label,0,4,z,INK,{f:DG})}},-.02)}
 // 共通の再生。KEY の、いちばん新しく始まった行の絵を出す
 const SUB2={};
 window.render=t=>{t2=Math.floor(t*12)/12;t2x=t;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.filter='none';c.clearRect(0,0,W,H);
