@@ -22,14 +22,14 @@ const star4=(x,y,r,col)=>{c.fillStyle=col;c.beginPath();for(let j=0;j<8;j++){con
 // くつ・スプーン・消火器・懐中電灯
 const kutu=(x,y,k,r=0)=>at(x,y,k,()=>{paper(()=>{c.moveTo(-52,-46);c.quadraticCurveTo(-20,-36,0,-50);c.quadraticCurveTo(20,-14,64,-8);c.quadraticCurveTo(82,2,78,26);c.lineTo(-58,26);c.closePath()},'#fff',12);c.fillStyle='#e5342c';c.fillRect(-58,16,136,12);pen([[4,-26],[22,-34]],5,'#8892a8',1,621);pen([[18,-14],[36,-22]],5,'#8892a8',1,622);c.fillStyle='#ffd23f';c.beginPath();c.arc(-30,-10,11,0,7);c.fill()},r);
 const spoon=(x,y,k,r=0)=>at(x,y,k,()=>{paper(()=>c.roundRect(-8,0,16,150,8),'#c9ced8',9);paper(()=>c.ellipse(0,-30,30,42,0,0,7),'#d9dde6',9);c.fillStyle='rgba(90,100,120,.35)';c.beginPath();c.ellipse(3,-28,18,28,0,0,7);c.fill()},r);
-const shoka=(x,y,k,r=0)=>at(x,y,k,()=>{const i=IM.exS,w=250,h=w*i.height/i.width;c.save();sh(14,8,.45);c.drawImage(i,-w*.68,-h/2,w,h);c.restore();c.fillStyle='#e5342c';c.fillRect(-14,-92,70,146);c.fillStyle='#fffdf4';c.fillRect(-12,-66,66,84);big_('消火',21,-38,28,RE);big_('用',21,-4,28,RE)},r);
+const shoka=(x,y,k,r=0,o=0)=>at(x,y,k,()=>{const i=IM.exS,w=250,h=w*i.height/i.width;c.save();sh(14,8,.45);if(o){c.beginPath();c.rect(-26,-h,400,h*2);c.clip()}c.drawImage(i,-w*.68,-h/2,w,h);c.restore();c.fillStyle='#e5342c';c.fillRect(-14,-92,70,146);c.fillStyle='#fffdf4';c.fillRect(-12,-66,66,84);big_('消火',21,-38,28,RE);big_('用',21,-4,28,RE)},r);
 // ガスのけむり。from→向き a。q: 強さ、col
 function gasP(t,x,y,a,q,o={}){if(q<=0)return;const L=o.L||520,n=o.n||16;for(let i=0;i<n;i++){const u=(t*(o.sp||1.6)+i/n)%1;fade((1-u)*q*.95,()=>{const w=a+(hash(i)-.5)*(o.w||.5),d=u*L,r=(16+u*(o.R||80));c.fillStyle=o.col||'#f4f6fa';c.beginPath();c.arc(x+Math.cos(w)*d,y+Math.sin(w)*d,r,0,7);c.fill()})}}
 // おなら。a0: 始まり
 function ona(t,a0,x,y,a,k=1,n=5){const u=t-a0;if(u<0||u>3.2)return;for(let i=0;i<n;i++){const q=out(Math.min(1,u*1.1)),d=(46+i*40)*q*k+u*16*k,w=a+(i-(n-1)/2)*.16;fade(Math.min(1,u*8)*(1-pr(u,1.6,3.2)),()=>{at(x+Math.cos(w)*d,y+Math.sin(w)*d,k*(.6+1.15*q)*(1-.07*i),()=>{c.save();sh(10,5,.25);c.beginPath();for(const[X,Y,R]of[[-22,4,24],[8,-12,28],[30,8,20],[2,14,22]]){c.moveTo(X+R,Y);c.arc(X,Y,R,0,7)}c.fillStyle='#e6dc74';c.fill();c.restore()},Math.sin(t+i)*.2)})}}
 // ---- うちゅう服のもしも。(x,y) は体のまん中。o: r 回転、sh くつの数、imo 左手のいも、pf ふくらみ、hs ホース、ex 消火器、lt 懐中電灯、gas ヘルメットの中 ----
 const hL=a=>[-58-Math.sin(a)*112,-24+Math.cos(a)*112],hR=a=>[58+Math.sin(a)*112,-24+Math.cos(a)*112];
-function astro(x,y,k,d={},o={}){at(x,y,k,()=>{const n=o.sh??2,aL=d.aL??.25,aR=d.aR??.25;
+function astro(x,y,k,d={},o={}){at(x,y,k,()=>{const n=o.sh??2;let aL=d.aL??.25,aR=d.aR??.25;if(o.imoF&&aL>1.85)aL=1.85+(aL-1.85)*.15;if(o.ex){const L=aL>1,R=aR>1;if(!R)aR=o.nz==1?.8:-.28;if(!L)aL=o.nz==-1?.8:-.42}
  paper(()=>c.roundRect(-98,-34,196,150,26),'#e8ebf0',14);if(o.hs){line([[70,96],[150,120],[190,104]],34,'#faf7ee');line([[70,96],[150,120],[190,104]],20,'#5b6472');line([[178,108],[206,98]],36,'#e8742a')}
  if(o.pf){const q=o.pf;c.save();sh(16,9,.4);c.fillStyle='#faf7ee';c.beginPath();c.ellipse(0,40,88+70*q,104+34*q,0,0,7);c.fill();c.restore()}
  if(o.imo&&!o.imoF)imoH(aL,o);
@@ -40,8 +40,8 @@ function astro(x,y,k,d={},o={}){at(x,y,k,()=>{const n=o.sh??2,aL=d.aL??.25,aR=d.
  if(o.imoF)imoH(aL,o);
  if(o.lt){const[a,b]=hR(aR);at(a,b,1,()=>{paper(()=>c.roundRect(-34,-15,84,30,8),'#3a3f4d',8);paper(()=>poly([[48,-15],[80,-27],[80,27],[48,15]]),'#ffd23f',8)},o.la??0);hand(a,b,20)}
  if(o.shH){const[a,b]=hR(aR);kutu(a+8,b-14,.8,o.kr??.1);hand(a,b,20)}
- if(o.ib)imo(0,66,.62,-.12);if(o.ex){imo(-84,66,.5,1.25);shoka(24,104,.82,o.er??0);for(const[a,b]of[[-14,74],[62,98]])hand(a,b,20)}},o.r||0)}
-const imoH=(aL,o)=>{const[a,b]=hL(aL);imo(a-14,b+4,o.ik??.62,o.ir??-.5,o.io||{});if(o.imoF)hand(a,b,20)};
+ if(o.ib)imo(0,66,.62,-.12);if(o.ex){const z=o.nz||0,H=z?[z*138,54]:[-92,150],h=z?[[34,22],[z>0?96:-40,-6],H]:[[20,22],[-70,20],[-96,84],H];imo(-84,66,.5,1.25);shoka(24,104,.82,o.er??0,1);curve(h,20,'#faf7ee');curve(h,12,'#4a5264');at(H[0],H[1],1,()=>{paper(()=>poly([[-6,-9],[46,-19],[46,19],[-6,9]]),'#6b7488',7)},z>0?0:z<0?Math.PI:1.5);for(const[a,b]of[aL<=1&&hL(aL),hR(aR)].filter(Boolean))hand(a,b,20)}},o.r||0)}
+const imoH=(aL,o)=>{const[a,b]=hL(aL);imo(a-(o.imoF?24:14),b+4,Math.min(.7,o.ik??.62),o.imoF?1.35:o.ir??-.5,o.io||{});if(o.imoF)hand(a,b,20)};
 // 大きなアップ。さけぶ絵と、ふつうの絵
 function kao(t,col,d={},o={}){if(IM[col])bg(col);else fill(col);if(o.sora)sora(t,o.sora);if(o.ray)rays(o.ray);if(o.f0)o.f0();cam(960,540,1+.02*pr(t,o.a||t,(o.a||t)+2.5),()=>astro(960+(o.dx||0),o.y??760,2.35,{m:'flat',aL:.2,aR:.2,...d},{r:o.r||0,...o.o}));if(o.f)o.f();rim(o.rim||'kraft',918)}
 function saku(t,k,d={},o={}){const n=shout.m[TM.id[k]]??0,q=back(pr(t,v_(k)-.12,v_(k)+.12)),B=['navy','kraft','#d8543a','#2f8f86'][n];if(B[0]=='#')fill(B);else bg(B);rays([YE,RE,'#ffe9b0','#fff6dc'][n]);const j=t<e_(k)?Math.sin(t*46)*5:0;at(960+j,mix(1300,[760,800,740,790][n],q),[2.2,2.5,2.1,2.65][n],()=>astro(0,0,1,{m:'wow',aL:2.5,aR:2.5,...d},o.o||{}),[0,-.06,.05,.07][n]+(o.r||0));if(o.f)o.f();rim(['kraft','navy','cream','navy'][n],918)}
@@ -55,7 +55,7 @@ function fune(t,x,y,k,o={}){at(x,y+Math.sin(t*.9)*7*k,k,()=>{for(let i=0;i<5;i++
  // とびら
  paper(()=>c.arc(210,0,128,0,7),'#5b6472',14);c.save();c.beginPath();c.arc(210,0,108,0,7);c.fillStyle='#6b3a22';c.fill();c.clip();glow(210,20,190,.9,'255,190,90');if(o.bear)bearX(196+(o.bdx||0),148,250,o.bo||{});if(o.in)o.in();c.restore();
  // のれん
- for(let i=0;i<4;i++){c.save();c.translate(96+i*57,-128);c.rotate(Math.sin(t*1.6+i)*.05);c.fillStyle='#faf7ee';c.fillRect(-2,-2,61,82);c.fillStyle='#c2371f';c.fillRect(2,0,53,76);big_('やき芋屋'[i],28,40,44,'#fff');c.restore()}
+ for(let i=0;i<4;i++){c.save();c.translate(96+i*57,-156);c.rotate(Math.sin(t*1.6+i)*.05);c.fillStyle='#faf7ee';c.fillRect(-2,-2,61,60);c.fillStyle='#c2371f';c.fillRect(2,0,53,54);big_('やき芋屋'[i],28,29,40,'#fff');c.restore()}
  if(o.sup!==0){spoon(-60,150,.62,1.9);spoon(330,120,.55,-2.4);imo(-330,164,.34,.3,{cut:1});c.save();at(20,176,.7,()=>paper(()=>{c.moveTo(-40,-20);c.lineTo(20,-20);c.lineTo(26,20);c.lineTo(-44,16);c.closePath()},'#ffc93c',9),.2);c.restore()}
  if(o.f)o.f()},o.r||0)}
 function bearX(x,y,w,o={}){const tk=talk('bear')&&!o.mute,b=tk?Math.abs(Math.sin(t2*13))*w*.012:0;at(x,y-b,1,()=>{spr('bear',0,0,w,{id:900});const X=w*.128,Y=-w*.83;if(tk||o.op){c.fillStyle='#5c2420';c.beginPath();c.ellipse(X,Y+w*.12,w*.026,w*.022+b*.5,0,0,7);c.fill()}if(o.f)o.f(w)},o.r??Math.sin(t2*1.7)*.012)}
@@ -66,8 +66,8 @@ function naka(t,f,o={}){c.drawImage(IM.panL,-60,-120,2100,1240);c.fillStyle='rgb
  if(o.ishi!==0){paper(()=>{c.moveTo(o.ix??1020,770);c.lineTo(2100,770);c.lineTo(2100,1200);c.lineTo((o.ix??1020)+30,1200);c.closePath()},'#4a3428',18);for(let i=0;i<26;i++){const X=(o.ix??1020)+60+(i%13)*76+(i>12?34:0),Y=i>12?800:762;c.save();sh(8,4,.4);c.beginPath();c.ellipse(X,Y,48,34,hash(i)*2,0,7);c.fillStyle='#5a5048';c.fill();c.restore();c.save();c.beginPath();c.ellipse(X,Y,46,32,hash(i)*2,0,7);c.clip();c.drawImage(IM[i%2?'rockA':'rockB'],X-120-hash(i)*90,Y-90,330,230);c.fillStyle=`rgba(255,110,40,${.2+.1*Math.sin(t*2.2+i)})`;c.fillRect(X-90,Y-60,240,160);c.restore()}for(let i=0;i<(o.n??0);i++)imo((o.ix??1020)+190+i*210,716,.62,(hash(i)-.5)*.4,{hot:1})}
  if(o.f2)o.f2()}
 // ---- 船までのきょり ----
-const DP=[['a20',10],['e4',10],['e13',2],['e14',0],['e16',6],['e18',26],['e19',30],['g2',30],['g3',32],['g6',36],['g11',400],['h0',2000],['h7',9000],['h11',10000],['h20',10000],['h22',14],['h24',10],['j7',10]];
-const kyo=t=>{let a=DP[0],b=null;for(const q of DP){if(s_(q[0])<=t)a=q;else{b=q;break}}return b?a[1]*Math.pow((b[1]||.4)/(a[1]||.4),pr(t,s_(a[0]),s_(b[0]))):a[1]};
+const DP=[['a20',10],['e4',10],['e6',9],['e6a',9],['e7',6],['e13',2],['e14',0],['e16',6],['e18',26],['e19',30],['g2',30],['g6',30,.55],['g11',400],['h0',2000],['h7',9000],['h11',10000],['h20',10000,2.4],['h22',14],['h24',10],['j7',10]];
+const kyo=t=>{let a=DP[0],b=null;for(const q of DP){if(s_(q[0])+(q[2]||0)<=t)a=q;else{b=q;break}}return b?a[1]*Math.pow((b[1]||.4)/(a[1]||.4),pr(t,s_(a[0])+(a[2]||0),s_(b[0])+(b[2]||0))):a[1]};
 const meter=(t,d=kyo(t))=>at(330+(window.VX||0),112,1,()=>{const s=d>=1000?(d/1000).toFixed(d<3000?1:0)+'km':Math.round(d)+'m';c.save();sh(14,8,.45);c.fillStyle=WH;c.fillRect(-250,-60,530,120);c.restore();c.fillStyle='#c2371f';c.fillRect(-250,-60,226,120);big_('船まで',-137,2,58,'#fff');tx(s,262,4,s.length>3?64:80,INK,{f:DG,al:'right'})},-.02);
 // 船ともしもの、ならび。L: 船が左、R: 船が右
 const A10=[1420,560,.82],F10=[470,560,.80];
