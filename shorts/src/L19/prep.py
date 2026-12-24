@@ -1,7 +1,7 @@
 """第19号の写真を「紙の切り貼り」にする。build/venv/bin/python src/L19/prep.py。写真を探す言葉は want.json"""
 import sys;sys.path.insert(0,'src/long')
 from cutlib import *
-A=Lib('L19')
+A=Lib('L19');A.sel['pail']=['1c82b82a88c432cb']
 A.sel['pail']=['1c82b82a88c432cb'];A.sel['gcan']=['12b5bb7cf22d5b5c'];A.sel['cora']=['7a51c4e69f431f92']
 save(border(rz(A.cut('clam2','アサリのかわりの 貝がら'),420)),'asari')
 save(border(rz(A.cut('fboat8','小さい船'),760)),'fune')

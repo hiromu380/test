@@ -27,6 +27,7 @@
 うどん：nagranee https://www.flickr.com/photos/94148544@N07/16271066169
 谷：Jason Cartwright https://www.flickr.com/photos/jasoncartwright/4726039561
 サンゴ：abnederveld https://www.flickr.com/photos/abnederveld/16389449879
+バケツ：downing.amanda https://www.flickr.com/photos/tinkerroll21/2684633384
 マンボウ：Sandip Bhattacharya https://www.flickr.com/photos/sandipb/14324812415
 へや：Salvation Army USA West https://www.flickr.com/photos/tsausawest/8655866982
 サメ：*Yaco* https://www.flickr.com/photos/yacoco/4885153608
@@ -80,6 +81,7 @@ https://creativecommons.org/licenses/by/2.0/
 うどん：nagranee https://www.flickr.com/photos/94148544@N07/16271066169
 谷：Jason Cartwright https://www.flickr.com/photos/jasoncartwright/4726039561
 サンゴ：abnederveld https://www.flickr.com/photos/abnederveld/16389449879
+バケツ：downing.amanda https://www.flickr.com/photos/tinkerroll21/2684633384
 マンボウ：Sandip Bhattacharya https://www.flickr.com/photos/sandipb/14324812415
 へや：Salvation Army USA West https://www.flickr.com/photos/tsausawest/8655866982
 サメ：*Yaco* https://www.flickr.com/photos/yacoco/4885153608
@@ -132,6 +134,7 @@ https://creativecommons.org/licenses/by/2.0/
 うどん：nagranee https://www.flickr.com/photos/94148544@N07/16271066169
 谷：Jason Cartwright https://www.flickr.com/photos/jasoncartwright/4726039561
 サンゴ：abnederveld https://www.flickr.com/photos/abnederveld/16389449879
+バケツ：downing.amanda https://www.flickr.com/photos/tinkerroll21/2684633384
 マンボウ：Sandip Bhattacharya https://www.flickr.com/photos/sandipb/14324812415
 へや：Salvation Army USA West https://www.flickr.com/photos/tsausawest/8655866982
 サメ：*Yaco* https://www.flickr.com/photos/yacoco/4885153608
