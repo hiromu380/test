@@ -13,7 +13,7 @@
 あなたの苦情も、コメント欄の窓口で受付中です。
 
 ▼目次
-0:00 か いらない
+0:00 蚊 いらない
 0:12 ひるね
 0:33 蚊の いない国
 0:52 南極
@@ -29,12 +29,12 @@
 4:19 ぜんぶ あつめる
 4:36 1年後
 4:47 小さい 花
-5:09 くさい
-5:25 つもる
-5:40 えらぶ
-6:13 かえします
-6:35 ひるね、もう1回
-7:02 おまけ
+5:10 くさい
+5:26 つもる
+5:41 えらぶ
+6:15 かえします
+6:37 ひるね、もう1回
+7:04 おまけ
 
 ▼登場人物
 もしも：苦情を言う人（VOICEVOX:四国めたん）
@@ -60,7 +60,7 @@
 ・扇風機：風で、人のにおいや息がうすまり、蚊も飛びにくくなります。完全にふせげるわけではありません。蚊が多い所では、虫よけや、かやも使ってください
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-Forest Service Northern Region、Chris Robertshaw、Robin McConnell、tsduff、amanderson2、USFWS - Pacific Region、Morten Liebach、RikkisRefuge Other、Shari's Berries、alpha6006、peachberry98、Morgan Kern、Tristan Ferne、Peter Stevens、U.S. Department of Agriculture、JustyCinMD、hobvias sudoneighm、Salvation Army USA West、David~O、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Filter Forge、Thomas Shahan、Brian J. Geiger、Iñaki de Bilbao、Umair（元ページは、固定コメントにあります）
+Forest Service Northern Region、Chris Robertshaw、Robin McConnell、tsduff、amanderson2、USFWS - Pacific Region、Morten Liebach、RikkisRefuge Other、alpha6006、peachberry98、Morgan Kern、Peter Stevens、U.S. Department of Agriculture、JustyCinMD、hobvias sudoneighm、Salvation Army USA West、David~O、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Filter Forge、Thomas Shahan、Brian J. Geiger、Iñaki de Bilbao、Umair（元ページは、固定コメントにあります）
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -79,11 +79,9 @@ https://creativecommons.org/licenses/by/2.0/
 とんでいるツバメ：USFWS - Pacific Region https://www.flickr.com/photos/usfwspacific/5697247509
 トンボ：Morten Liebach https://www.flickr.com/photos/morten_liebach/110780058
 牛と うんちの山：RikkisRefuge Other https://www.flickr.com/photos/rikkisrefugeother/16598088979
-チョコの箱：Shari's Berries https://www.flickr.com/photos/sharisberries/16938691035
 森の池：alpha6006 https://www.flickr.com/photos/alpha6studios/5740804257
 ひまわり：peachberry98 https://www.flickr.com/photos/24334583@N06/2328808401
 いけがき：Morgan Kern https://www.flickr.com/photos/morgan_kern/19502448796
-落ち葉：Tristan Ferne https://www.flickr.com/photos/tristanf/5001003303
 カ：Peter Stevens https://www.flickr.com/photos/nordique/12917268694
 牛：U.S. Department of Agriculture https://www.flickr.com/photos/usdagov/16802162424
 いちご：JustyCinMD https://www.flickr.com/photos/justycinmd/5748051403

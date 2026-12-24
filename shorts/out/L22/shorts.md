@@ -25,11 +25,9 @@
 とんでいるツバメ：USFWS - Pacific Region https://www.flickr.com/photos/usfwspacific/5697247509
 トンボ：Morten Liebach https://www.flickr.com/photos/morten_liebach/110780058
 牛と うんちの山：RikkisRefuge Other https://www.flickr.com/photos/rikkisrefugeother/16598088979
-チョコの箱：Shari's Berries https://www.flickr.com/photos/sharisberries/16938691035
 森の池：alpha6006 https://www.flickr.com/photos/alpha6studios/5740804257
 ひまわり：peachberry98 https://www.flickr.com/photos/24334583@N06/2328808401
 いけがき：Morgan Kern https://www.flickr.com/photos/morgan_kern/19502448796
-落ち葉：Tristan Ferne https://www.flickr.com/photos/tristanf/5001003303
 カ：Peter Stevens https://www.flickr.com/photos/nordique/12917268694
 牛：U.S. Department of Agriculture https://www.flickr.com/photos/usdagov/16802162424
 いちご：JustyCinMD https://www.flickr.com/photos/justycinmd/5748051403
