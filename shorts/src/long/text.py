@@ -2,7 +2,9 @@
 import importlib.util,json,re,subprocess,sys
 EP=sys.argv[1];N=int(EP[1:]);load=lambda f:(lambda sp:(lambda m:(sp.loader.exec_module(m),m)[1])(importlib.util.module_from_spec(sp)))(importlib.util.spec_from_file_location('x',f))
 P=load(f'src/{EP}/post.py');Z=load(f'src/{EP}/script.py');t=json.load(open(f'build/{EP}/timing.json'))
-cr=subprocess.run([sys.executable,'src/long/credits.py',EP],capture_output=True,text=True).stdout.strip()
+_r=subprocess.run([sys.executable,'src/long/credits.py',EP],capture_output=True,text=True)
+if _r.returncode:sys.exit(_r.stderr)
+cr=_r.stdout.strip()
 tm=lambda k:(lambda x:f'{int(x//60)}:{int(x%60):02d}')(t['S'][t['id'][k]])
 CAST='もしも：苦情を言う人（VOICEVOX:四国めたん）\n黒井：相談室の係（VOICEVOX:青山龍星）\nサテ：現場の係（VOICEVOX:白上虎太郎）\n'+P.TOWN+'（VOICEVOX:玄野武宏）'
 TAIL='、もしも,もしもシリーズ,アニメ 解説,VOICEVOX,青山龍星,四国めたん,物理法則お客様相談室'[1:]

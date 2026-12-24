@@ -19,7 +19,25 @@
 ・手数料：ある大きな銀行の窓口の例で計算（2026年に調べたもの）。銀行やあずけ方で変わります
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-
+ゾウ：Simon Yeo https://www.flickr.com/photos/smjb/5392396404
+アライグマ：Jon Rawlinson https://www.flickr.com/photos/london/2093013416
+春の花：nnice https://www.flickr.com/photos/shao/4473400008
+すわるネコ：Adam D. https://www.flickr.com/photos/adam10414/4984629727
+ダンプ：blastpaintrestore https://www.flickr.com/photos/blastpaintrestore/14229840535
+富士山：Robert Young https://www.flickr.com/photos/robertpaulyoung/188026792
+雪の原：David~O https://www.flickr.com/photos/8106459@N07/4139580378
+ペンギン：mozzercork https://www.flickr.com/photos/mozzercork/126255671
+上から見た町：Paulo Marcos https://www.flickr.com/photos/nacangaia/4983149143
+相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
+床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
+草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
+木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
+シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
+里の山：Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
+天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
+星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
+昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
+家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -45,7 +63,25 @@ https://creativecommons.org/licenses/by/2.0/
 ・陸も海も同じ深さとしています
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-
+ゾウ：Simon Yeo https://www.flickr.com/photos/smjb/5392396404
+アライグマ：Jon Rawlinson https://www.flickr.com/photos/london/2093013416
+春の花：nnice https://www.flickr.com/photos/shao/4473400008
+すわるネコ：Adam D. https://www.flickr.com/photos/adam10414/4984629727
+ダンプ：blastpaintrestore https://www.flickr.com/photos/blastpaintrestore/14229840535
+富士山：Robert Young https://www.flickr.com/photos/robertpaulyoung/188026792
+雪の原：David~O https://www.flickr.com/photos/8106459@N07/4139580378
+ペンギン：mozzercork https://www.flickr.com/photos/mozzercork/126255671
+上から見た町：Paulo Marcos https://www.flickr.com/photos/nacangaia/4983149143
+相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
+床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
+草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
+木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
+シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
+里の山：Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
+天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
+星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
+昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
+家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -71,7 +107,25 @@ https://creativecommons.org/licenses/by/2.0/
 ・ブラックホールになるさかい目は、まだくわしく分かっていません
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-
+ゾウ：Simon Yeo https://www.flickr.com/photos/smjb/5392396404
+アライグマ：Jon Rawlinson https://www.flickr.com/photos/london/2093013416
+春の花：nnice https://www.flickr.com/photos/shao/4473400008
+すわるネコ：Adam D. https://www.flickr.com/photos/adam10414/4984629727
+ダンプ：blastpaintrestore https://www.flickr.com/photos/blastpaintrestore/14229840535
+富士山：Robert Young https://www.flickr.com/photos/robertpaulyoung/188026792
+雪の原：David~O https://www.flickr.com/photos/8106459@N07/4139580378
+ペンギン：mozzercork https://www.flickr.com/photos/mozzercork/126255671
+上から見た町：Paulo Marcos https://www.flickr.com/photos/nacangaia/4983149143
+相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
+床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
+草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
+木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
+シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
+里の山：Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
+天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
+星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
+昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
+家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
