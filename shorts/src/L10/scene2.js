@@ -1,5 +1,5 @@
 // 第10号「風船を取りもどしたい」の舞台と小道具
-window.MATX='leafG parkB town1 town2 field2 cumI balP roomK gull nekoB inuS inuF hen bear skyd starN hillD house lawn wood tail earthN'.split(' ');
+window.MATX='leafG parkB town1 town2 field2 cumI balP roomK gullW nekoB inuS inuF hen bear skyd starN hillD house lawn wood tail earthN'.split(' ');
 const EPNO='第10号',SK={d5:'d5b',e12:'e12b',g13:'g13b'};
 const SHM='a6 a8 a10 a13 b3 b5 b7 b12a b10 b17 c10 c13 d10 d12 e1 e10 f12 f16 g1 h0 h4 h8 j5 k6';
 const kuro=(t,x=1560,y=300,k=.5)=>{const i=S.findIndex((s,n)=>t>=s&&t<E[n]);if(i>=0&&LN[i][0]=='clerk'&&t>=TM['v'+i]-.12)clerkS(x,y-(1-back(pr(t,TM['v'+i]-.12,TM['v'+i]+.12)))*520,k)};
@@ -97,3 +97,7 @@ const brok=(t,x,y,k,wave)=>{at(x,y,k,()=>{c.save();c.globalCompositeOperation='s
 // 部屋（夜）
 const heya=(t,f,q=.62)=>{c.drawImage(IM.roomK,-140,-50,2200,1180);night(q);glow(560,420,620,.55,'255,205,130');if(f)f()};
 const maru=(t,a,x,y,rx,ry)=>pen(oval(x,y,rx,ry),14,RE,cl((t-a)/.45),770);
+
+/* 飛んでいるカモメ：足は出さず、羽ばたく羽を紙で足す（x,yは おなかの下） */
+function gullF(t,x,y,w){const h=w*.842,f=Math.sin(Math.floor(t*12)/12*13),wing=(k,col,s)=>{c.save();c.translate(x+.05*w,y-.36*h);c.rotate(k);c.scale(s,s);paper(()=>{c.moveTo(-.17*w,0);c.quadraticCurveTo(-.10*w,-.42*w,.20*w,-.72*w);c.quadraticCurveTo(.24*w,-.30*w,.17*w,.02*w);c.closePath()},col,9);c.beginPath();c.moveTo(.055*w,-.585*w);c.lineTo(.20*w,-.72*w);c.quadraticCurveTo(.225*w,-.56*w,.222*w,-.47*w);c.closePath();c.fillStyle='#4a4f58';c.fill();c.restore()};
+ wing(.55+f*.55,'#b9bec6',.86);c.save();c.beginPath();c.rect(x-w,y-h*2,w*2,h*2);c.clip();spr('gullW',x,y+.345*h,w,{id:829,fl:1});c.restore();wing(.15+f*.75,'#d9dde2',1)}

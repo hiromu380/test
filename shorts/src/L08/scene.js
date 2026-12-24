@@ -125,7 +125,7 @@ const KEY={
  e18(t){const u=t-s_('e18');wide(t,ALL,{m:'wow',aL:.3,aR:.3},{k:.94,lit:u<.5&&(u*12|0)%2==0?1:0});dark(.35*pr(u,.4,.9),'4,6,24')},
  e19(t){near(t,ALL,{m:'wow',aL:.3,aR:.3},{k:.94,lit:0});dark(.32,'4,6,24')},
  e20(t){naka(t,ALL,{m:'ok',aL:.3,aR:.3},{lit:0})},
- e21(t){const b=t>TM.e21b-.1;bg('cream');const u=b?back(pr(t,TM.e21b,TM.e21b+.3)):0;[['doll',330],['capS',690],['inuF',1010],['pengK',1290],['bear',1580]].forEach(([n,x],i)=>{fade(.55*cl(u),()=>{for(const q of[230,180,130]){c.fillStyle='rgba(255,140,60,.4)';c.beginPath();c.arc(x,570,q*(1+.04*Math.sin(t*6+i)),0,7);c.fill()}});if(n=='doll')doll(x,760,1.05,{m:'ok'});else spr(n,x,760,{capS:360,inuF:230,pengK:170,bear:370}[n],{id:850+i,fl:i==1?1:0});const k=back(pr(t,v_('e21')+.9+i*.12,v_('e21')+1.15+i*.12));at(x,n=='doll'?150:230,k*(n=='doll'?.8:1),()=>{glow(0,0,190,.7,'255,220,120');spr('bulb',0,0,150,{ay:.5,id:860+i})})});kuro(t,1800,170,.29)},
+ e21(t){const b=t>TM.e21b-.1;bg('cream');const u=b?back(pr(t,TM.e21b,TM.e21b+.3)):0;[['doll',330],['capS',690],['inuS',1010],['pengK',1290],['bear',1580]].forEach(([n,x],i)=>{fade(.55*cl(u),()=>{for(const q of[230,180,130]){c.fillStyle='rgba(255,140,60,.4)';c.beginPath();c.arc(x,570,q*(1+.04*Math.sin(t*6+i)),0,7);c.fill()}});if(n=='doll')doll(x,760,1.05,{m:'ok'});else spr(n,x,760,{capS:360,inuS:190,pengK:170,bear:370}[n],{id:850+i,fl:i==1?1:0});const k=back(pr(t,v_('e21')+.9+i*.12,v_('e21')+1.15+i*.12));at(x,n=='doll'?150:230,k*(n=='doll'?.8:1),()=>{glow(0,0,190,.7,'255,220,120');spr('bulb',0,0,150,{ay:.5,id:860+i})})});kuro(t,1800,170,.29)},
  e22(t){const u=eio(pr(t,v_('e22')+.9,v_('e22')+1.6));naka(t,ALL,{m:'ok',aL:1.3,aR:1.3},{lit:0,sq:90*u})},
  // ---- 6. 空気の雨 ----
  f0(t){const u=len('f0');go(t,ALL,{m:t>s_('f0')+3?'wow':'flat',aL:.3,aR:.3},{k:.94,lit:0,cy:mix(380,540,eio(u)),z0:1.2,z1:1,u:eio(u)})},
@@ -139,13 +139,13 @@ const KEY={
  f8(t){wide(t,ALL,{m:'wow',aL:.3,aR:.3},{k:.94,lit:0,f2:()=>{const u=back(pr(t,v_('f8')+.1,v_('f8')+.4));c.save();c.globalAlpha=.9*cl(u);c.strokeStyle='#ffe58a';c.lineWidth=12;c.setLineDash([36,24]);c.beginPath();c.ellipse(960,960,860*u,330*u,0,Math.PI,P2);c.stroke();c.restore()}});kuro(t,1640,310,.42)},
  f9(t){shout(t,{aL:2.9,aR:2.9,m:'wow'})},
  f10(t){const u=pr(t,s_('f10')+.1,s_('f10')+.7);naka(t,ALL,{m:'wow',aL:.6,aR:.6},{lit:0,sq:90});if(u<1)for(let i=0;i<5;i++)puff(300+i*330,mix(200,-300,u),130*(1-u*.4),i+40)},
- f11(t){cam(1130,790,1.4,()=>naka(t,ALL,{m:'flat',aL:.2,aR:.2},{lit:0,sq:120}))},
+ f11(t){cam(1130,664,1.25,()=>naka(t,ALL,{m:'flat',aL:.2,aR:.2},{lit:0,sq:120}))},
  f12(t){const u=back(pr(t,s_('f12')+.1,s_('f12')+.5));wide(t,ALL,{m:'ok',aL:2.2,aR:2.2},{k:.94,lit:0});at(960,mix(-300,0,u),1,()=>{fieldS(0,250,.72);for(const e of[-1,1])bonbe(e*300,430,.8,e*.12)})},
  f13(t){const u=len('f13');go(t,ALL,{m:'flat',aL:.3,aR:.3},{k:.94,lit:0,z0:1.25,z1:1.02,u})},
  f14(t){near(t,ALL,{m:'ok',aL:.3,aR:.3},{k:.94,lit:0})},
  f15(t){const u=t-s_('f15'),y=u%1.25<.85;fill('#0c1b46');c.save();c.globalAlpha=.6;c.drawImage(IM.starN,0,0,W,H);c.restore();doll(960,1220,2.35*(1+(y?.03*Math.sin(t*34):0)),{aL:y?2.7:2.2,aR:y?2.7:2.2,front:1,m:y?'wow':'worry'})},
  f16(t){fill('#0c1b46');c.save();c.globalAlpha=.6;c.drawImage(IM.starN,0,0,W,H);c.restore();clerkS(960,520,1.2)},
- f17(t){const b=t>TM.f17b-.1,q=b?pr(t,TM.f17b,TM.f17b+.5):0;bg('cream');const u=t*1.6;for(let i=0;i<40;i++){const x=560+(i%10)*88,y=300+Math.floor(i/10)*100;fade(1-q,()=>{c.fillStyle='#5aa0dc';c.beginPath();c.arc(x+Math.sin(u*3-(i%10)*.9)*26,y,17,0,7);c.fill()})}doll(360,900,1.5,{m:'wow',aL:.3,aR:.3});spr('inuF',1600,860,380,{id:821});if(b){for(const e of[0,1])line([[830+e*220,330],[1050-e*220,550]],26,RE)}kuro(t,960,820,.36)},
+ f17(t){const b=t>TM.f17b-.1,q=b?pr(t,TM.f17b,TM.f17b+.5):0;bg('cream');const u=t*1.6;for(let i=0;i<40;i++){const x=560+(i%10)*88,y=300+Math.floor(i/10)*100;fade(1-q,()=>{c.fillStyle='#5aa0dc';c.beginPath();c.arc(x+Math.sin(u*3-(i%10)*.9)*26,y,17,0,7);c.fill()})}doll(360,900,1.5,{m:'wow',aL:.3,aR:.3});spr('inuS',1600,900,330,{id:821});if(b){for(const e of[0,1])line([[830+e*220,330],[1050-e*220,550]],26,RE)}kuro(t,960,820,.36)},
  // ---- 7. 空気の雪 ----
  g0(t){const u=len('g0');go(t,ALL,{m:'flat',aL:.3,aR:.3},{k:.94,lit:0,cy:mix(300,540,eio(u)),z0:1.3,z1:1,u:eio(u)})},
  g1(t){near(t,ALL,{m:'ok',aL:.3,aR:.3},{k:.94,lit:0,z1:1.55,u:len('g1')})},
@@ -181,7 +181,7 @@ const KEY={
  h16(t){const u=eio(pr(t,v_('h16')+.1,v_('h16')+1.5));memori(t,u);clerkS(1330,520,.9)},
  h17(t){memori(t,1);doll(1330,1040,1.6,{m:'angry',aL:2.2,aR:.4});},
  h18(t){go(t,[...ALL,'kuroi'],{m:'flat',aL:.3,aR:.3},{k:.94,lit:0,ko:{dx:-60},z0:1.0,z1:.88,u:len('h18')})},
- h19(t){near(t,[...ALL,'kuroi'],{m:'ok',aL:.3,aR:.3},{k:.94,lit:0,ko:{dx:-60},cx:900,cy:620});const u=back(pr(t,v_('h19')+.5,v_('h19')+.8));at(1490,215,u*.86,()=>{for(const[x,y,r]of[[-330,190,16],[-270,140,26]])disc(x,y,r,'#fff',6);paper(()=>c.ellipse(0,0,300,190,0,0,7),'#a9c4da',14);c.save();c.beginPath();c.ellipse(0,0,300,190,0,0,7);c.clip();c.drawImage(IM.yuki,-320,60,700,320);yukiD(0,150,.95);for(let i=0;i<22;i++){c.fillStyle='#fff';c.beginPath();c.arc((hash(i)-.5)*580,((hash(i+4)*400+t*60)%400)-200,7+hash(i)*5,0,7);c.fill()}c.restore()})},
+ h19(t){near(t,[...ALL,'kuroi'],{m:'ok',aL:.3,aR:.3},{k:.94,lit:0,ko:{dx:-60},cx:900,cy:500,z0:1.2});const u=back(pr(t,v_('h19')+.5,v_('h19')+.8));at(745,160,u*.72,()=>{for(const[x,y,r]of[[170,195,22],[208,245,13]])disc(x,y,r,'#fff',6);paper(()=>c.ellipse(0,0,300,190,0,0,7),'#a9c4da',14);c.save();c.beginPath();c.ellipse(0,0,300,190,0,0,7);c.clip();c.drawImage(IM.yuki,-320,60,700,320);yukiD(0,150,.95);for(let i=0;i<22;i++){c.fillStyle='#fff';c.beginPath();c.arc((hash(i)-.5)*580,((hash(i+4)*400+t*60)%400)-200,7+hash(i)*5,0,7);c.fill()}c.restore()})},
  h20(t){shout(t,{aL:2.8,aR:2.8})},
  // ---- 9. もどる ----
  j0(t){const u=t-s_('j0');if(u<1.5)mawasu(t,s_('j0')+.1,s_('j0')+1.4,-273,ondo(s_('j0')+1.5),{bg:'navy'});else{const T=ondo(t);go(t,[...ALL,'kuroi'],{m:u>4?'wow':'flat',aL:.3,aR:.3},{k:.94,ko:{dx:-60},lit:u>4.6?1:0,z0:1.1,z1:1,u:pr(u,1.5,6),f2:()=>{const a=cl((T+225)/20)*cl((-60-T)/60);if(a>0)fade(a,()=>{for(let i=0;i<22;i++){const q=(t*.75+hash(i))%1;puff(hash(i+7)*2000-40,mix(960,60,q),40+130*q,i+100)}})}})}},
