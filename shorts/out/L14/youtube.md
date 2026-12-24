@@ -58,6 +58,15 @@
 チーター：Jim Bowen https://www.flickr.com/photos/jamiedfw/3799619174
 ダンプ：blastpaintrestore https://www.flickr.com/photos/blastpaintrestore/14229840535
 さくら：tenaciousme https://www.flickr.com/photos/tenaciousme/437395026
+街のビル：Janine https://www.flickr.com/photos/geishabot/2297114345
+新幹線：Brian Wanamaker https://www.flickr.com/photos/chronovore/6484988757
+雪の原：David~O https://www.flickr.com/photos/8106459@N07/4139580378
+砂利：J. Ott https://www.flickr.com/photos/thousandshipz/3088247128
+ボール：Nuraishah Bazilah Affandi https://www.flickr.com/photos/gulaley/6598021231
+落ち葉：Michael Gil https://www.flickr.com/photos/msvg/5042118076
+落ち葉：Kullez https://www.flickr.com/photos/kullez/4002621042
+公園：Pat (Cletch) Williams https://www.flickr.com/photos/cletch/3530763547
+真上から見た町：daveynin https://www.flickr.com/photos/daveynin/526518660
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596

@@ -27,6 +27,11 @@
 雲の中：Anders Sandberg https://www.flickr.com/photos/arenamontanus/2675714838
 たくさんの風船：Ishrona https://www.flickr.com/photos/ishmaelo/225833750
 子ども部屋：Heather Cowper https://www.flickr.com/photos/heatheronhertravels/2276798529
+街のビル：Janine https://www.flickr.com/photos/geishabot/2297114345
+カモメ：jans canon https://www.flickr.com/photos/43158397@N02/4133597665
+ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
+犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
+犬の顔：Ian Hong https://www.flickr.com/photos/99133032@N06/16038193569
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
 シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
@@ -59,6 +64,7 @@ https://creativecommons.org/licenses/by/2.0/
 ▼計算の条件
 ・1辺が約1kmの雲で、約500トンと言われます
 ・雲のつぶは、1秒に約1cm落ちます
+・風船で飛ぶのは、とても危険です。ぜったいにまねしないでください
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
 木の葉：eGuide Travel https://www.flickr.com/photos/eguidetravel/4684442027
@@ -69,6 +75,11 @@ https://creativecommons.org/licenses/by/2.0/
 雲の中：Anders Sandberg https://www.flickr.com/photos/arenamontanus/2675714838
 たくさんの風船：Ishrona https://www.flickr.com/photos/ishmaelo/225833750
 子ども部屋：Heather Cowper https://www.flickr.com/photos/heatheronhertravels/2276798529
+街のビル：Janine https://www.flickr.com/photos/geishabot/2297114345
+カモメ：jans canon https://www.flickr.com/photos/43158397@N02/4133597665
+ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
+犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
+犬の顔：Ian Hong https://www.flickr.com/photos/99133032@N06/16038193569
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
 シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
@@ -101,6 +112,7 @@ https://creativecommons.org/licenses/by/2.0/
 ▼計算の条件
 ・高さ30kmの空気は、地上の約100分の1です
 ・宇宙は高さ100kmから、とする決め方で計算しています
+・風船で飛ぶのは、とても危険です。ぜったいにまねしないでください
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
 木の葉：eGuide Travel https://www.flickr.com/photos/eguidetravel/4684442027
@@ -111,6 +123,11 @@ https://creativecommons.org/licenses/by/2.0/
 雲の中：Anders Sandberg https://www.flickr.com/photos/arenamontanus/2675714838
 たくさんの風船：Ishrona https://www.flickr.com/photos/ishmaelo/225833750
 子ども部屋：Heather Cowper https://www.flickr.com/photos/heatheronhertravels/2276798529
+街のビル：Janine https://www.flickr.com/photos/geishabot/2297114345
+カモメ：jans canon https://www.flickr.com/photos/43158397@N02/4133597665
+ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
+犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
+犬の顔：Ian Hong https://www.flickr.com/photos/99133032@N06/16038193569
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
 シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469

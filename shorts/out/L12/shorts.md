@@ -27,6 +27,8 @@
 テント：Jelle Vandebeeck https://www.flickr.com/photos/jellevandebeeck/697126180
 広い地面：turbulentflow https://www.flickr.com/photos/turbulentflow/12184470586
 球場：jmartcmu https://www.flickr.com/photos/47342665@N04/4574890635
+朝の空：Seniju https://www.flickr.com/photos/seniju/16526333564
+富士山：Robert Young https://www.flickr.com/photos/robertpaulyoung/188026792
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 出口のある部屋：tomohisa suna https://www.flickr.com/photos/sunatomohisa/14823979887
 木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
@@ -65,6 +67,8 @@ https://creativecommons.org/licenses/by/2.0/
 テント：Jelle Vandebeeck https://www.flickr.com/photos/jellevandebeeck/697126180
 広い地面：turbulentflow https://www.flickr.com/photos/turbulentflow/12184470586
 球場：jmartcmu https://www.flickr.com/photos/47342665@N04/4574890635
+朝の空：Seniju https://www.flickr.com/photos/seniju/16526333564
+富士山：Robert Young https://www.flickr.com/photos/robertpaulyoung/188026792
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 出口のある部屋：tomohisa suna https://www.flickr.com/photos/sunatomohisa/14823979887
 木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
@@ -103,6 +107,8 @@ https://creativecommons.org/licenses/by/2.0/
 テント：Jelle Vandebeeck https://www.flickr.com/photos/jellevandebeeck/697126180
 広い地面：turbulentflow https://www.flickr.com/photos/turbulentflow/12184470586
 球場：jmartcmu https://www.flickr.com/photos/47342665@N04/4574890635
+朝の空：Seniju https://www.flickr.com/photos/seniju/16526333564
+富士山：Robert Young https://www.flickr.com/photos/robertpaulyoung/188026792
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 出口のある部屋：tomohisa suna https://www.flickr.com/photos/sunatomohisa/14823979887
 木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/

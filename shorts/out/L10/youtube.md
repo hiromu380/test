@@ -49,7 +49,7 @@
 ・空気の濃さ：高さ約5500mで地上の約半分、30kmで約100分の1
 ・気温：高さ約5500mで約−20度（平均的な空の場合）
 ・ふつうの風船は約10kmで割れると言われます。実際の高さは、ガスの量やゴムで変わります
-・天気の気球：地上では直径約1.5m、上空では約6mまでふくらみます。約30kmまで空を調べます
+・天気の気球：地上では直径約1.5m、上空では約6mまでふくらみます。約30kmまで空を調べます。1つで人を持ち上げるのは、お話の設定です
 ・宇宙：高さ100kmから上とする決め方で計算
 ・高い空には、息ができるだけの空気がありません。のぼれるのは、お話の設定です
 ・風船で飛ぶこと、ヘリウムを吸うことは、とても危険です。ぜったいにまねしないでください
@@ -63,6 +63,11 @@
 雲の中：Anders Sandberg https://www.flickr.com/photos/arenamontanus/2675714838
 たくさんの風船：Ishrona https://www.flickr.com/photos/ishmaelo/225833750
 子ども部屋：Heather Cowper https://www.flickr.com/photos/heatheronhertravels/2276798529
+街のビル：Janine https://www.flickr.com/photos/geishabot/2297114345
+カモメ：jans canon https://www.flickr.com/photos/43158397@N02/4133597665
+ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
+犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
+犬の顔：Ian Hong https://www.flickr.com/photos/99133032@N06/16038193569
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
 シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469

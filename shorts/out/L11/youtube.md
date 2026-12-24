@@ -61,6 +61,10 @@
 天の川のある夜空：Sergio.Poppi https://www.flickr.com/photos/orsobruco/2818595218
 船の かべの金属：DaveBleasdale https://www.flickr.com/photos/sidelong/16432778786
 船の計器：Public.Resource.Org https://www.flickr.com/photos/publicresourceorg/493980952
+赤い砂漠：Parker Knight https://www.flickr.com/photos/rocketboom/2816811574
+岩のかべ：Justin Clements https://www.flickr.com/photos/giustino/176928302
+岩のかべ：Mike Bean https://www.flickr.com/photos/38226774@N00/9440190161
+ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 https://creativecommons.org/licenses/by/2.0/

@@ -62,6 +62,12 @@
 さばく：Kevin Gessner https://www.flickr.com/photos/kevingessner/13593071304
 流しそうめんの竹：David Lisbona https://www.flickr.com/photos/dlisbona/147522603
 ダンボール箱：Maurina Rara https://www.flickr.com/photos/maurina/1231026888
+街のビル：Janine https://www.flickr.com/photos/geishabot/2297114345
+カモメ：jans canon https://www.flickr.com/photos/43158397@N02/4133597665
+新幹線：Manish Prabhune https://www.flickr.com/photos/suzumenonamida/15778986634
+ラクダ：Pablo Nicolás Taibi Cicare https://www.flickr.com/photos/cirque-du-pablo/2254528745
+富士山：Robert Young https://www.flickr.com/photos/robertpaulyoung/188026792
+雲：Todd Vanyo https://www.flickr.com/photos/tvanyo/16883959683
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 出口のある部屋：tomohisa suna https://www.flickr.com/photos/sunatomohisa/14823979887
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
