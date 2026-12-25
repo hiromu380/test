@@ -13,7 +13,7 @@ const ck=(t,b='cream',f,x=960,y=490,k=1.1)=>{bg(b);if(f)f();clerkS(x,y,k)};
 const moku=(x,y,s,col,a=1)=>fade(a,()=>{c.save();c.fillStyle=col;c.beginPath();for(const[A,b,q]of[[-.7,.1,.55],[0,-.25,.7],[.7,.05,.55],[0,.3,.6]]){c.moveTo(x+A*s+q*s,y+b*s);c.arc(x+A*s,y+b*s,q*s,0,7)}c.fill();c.restore()});
 const ude=(x,y,k,e,X,Y,b=.3)=>{const S=[x+e*58*k,y-249*k],D=Math.hypot(X-S[0],Y-S[1]),P=[S,[(S[0]+X)/2+e*D*b,(S[1]+Y)/2+D*b*.6],[X,Y]];line(P,(32+11)*k,'#faf7ee');line(P,32*k,'#e9930f');c.fillStyle='#c9a13a';c.beginPath();c.arc(...S,8*k,0,7);c.fill();hand(X,Y,20*k)};
 const star2=(x,y)=>{c.fillStyle='rgba(255,255,255,.5)';c.beginPath();for(let i=0;i<10;i++){const r=i%2?6:14;c.lineTo(x+Math.cos(i*P2/10-1.57)*r,y+Math.sin(i*P2/10-1.57)*r)}c.fill()};
-const zzz=(x,y,u,n=3)=>{for(let i=0;i<n;i++){const f=(u*.32+i/n)%1;fade(Math.sin(f*Math.PI),()=>tx('Z',x+f*90+i*8,y-f*150,mix(40,78,f),'#fff',{f:DG}))}};
+const zzz=(x,y,u,n=3)=>{for(let i=0;i<n;i++){const f=(u*.32+i/n)%1;fade(Math.sin(f*Math.PI),()=>tx('Z',x+f*90+i*8,y-f*150,mix(46,88,f),'#fff',{}))}};
 const still=f=>{const q=t2;t2=0;f();t2=q};
 const maru=(x,y,w,h,q,col=RE)=>{if(q>0){c.strokeStyle=col;c.lineWidth=16;c.lineCap='round';c.beginPath();c.ellipse(x,y,w,h,-.05,-1.4,-1.4+q*6.4);c.stroke()}};
 const syas=(x,y,w,r,f,k=1)=>at(x,y,k,()=>{const h=w*.74;c.save();sh(24,14,.45);c.fillStyle='#fdfaf0';c.fillRect(-w/2-24,-h/2-24,w+48,h+92);c.restore();c.save();c.beginPath();c.rect(-w/2,-h/2,w,h);c.clip();f(w,h);c.restore()},r);
