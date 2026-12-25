@@ -212,7 +212,7 @@ const HF=0,dyn=()=>0;
 const handL=(x,y,k,a)=>{const[h,v]=handR(x,y,k,a);return[2*x-h,v]};
 const hint=()=>0;
 function up2(t,k,d){uchu(t);cam(960,540,1+.03*len(k),()=>fig(960,1270,2.2,{m:'flat',...d}));rim('soilD',935)}
-function hitobito(t,f,d){saka(t,{deg:14,sc:-6200,y:790},g=>{ieS(g,[[1640,330,2]]);for(const[n,x,w,i]of[['bear',1130,300,1],['pengK',1400,170,2]]){spr(n,x,g(x)+10,w,{id:i+80})}for(const x of[1130,1400,640]){c.save();c.setLineDash([24,16]);line([[x,g(x)-(x==1130?330:x==1400?300:560)],[x,g(x)]],7,'rgba(255,255,255,.9)');c.restore()}fig(640,g(640)+8,1.05,{aL:.3,aR:1.7,...d});if(f)f(g)})}
+function hitobito(t,f,d){saka(t,{deg:14,sc:-6200,y:790},g=>{ieS(g,[[1640,330,2]]);for(const[n,x,w,i]of[['bear',1130,300,1],['pengK',1400,170,2]]){spr(n,x,g(x)+10,w,{id:i+80})}if(t>s_('b5b'))for(const x of[1130,1400,640]){c.save();c.setLineDash([24,16]);line([[x,g(x)-(x==1130?330:x==1400?300:560)],[x,g(x)]],7,'rgba(255,255,255,.9)');c.restore()}fig(640,g(640)+8,1.05,{aL:.3,aR:1.7,...d});if(f)f(g)})}
 function kiriH(t,q,k){bg('cream');clerkS(360,400,.75);const a=300;kiri(1210,620,a,{air:0,umi:0,f:()=>{const X=q*a*.92,L=Math.hypot(X,a),ux=-X/L,uy=a/L;at(X,-a-(q<.27?20*(1-q*3.7):0),.34,()=>doll(0,0,1,{m:q>.5?'worry':'ok',aL:.5,aR:.5}),-Math.atan2(ux,uy));arrow([X+ux*30,-a+uy*30],[X+ux*250,-a+uy*250],24,'#fff6d8',1,250);line([[X-70,-a],[X+70,-a]],8,RE)}})}
 const fune=(t,h)=>spr('boatR',620+Math.sin(t*.5)*20,700-h+46+Math.sin(t*2)*4,150,{id:88});
 // わっかの しるし。t があれば 人の点

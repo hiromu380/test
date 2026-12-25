@@ -1,5 +1,5 @@
 // 第12号「80億人で じゃんけん」の部品
-window.MATX='earthN donB nekoT nekoU nekoY toiB tentB plnG stad hall skyd skye dawn starN wood fuji'.split(' ');
+window.MATX='earth earthN donB nekoT nekoU nekoY toiB tentB plnG stad hall skyd skye dawn starN wood fuji'.split(' ');
 const EPNO='第12号',SK={};
 const SHM='o2 o4 a2 a7 a8 a13 b4 b4c b8 b9 c7 c14 c17 d3 d9 d10 d12 e8 e12 f7 f12 f15 g4 g9 h2 h7 h8a h13 h15 h18 h20 j15 k7 m2 m4';
 const Z=k=>t2x-s_(k),kuro=(t,x=1560,y=300,k=.5)=>{const i=S.findIndex((s,n)=>t>=s&&t<E[n]);if(i>=0&&LN[i][0]=='clerk'&&t>=TM['v'+i]-.12)clerkS(x,y-(1-back(pr(t,TM['v'+i]-.12,TM['v'+i]+.12)))*520,k)};
@@ -89,3 +89,6 @@ const onigiri=(x,y,k,r=0)=>at(x,y,k,()=>{paper(()=>{c.moveTo(0,-90);c.quadraticC
 const katya=(x,y,k,s='かち')=>cardN(x,y,k,s,{z:120,col:RE,r:-.08});
 // 東京都の島をのぞいた形（おおよそ）
 const TKY=[[138.94,35.86],[139.02,35.9],[139.16,35.85],[139.3,35.80],[139.41,35.765],[139.55,35.785],[139.68,35.795],[139.8,35.815],[139.88,35.795],[139.91,35.74],[139.89,35.66],[139.84,35.62],[139.77,35.61],[139.79,35.55],[139.74,35.53],[139.68,35.57],[139.61,35.6],[139.55,35.635],[139.48,35.62],[139.47,35.54],[139.4,35.57],[139.36,35.61],[139.25,35.63],[139.13,35.67],[139.03,35.72],[139.01,35.78]].map(([a,b])=>[(a-139.42)*1330,-(b-35.70)*1640]);
+
+// 地球の 東京を さす 赤いピン（先が 東京）。earth.webp は 日本が 正面
+function pinJ(x,y,R,h){const r=h*.3;at(x+R*.021,y-R*.163,1,()=>{c.save();sh(8,4,.5);c.fillStyle=RE;c.strokeStyle='#fff';c.lineWidth=h*.06;c.lineJoin='round';c.beginPath();c.moveTo(0,0);c.quadraticCurveTo(-r*.25,-h*.4,-r*.86,-h+r*1.5);c.arc(0,-h+r,r,Math.PI*.83,Math.PI*2.17);c.quadraticCurveTo(r*.25,-h*.4,0,0);c.closePath();c.stroke();c.fill();c.restore();c.fillStyle='#fff';c.beginPath();c.arc(0,-h+r,r*.4,0,7);c.fill()})}

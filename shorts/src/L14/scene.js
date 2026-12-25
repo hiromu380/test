@@ -147,7 +147,7 @@ const KEY={
  f2(t){kyo(t,()=>{clerkS(330,360,.62);c.save();sh(22,12,.4);c.drawImage(IM.moonL,900,240,560,560);c.restore();cardN(1500,300,back(pr(t,v_('f2')+1.0,v_('f2')+1.25)),'6分の1',{z:130,col:RE})})},
  f3(t){kao(t,'f3',{aL:2.7,aR:2.7,m:'ok'})},
  f4(t){const u=Z('f4'),q=eio(pr(u,.2,4.6));fill('#04060f');c.drawImage(IM.starN,0,-60,W,1200);globe(mix(420,-160,q),mix(980,1260,q),mix(620,330,q),.31,{pin:0});const m=mix(150,900,q);c.drawImage(IM.moonL,1500-m*.5,mix(230,330,q)-m*.5,m,m);const X=mix(620,1080,q),Y=mix(640,520,q);line([[X+170,Y-40],[X+20,Y+20]],9,'#fff');fieldS(X+230,Y-70,.62,{r:-.2});doll(X-40,Y+230,.72,{m:'wow',aL:.6,aR:2.0,lean:-.3+Math.sin(t*3)*.08});meto(X-40+Math.sin(.3)*0,Y+230,.72)},
- f5(t){tuki(t,{f:()=>{fieldS(960,420,1.1)}})},
+ f5(t){tuki(t,{f:()=>{fieldS(960,420,1.1);note('空気の ドーム',400,330,70,{k:back(pr(t,v_('f5')+.5,v_('f5')+.75)),r:-.04})}})},
  f6(t){kyo(t,()=>{clerkS(330,360,.62);kutu1(1160,520,2.1,1);const q=back(pr(t,v_('f6')+.8,v_('f6')+1.2));at(mix(2100,1160,q),545,2.3,()=>paper(()=>{c.moveTo(-28,-10);c.lineTo(26,-10);c.lineTo(96,18);c.lineTo(-34,18);c.closePath()},'#2fa39a',7))})},
  f6a(t){kyo(t,()=>{clerkS(330,360,.62);for(const[x,m]of[[860,0],[1430,1]]){const q=Math.sin((t-v_('f6a'))*5);c.fillStyle='#6db3e2';c.fillRect(x-240,640,480,170);line(wavy(x-240,x+240,640,7,140,t),9,'#fff');kutu1(x,632+q*10,1.2,1);arrow([x+110,620],[x+110,470],20,RE,1,60+m);if(m){c.save();sh(10,6,.4);c.drawImage(IM.moonL,x-60,210,120,120);c.restore()}else globe(x,270,60,.31,{pin:0,gl:0})}cardN(1145,440,back(pr(t,v_('f6a')+1.6,v_('f6a')+1.85)),'同じ',{z:100,col:RE})})},
  f7(t){tuki(t,{f:()=>{doll(960,818,1.2,{m:'worry',aL:.4,aR:1.2});hire(960,824,1.0)}})},

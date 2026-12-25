@@ -32,7 +32,7 @@ const KEY={
  a1(t){niwa(t,()=>{susuki(1560,905,1,t);dango(1360,905,1);fig(980,905,1.1,{m:'flat',aR:t>v_('a1')?2.1:.2})});if(Z('a1')<1.0)at(1300,220,1,()=>{c.strokeStyle='#fff6d8';c.lineWidth=7;c.setLineDash([22,16]);c.beginPath();c.arc(0,0,98+Math.sin(t*4)*6,0,7);c.stroke();c.setLineDash([])},t*.4)},
  a2(t){niwa(t,()=>{susuki(1560,905,1,t);dango(1360,905,1);fig(980,905,1.1,{m:'flat'})});kuro(t,1600,300,.62)},
  a3(t){sk(t,'a3',{m:'angry'})},
- a4(t){bg('cream');clerkS(560,500,.95);const u=back(pv('a4',.2));tuki(1360,470,170*Math.max(.01,u));pen([[1130,700],[1590,700]],10,RE,eio(pr(t,v_('a4')+.3,v_('a4')+.9)),64)},
+ a4(t){bg('cream');clerkS(560,500,.95);const u=back(pv('a4',.2));tuki(1360,470,170*Math.max(.01,u))},
  a5(t){niwa(t,()=>{susuki(1560,905,1,t);dango(1360,905,1);fig(980,905,1.1,{m:t>v_('a5')?'angry':'flat',aR:t>v_('a5')?2.75:.2})})},
  a6(t){bg('navy');clerkS(520,480,.9);tuki(1420,330,130);const u=eio(pr(t,v_('a6')+.5,v_('a6')+1.4));pen([[980,900],[1120,700],[1310,480]],16,YE,u,65)},
  a7(t){niwa(t,()=>{susuki(1560,905,1,t);dango(1360,905,1);fig(980,905,1.1,{m:'worry',aL:1.2,aR:1.2})})},
