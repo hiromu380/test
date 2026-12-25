@@ -36,6 +36,7 @@ if os.path.exists(md):
     t = open(md, encoding="utf-8").read(); ti = re.search(r"## タイトル\n(.+)", t)[1]; tg = re.search(r"## タグ.*\n(.+)", t)[1].split(",")
     if len(ti) > 100: bad(f"タイトルが {len(ti)} 文字")
     if no not in ti: bad("タイトルに番号がない")
+    if (int(no[1:]) >= 4 if no[0] == "E" else int(no) >= 43) and "【窓口からの質問】\n" not in t: bad("説明欄に【窓口からの質問】がない（auto/コメント.md に1行足して texts.py）")
     if any(len(x) < 2 for x in tg) or len(",".join(tg)) > 450: bad("タグの長さが決まりに合わない")
 if not pre:
     f = f"{R}/auto/reviews/{no}.json"

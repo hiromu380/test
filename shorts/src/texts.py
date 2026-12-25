@@ -1,5 +1,6 @@
-"""投稿文を作る: python3 src/texts.py → out/<番号>/youtube.md（No.021〜032, E02）"""
-import os
+"""投稿文を作る: python3 src/texts.py → out/<番号>/youtube.md"""
+import os,re
+Q=dict(re.findall(r'^\| (\d{3,4}|E\d\d) \| (.+?) \|$',open('auto/コメント.md',encoding='utf-8').read(),re.M))  # 最初のコメント。No.043・E04 からは説明欄にも入れる（自動コメントがここを読む）
 C="科学,科学 雑学,雑学,面白い雑学,理科,もしも,もしもシリーズ,アニメ 解説,VOICEVOX,青山龍星,四国めたん,物理法則お客様相談室"
 D={
 "021":("「風が見えない」と苦情が来たので空気に色をつけてみた","風が見えない。見えるようにして","もし空気に色がついていたら？1回の呼吸で吸う空気の粒は、ちょっと信じられない数です。",
@@ -56,7 +57,7 @@ for n,(ti,q,intro,cs,h,tg) in {**D,**E}.items():
     e=n[0]=="E"; title=f"{ti}【{'物理法則お見積り課 '+n if e else 'お問い合わせNo.'+n}】 #Shorts"; tags=','.join(dict.fromkeys(t for t in (tg if e else tg+','+C).split(',') if len(t)>=2))  # YouTube のタグは2文字以上
     assert len(title)<=100 and len(tags)<450 and all(len(t)>=2 for t in tags.split(",")) and len(set(tags.split(",")))==len(tags.split(",")),(n,len(title),len(tags))
     head=f"# YouTube 投稿用テキスト（{'お見積り課 '+n if e else 'No.'+n}）"
-    desc="\n".join(["ご見学ありがとうございます。"+("物理法則お見積り課です。" if e else "物理法則お客様相談室です。"),f"本日の{'ご注文' if e else '苦情'}：「{q}」",intro,"見積もってほしい無茶なご注文は、コメント欄へどうぞ。お見積りは無料です。" if e else "あなたの苦情も、コメント欄の窓口で受付中。だいたい仕様です。","","【計算の条件】"]+["・"+c for c in cs]+["",f"音声：VOICEVOX:{'九州そら' if e else '青山龍星'} / VOICEVOX:四国めたん","https://voicevox.hiroshiba.jp/","",f"#雑学 #科学 #もしも {h} #物理法則お客様相談室"])
+    desc="\n".join(["ご見学ありがとうございます。"+("物理法則お見積り課です。" if e else "物理法則お客様相談室です。"),f"本日の{'ご注文' if e else '苦情'}：「{q}」",intro,"見積もってほしい無茶なご注文は、コメント欄へどうぞ。お見積りは無料です。" if e else "あなたの苦情も、コメント欄の窓口で受付中。だいたい仕様です。",""]+(["【窓口からの質問】",Q[n],""] if (int(n[1:])>=4 if e else int(n)>=43) else [])+["【計算の条件】"]+["・"+c for c in cs]+["",f"音声：VOICEVOX:{'九州そら' if e else '青山龍星'} / VOICEVOX:四国めたん","https://voicevox.hiroshiba.jp/","",f"#雑学 #科学 #もしも {h} #物理法則お客様相談室"])
     assert len(desc.encode())<5000 and "<" not in desc
     os.makedirs(f"out/{n}",exist_ok=True)
     open(f"out/{n}/youtube.md","w",encoding="utf-8").write(f"{head}\n\n## タイトル\n{title}\n\n## 説明欄\n{desc}\n\n## タグ（Studio の「タグ」欄にそのまま貼り付け）\n{tags}\n")
