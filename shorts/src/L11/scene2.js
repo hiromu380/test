@@ -58,7 +58,7 @@ function fune(t,x,y,k,o={}){at(x,y+Math.sin(t*.9)*7*k,k,()=>{for(let i=0;i<5;i++
  for(let i=0;i<4;i++){c.save();c.translate(96+i*57,-156);c.rotate(Math.sin(t*1.6+i)*.05);c.fillStyle='#faf7ee';c.fillRect(-2,-2,61,60);c.fillStyle='#c2371f';c.fillRect(2,0,53,54);big_('やき芋屋'[i],28,29,40,'#fff');c.restore()}
  if(o.sup!==0){spoon(-60,150,.62,1.9);spoon(330,120,.55,-2.4);imo(-330,164,.34,.3,{cut:1});c.save();at(20,176,.7,()=>paper(()=>{c.moveTo(-40,-20);c.lineTo(20,-20);c.lineTo(26,20);c.lineTo(-44,16);c.closePath()},'#ffc93c',9),.2);c.restore()}
  if(o.f)o.f()},o.r||0)}
-function bearX(x,y,w,o={}){const tk=talk('bear')&&!o.mute,b=tk?Math.abs(Math.sin(t2*13))*w*.012:0;at(x,y-b,1,()=>{spr('bear',0,0,w,{id:900});const X=w*.128,Y=-w*.83;if(tk||o.op){c.fillStyle='#5c2420';c.beginPath();c.ellipse(X,Y+w*.12,w*.026,w*.022+b*.5,0,0,7);c.fill()}if(o.f)o.f(w)},o.r??Math.sin(t2*1.7)*.012)}
+function bearX(x,y,w,o={}){const tk=talk('bear')&&!o.mute,b=tk?Math.abs(Math.sin(t2*13))*w*.012:0;at(x,y-b,1,()=>{spr('bear',0,0,w,{id:900});const X=w*.128,Y=-w*.83;if(tk||o.op){c.fillStyle='#5c2420';c.beginPath();c.ellipse(X,Y+w*.15,w*.024,w*.017+b*.5,0,0,7);c.fill()}if(o.f)o.f(w)},o.r??Math.sin(t2*1.7)*.012)}
 // 船の中。石の上のいも
 function naka(t,f,o={}){c.drawImage(IM.panL,-60,-120,2100,1240);c.fillStyle='rgba(70,34,14,.45)';c.fillRect(-900,-900,3800,2900);glow(960,760,900,.45,'255,170,80');
  if(o.win!==0){paper(()=>c.arc(300,300,190,0,7),'#5b6472',18);c.save();c.beginPath();c.arc(300,300,164,0,7);c.clip();c.drawImage(IM.spcA,-100,0,1100,650);c.restore();c.strokeStyle='rgba(255,255,255,.5)';c.lineWidth=12;c.beginPath();c.arc(300,300,140,-2.6,-1.9);c.stroke()}
