@@ -51,7 +51,7 @@ cut_('m6');boom(v('m6')-.05,.7);M_(tu.chase,v('m6')-.05,.34,v('m7')-.05,4,-2);sh
 # 6 雪
 M_(tu.snow,s('f0')+.1,1.05,v('f1')-.2,3,-4,fade=.4);M_(tu.snow,v('f1')-.2,.55,v('f4')+1.6,8,-4,fade=.06);kn('f2','f4');cut_('f4');plop(v('f4')+1.75,240,.3);cut_('f5')
 cut_('f6');boom(v('f6')-.05,.7);thud(v('f6')+.5,.5);cut_('f7');boom(v('f7')-.05,.6);clink(s('f7')+.1);cut_('f8');kn('f8');off('f8',v('f9')-.1);cut_('f9','f10');kn('f10')
-q=s('f11');cut_('f11');[clink(q+.8+j*(.26-j*.014),.05) for j in range(9)];creak(q+2.2,.4,.15);slide(q+2.5,1.8,1500,120,.12);shut('f12')
+q=s('f11');cut_('f11');rumble(q+.3,q+4.2,.30);wind(q+.3,q+3.6,.22);whoosh(q+.75,1.5,.30);clink(q+1.0,.05);bubbles(q+1.0,q+2.4,.07);slide(q+2.4,1.9,1300,120,.09);shut('f12')
 # 7 がけの下
 M_(tu.trench,s('g0')+.1,1.1,v('g1')-.1,1,fade=.3);deepR(s('g0')+.1,s('g3'),.16);cut_('g1');M_(tu.trench,v('g1')-.1,.7,s('g3'),2,fade=.3);sonar(s('g2')+.3,.07)
 cut_('g3');boom(v('g3')-.05,.6);cut_('g4');kn('g4');M_(tu.snow,v('g4')-.1,.5,s('g8'),8,-7);cut_('g6');bubbles(e('g6')+.35,e('g6')+1.2,.12);whoosh(v('g7')+.6,.7,.15)
