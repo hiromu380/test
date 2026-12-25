@@ -18,7 +18,7 @@ def add(q,lab=1):
 for q in rows(f'src/{EP}/素材.md'):add(q)
 if EP!='L01':
     allr=[q for f in ['src/long/素材.md']+sorted(glob.glob('src/L??/素材.md')) for q in rows(f)]
-    s=''.join(open(f).read() for f in glob.glob(f'src/{EP}/*.js'));s=re.sub(r"window\.MATX='[^']*'",'',s);use=['phone']+[n for n in OLD if re.search(r"['\"`]"+n+r"['\"`]|IM\."+n+r"\b",s)]
+    s=''.join(open(f).read() for f in glob.glob(f'src/{EP}/*.js'));s=re.sub(r"window\.MATX='[^']*'|talk\('\w+'\)",'',s);use=['phone']+[n for n in OLD if re.search(r"['\"`]"+n+r"['\"`]|IM\."+n+r"\b",s)]
     here=''.join(open(f).read() for f in glob.glob(f'src/{EP}/prep.py'));us=lambda n:re.search(r"['\"`]"+n+r"['\"`]|IM\."+n+r"\b",s)
     for n in PG:
         if us(n):m=[q for q in allr if '/'+PG[n] in q[-1]];assert m,n;add(m[0])
