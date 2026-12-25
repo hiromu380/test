@@ -63,7 +63,7 @@
 ・アサリのいる所：潮の満ち引きする所から、深さ約10mくらいまでの、砂や泥の浅い海です
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-U.S. Fish and Wildlife Service Headquarters、Remus Pereni、isamiga76、Conal Gallagher、nagranee、Jason Cartwright、abnederveld、downing.amanda、Steven Straiton、Sandip Bhattacharya、Salvation Army USA West、*Yaco*、Ilse Reijs and Jan-Noud Hutten、doctorho、Derek Keats、Robert Young、mozzercork、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Lwp Kommunikáció、Global Water Forum、Thomas Shahan、Brian J. Geiger、Umair、MdAgDept、georgereyes、stuff by anna、jackoscage（元ページは、固定コメントにあります）
+U.S. Fish and Wildlife Service Headquarters、Remus Pereni、isamiga76、Conal Gallagher、nagranee、Jason Cartwright、abnederveld、downing.amanda、Steven Straiton、Sandip Bhattacharya、Salvation Army USA West、*Yaco*、Ilse Reijs and Jan-Noud Hutten、doctorho、Derek Keats、Robert Young、mozzercork、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Global Water Forum、Thomas Shahan、Brian J. Geiger、Umair、MdAgDept、georgereyes、stuff by anna、jackoscage（元ページは、固定コメントにあります）
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -94,7 +94,6 @@ https://creativecommons.org/licenses/by/2.0/
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 里の山：Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
 天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596

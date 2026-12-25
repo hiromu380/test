@@ -38,7 +38,6 @@
 みかん：microphylum https://www.flickr.com/photos/32258957@N06/3129670771
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 里の山：Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
 天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
@@ -92,7 +91,6 @@ https://creativecommons.org/licenses/by/2.0/
 みかん：microphylum https://www.flickr.com/photos/32258957@N06/3129670771
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 里の山：Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
 天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
@@ -146,7 +144,6 @@ https://creativecommons.org/licenses/by/2.0/
 みかん：microphylum https://www.flickr.com/photos/32258957@N06/3129670771
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 里の山：Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
 天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596

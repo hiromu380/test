@@ -1,5 +1,5 @@
 // 第7号「海の底まで取りに行きたい」の時間割。KEY は行の名前 → 絵
-const NAMES=[['シロクマ',1560,260,'a1','#cfe0fa'],['もしも',560,260,'a2','#ffe0a0'],['黒井',1330,430,'a6','#fbf7ec',-.04],['サテ',1560,190,'b13','#cfe0fa']];
+const NAMES=[['シロクマ',1560,260,'a1','#cfe0fa'],['もしも',340,230,'a2','#ffe0a0'],['黒井',1330,430,'a6','#fbf7ec',-.04],['サテ',1560,190,'b13','#cfe0fa']];
 const CUT={a0:'i:960:500',a3:'w:kraft',a6:'w:kraft',a8:'w:navy',a10:'w:cream',a12:'w:cream',b0:'i:960:300',b3:'w:navy',b5:'w:navy',b8:'w:navy',b10a:'w:kraft',c0:'i:960:500',c2:'w:cream',c3:'w:navy',c7:'w:navy',d0:'i:960:560',d4:'w:navy',d6:'w:navy',d16:'w:navy',e1:'i:960:560',e6:'w:navy',e8:'w:cream',e11:'w:kraft',m0:'i:960:560',m5:'w:cream',m8:'w:cream',f0:'i:960:560',f4:'w:cream',f6:'w:navy',g0:'i:960:300',g3:'w:navy',g8:'w:cream',h0:'i:960:560',h2b:'w:navy',h2c:'w:cream',h3:'w:navy',h4:'w:cream',h6:'w:navy',h12:'w:navy',j0:'i:960:560',j0c:'w:cream',j0g:'w:navy',j4:'w:kraft',j10:'w:cream',k1:'w:kraft',fin:'w:navy'};
 const HB=[['#1c86bd','#2f98cd'],['#e8742a','#f0893f'],['#123c7c','#1b4b92'],['#c0504a','#d0645c'],['#2a2f3a','#3a404e'],['#46598f','#566ba4'],['#1b2450','#28346a'],['#2f6f62','#3c8475'],['#5a7fb5','#6a90c6']];
 const HOLD=(t,n,u)=>holdCard(t,u,HB[n-1],['いざ 海の中へ','つぎは まるい船','光が とどかない海','おなか すいたな','海の底の けむり','つぎは がけの下','世界で いちばん 下','もう かえろう','深い海に ふる雪'][n-1],b=>{const y=900-b*18;

@@ -60,7 +60,7 @@
 ・扇風機：風で、人のにおいや息がうすまり、蚊も飛びにくくなります。完全にふせげるわけではありません。蚊が多い所では、虫よけや、かやも使ってください
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-Forest Service Northern Region、Chris Robertshaw、Robin McConnell、tsduff、amanderson2、USFWS - Pacific Region、Morten Liebach、RikkisRefuge Other、alpha6006、peachberry98、Morgan Kern、Peter Stevens、U.S. Department of Agriculture、JustyCinMD、hobvias sudoneighm、Salvation Army USA West、David~O、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Filter Forge、Thomas Shahan、Brian J. Geiger、Iñaki de Bilbao、Umair（元ページは、固定コメントにあります）
+Forest Service Northern Region、Chris Robertshaw、Robin McConnell、tsduff、amanderson2、USFWS - Pacific Region、Morten Liebach、RikkisRefuge Other、alpha6006、peachberry98、Morgan Kern、Peter Stevens、U.S. Department of Agriculture、hobvias sudoneighm、Salvation Army USA West、David~O、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Filter Forge、Thomas Shahan、Brian J. Geiger、Iñaki de Bilbao、Umair（元ページは、固定コメントにあります）
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -84,7 +84,6 @@ https://creativecommons.org/licenses/by/2.0/
 いけがき：Morgan Kern https://www.flickr.com/photos/morgan_kern/19502448796
 カ：Peter Stevens https://www.flickr.com/photos/nordique/12917268694
 牛：U.S. Department of Agriculture https://www.flickr.com/photos/usdagov/16802162424
-いちご：JustyCinMD https://www.flickr.com/photos/justycinmd/5748051403
 扇風機：hobvias sudoneighm https://www.flickr.com/photos/striatic/1006382
 へや：Salvation Army USA West https://www.flickr.com/photos/tsausawest/8655866982
 雪の原：David~O https://www.flickr.com/photos/8106459@N07/4139580378

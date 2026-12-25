@@ -205,9 +205,9 @@ const KEY={
  fin(t){const u=t-s_('fin'),q=eio(pr(u,.4,7));cam(mix(960,1240,q),mix(540,250,q),mix(1,2.4,q),()=>yoru(t));if(u>8.4)dark(pr(u,8.4,9.7),'3,5,18')}
 };
 const mixC=u=>{const A=[[255,233,166],[247,203,88],[221,159,53]],B=[[214,130,52],[150,72,22],[84,34,10]];return A.map((a,i)=>`rgb(${a.map((v,j)=>Math.round(mix(v,B[i][j],u)))})`)};
-// 写真の本物のプリン（カラメルつき）
+// 本物のプリン（カラメルつき）
 const sara=x=>flat('plate',x,884,440,.35);
-const real=(t,b=0,dx=0)=>{sara(960+dx);const B=[[1087,797,37],[1085,855,30]];c.save();if(b)for(const[x,y,r]of B){c.beginPath();c.rect(-900,-900,4000,3000);c.moveTo(x+dx+r,y);c.arc(x+dx,y,r,0,7);c.clip('evenodd')}spr('pud',960+dx,944,300,{id:830,r:Math.sin(t*7)*.012});if(b)for(const[x,y,r]of B)curve([...Array(9).keys()].map(i=>{const a=Math.PI*(.62+i*.095);return[x+dx+Math.cos(a)*(r+7),y+Math.sin(a)*(r+7)]}),13,'#ffe9a8');c.restore()};
+const real=(t,b=0,dx=0)=>{sara(960+dx);spr('pud',960+dx,944,300,{id:830,r:Math.sin(t*7)*.012,bt:b?2:0})};
 // シロクマの上に、シロクマ9ひき
 function kumas(t,q,p){bg('kraft');const s=Math.sin(t*5)*.012;for(let i=9;i>=1;i--)spr('bear',960+Math.sin(i*2.1)*26+s*i*70,960-150-i*74,300,{id:840+i,r:Math.sin(i*3.3)*.06,b:10});c.save();c.translate(960,965);c.scale(p?1.18:1.1,p?.72:.82);spr('bear',0,0,470,{id:824});c.restore();for(const e of[-1,1])pen([[960+e*330,760],[960+e*400,740]],10,INK,1,90+e);if(p)for(const e of[-1,1])for(let i=0;i<3;i++){const v=(t*1.4+i*.33)%1;c.fillStyle='#8fc7ee';c.beginPath();c.ellipse(960+e*(170+v*130),700+v*v*160-i*20,9,14,0,0,7);c.fill()}}
 // プリンの中の、カピバラぶろ

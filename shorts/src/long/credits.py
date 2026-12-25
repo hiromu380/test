@@ -10,7 +10,9 @@ OLD=dict(niwaS='Number 10',mikan='microphylum',mikan1='microphylum',hillW='Globa
 # 名前 → 元ページの番号（同じ作者の写真が2枚以上あっても まちがえない）
 PG=dict(niwaS='8491629579',fern2='347096311',tonD='110780058',haneA='110780058',kaA='12917268694',cowS='16802162424',berry='5748051403',fan='1006382',sunaA='17279726545',tele='5166410148',baketu='2684633384',cooker='21980437228',sakR='437395026',mola='14324812415',heyaR='8655866982',hikoki='9722646335',bldA='2297114345',bldB='2297114345',bldC='2297114345',bldD='2297114345',gull='4133597665',crab='3409039229',light='7618357174',boatA='5642747655',boatB='1031067775',boatC='19362234498',shark='4885153608',sunfish='4163166661',pengB='81149795',capyB='8026694023',ropeP='9408923311',snap='3103017810',sand='7268747524',wave='18246792538',dawn='16526333564',seabed='16574488332',
 nekoS='4984629727',zou='5392396404',dogR='9455989556',nekoT='4984629727',gullW='4133597665',nekoU='4984629727',nekoY='2286461712',nekoZ='2286461712',iceC='5229531953',ikeT='15894427780',boatR='19362234498',maguro='15180866664',turt='6192803976',dumpY='14229840535',yakan='7783665828',tokage='2733393225',tokaR='2733393225',trainF='6484988757',trainM='15778986634',trainS='15778986634',camel='2254528745',camelF='7180195871',fuji='188026792',dune='17279726545',snowD='4139580378',snowN='4139580378',snowE='4139580378',sponge='3980268742',marsG='2816811574',cldT='16883959683',cldJ='2675714838',cldN='6011222366',moonG='3088247128',ballY='6598021231',leafO='5042118076',leafY='4002621042',pud='4763821781',rockA='176928302',rockB='9440190161',nekoB='208259954',inuS='8347673287',inuF='16038193569',pengK='126255671',capS='2985606227',parkB='3530763547',town1='4983149143',town2='526518660',field2='15439841102',cumI='2675714838',balP='225833750')
-FREE='cream kraft navy desk hill hill2 earth earthN moon moonL'.split()   # 自分で作った紙・NASA
+if EP>='L07':
+    for n in('bear','pud','berry'):OLD.pop(n,0);PG.pop(n,0)   # 第7号からは 紙の絵（kit2.js）
+FREE='bear pud berry cream kraft navy desk hill hill2 earth earthN moon moonL'.split()   # 自分で作った紙・NASA
 o=[];seen=set()
 def add(q,lab=1):
     if q[-1] in seen:return

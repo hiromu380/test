@@ -61,7 +61,7 @@
 ・山は約10kmが限界：地球の岩のかたさと重さから考えた、だいたいの目安です
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-Yortw、John Chu、KateMonkey、torbakhopper、Nuraishah Bazilah Affandi、Salvation Army USA West、Neil Conway、Blue Stahli Luân、Adam D.、Remus Pereni、Robert Young、Steven Straiton、Toshihiro Gamo、mozzercork、Lars K Jensen、microphylum、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Lwp Kommunikáció、Global Water Forum、Thomas Shahan、Brian J. Geiger、Umair、MdAgDept、ayako、Zanpei、stuff by anna、jackoscage（元ページは、固定コメントにあります）
+Yortw、John Chu、KateMonkey、torbakhopper、Nuraishah Bazilah Affandi、Salvation Army USA West、Neil Conway、Blue Stahli Luân、Adam D.、Remus Pereni、Robert Young、Steven Straiton、Toshihiro Gamo、mozzercork、Lars K Jensen、microphylum、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Global Water Forum、Thomas Shahan、Brian J. Geiger、Umair、MdAgDept、ayako、Zanpei、stuff by anna、jackoscage（元ページは、固定コメントにあります）
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -90,7 +90,6 @@ https://creativecommons.org/licenses/by/2.0/
 みかん：microphylum https://www.flickr.com/photos/32258957@N06/3129670771
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 里の山：Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
 天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596

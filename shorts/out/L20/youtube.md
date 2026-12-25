@@ -57,7 +57,7 @@
 ・カブトムシの大きさ：幼虫のときの食べ物の量と質で、大きく変わります。親からの遺伝や、温度なども関係します
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-Yoshihiro HIRANO、Tatsuo Yamashita、Morten Liebach、Bev Sykes、Kiah Ankoor、Peter Stevens、Bosque Village、Justus Blümer、Benny Mazur、Hypnotica Studios Infinite、TRAILSOURCE.COM、downing.amanda、Reishunger、tenaciousme、Salvation Army USA West、Adam D.、Robert Young、Michael Gil、Toshihiro Gamo、mozzercork、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Lwp Kommunikáció、Thomas Shahan、Brian J. Geiger、Umair、Exclusive Distribution、MdAgDept、stuff by anna（元ページは、固定コメントにあります）
+Yoshihiro HIRANO、Tatsuo Yamashita、Morten Liebach、Bev Sykes、Kiah Ankoor、Peter Stevens、Bosque Village、Justus Blümer、Benny Mazur、Hypnotica Studios Infinite、TRAILSOURCE.COM、downing.amanda、Reishunger、tenaciousme、Salvation Army USA West、Adam D.、Robert Young、Michael Gil、Toshihiro Gamo、mozzercork、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Thomas Shahan、Brian J. Geiger、Umair、Exclusive Distribution、MdAgDept、stuff by anna（元ページは、固定コメントにあります）
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -91,7 +91,6 @@ https://creativecommons.org/licenses/by/2.0/
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
 昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344

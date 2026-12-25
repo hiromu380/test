@@ -65,4 +65,21 @@ function draw(x,y,w,o={}){const tk=!o.sn&&!o.as&&!o.mute&&talk('bear'),s=Math.si
 return draw})();
 // くまの 手の 位置。e: -1 左／1 右、a: うでの角度（aL・aR と 同じ値）
 const paw=(x,y,w,e,a)=>[x+e*(116+150*Math.sin(a))*w/700,y+(150*Math.cos(a)-318)*w/700];
-if(+location.hash.slice(2)>=7&&location.hash!='#L25'){const spr0=spr;spr=(n,x,y,w,o={})=>{if(n!='bear')return spr0(n,x,y,w,o);const{ay=1,r=0,fl,id,b,sy,...p}=o;at(x,y,1,()=>kumaP(0,(1-ay)*w*.93,w,p),r+jit(id||w,.008))}}
+// 紙の カラメルプリン。幅900で 高さ約620。bt: かじった 数
+const purinP=(x,y,w,o={})=>at(x,y,w/900,()=>{const so=()=>{for(let i=0;i<=60;i++){const a=i/60*Math.PI*2,k=1+.05*Math.sin(a*3+.6)+.04*Math.sin(a*5+2);c.lineTo(Math.cos(a)*405*k,-150+Math.sin(a)*128*k)}c.closePath()},
+ bo=()=>{c.moveTo(-205,-520);c.lineTo(-272,-190);c.quadraticCurveTo(-272,-92,0,-88);c.quadraticCurveTo(272,-92,272,-190);c.lineTo(205,-520);c.quadraticCurveTo(200,-586,0,-588);c.quadraticCurveTo(-200,-586,-205,-520);c.closePath()};
+ const B=[[262,-420,92],[285,-268,86]].slice(0,o.bt||0),cut=()=>{for(const[a,b,r]of B){c.beginPath();c.rect(-2000,-2000,4000,4000);c.moveTo(a+r,b);c.arc(a,b,r,0,7);c.clip('evenodd')}};
+ c.save();sh(22,12,.4);c.fillStyle=c.strokeStyle='#faf7ee';c.lineJoin='round';c.lineWidth=30;c.beginPath();so();c.stroke();c.fill();c.restore();
+ c.save();cut();c.fillStyle=c.strokeStyle='#faf7ee';c.lineJoin='round';c.lineWidth=30;c.beginPath();bo();c.stroke();c.restore();
+ c.fillStyle='#b5591c';c.beginPath();so();c.fill();c.save();c.beginPath();so();c.clip();c.fillStyle='#8a3c12';c.beginPath();c.ellipse(0,-132,318,82,0,0,7);c.fill();c.restore();
+ c.strokeStyle='rgba(255,226,170,.75)';c.lineWidth=11;c.lineCap='round';c.beginPath();c.ellipse(0,-150,352,96,0,.35,1.0);c.stroke();
+ c.save();cut();c.beginPath();bo();const g=c.createLinearGradient(-270,0,270,0);g.addColorStop(0,'#ffe49a');g.addColorStop(.45,'#f9d067');g.addColorStop(1,'#e0a23a');c.fillStyle=g;c.fill();c.save();c.beginPath();bo();c.clip();
+ c.fillStyle='#7a2f10';c.beginPath();c.moveTo(-320,-640);c.lineTo(320,-640);c.lineTo(320,-500);for(let i=0;i<=48;i++){const u=1-i/48,X=mix(-262,262,u);c.lineTo(X,-478+34*Math.sqrt(Math.max(0,1-(X/262)**2))+Math.max(0,Math.sin(u*17+1))*42)}c.closePath();c.fill();
+ c.fillStyle='#95411a';c.beginPath();c.ellipse(0,-528,186,48,0,0,7);c.fill();c.restore();c.strokeStyle='rgba(255,226,180,.8)';c.lineWidth=11;c.beginPath();c.ellipse(-10,-530,140,30,0,3.5,4.4);c.stroke();c.restore();
+ if(B.length){c.save();c.beginPath();bo();c.clip();c.strokeStyle='#ffefb8';c.lineWidth=20;for(const[a,b,r]of B){c.save();for(const q of B)if(q[0]!=a){c.beginPath();c.rect(-2000,-2000,4000,4000);c.moveTo(q[0]+q[2],q[1]);c.arc(q[0],q[1],q[2],0,7);c.clip('evenodd')}c.beginPath();c.arc(a,b,r+9,0,7);c.stroke();c.restore()}c.restore()}},o.r||0);
+// 紙の いちご。幅520で 高さ約560
+const itigoP=(x,y,w,o={})=>at(x,y,w/520,()=>{paper(()=>{c.moveTo(0,-6);c.bezierCurveTo(-130,-40,-250,-250,-222,-372);c.bezierCurveTo(-200,-462,-70,-462,0,-436);c.bezierCurveTo(70,-462,200,-462,222,-372);c.bezierCurveTo(250,-250,130,-40,0,-6);c.closePath()},'#e23a40',14);
+ c.fillStyle='#ffdf8a';for(const[a,b]of[[-140,-350],[-50,-360],[50,-350],[140,-352],[-168,-270],[-88,-282],[0,-280],[90,-280],[166,-268],[-120,-196],[-40,-202],[44,-200],[122,-196],[-74,-122],[4,-124],[78,-122],[-28,-60],[34,-58]]){c.beginPath();c.ellipse(a,b,8,13,a/600,0,7);c.fill()}
+ c.strokeStyle='rgba(255,255,255,.5)';c.lineWidth=14;c.lineCap='round';c.beginPath();c.arc(-90,-300,112,2.75,3.6);c.stroke();
+ paper(()=>{for(let i=0;i<=10;i++){const a=Math.PI*(1-i/10),k=i%2;i?c.quadraticCurveTo(Math.cos(a+.16)*96,-448+Math.sin(a+.16)*30,Math.cos(a)*(k?92:190),-444+Math.sin(a)*(k?30:92)):c.moveTo(-190,-444)}c.quadraticCurveTo(60,-500,18,-478);c.lineTo(26,-548);c.lineTo(-14,-552);c.lineTo(-18,-478);c.quadraticCurveTo(-60,-500,-190,-444);c.closePath()},'#4a9a4a',10)},o.r||0);
+if(+location.hash.slice(2)>=7&&location.hash!='#L25'){const spr0=spr;spr=(n,x,y,w,o={})=>{if(n=='pud')return purinP(x,y,w,o);if(n=='berry')return itigoP(x,y,w,o);if(n!='bear')return spr0(n,x,y,w,o);const{ay=1,r=0,fl,id,b,sy,...p}=o;at(x,y,1,()=>kumaP(0,(1-ay)*w*.93,w,p),r+jit(id||w,.008))}}

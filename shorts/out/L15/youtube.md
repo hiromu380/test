@@ -69,7 +69,6 @@
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 目覚まし時計：lin zhizhao https://www.flickr.com/photos/quasimo/247205213
 里の山：Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
 天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914

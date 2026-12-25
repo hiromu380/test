@@ -120,7 +120,7 @@ const KEY={
  e5(t){sk(t,'e5',{m:'wow',aL:2.0,aR:2.0})},
  e6(t){kaC(t,'e6',()=>{const k='e6',u=t-v_(k);hanaC(1330,500,2.2,{hako:1});const q=eio(pr(u,.2,1.3));musi(mix(1080,1318,q),mix(180,488,q),.26,'nuka',{fly:q<1});const w=pr(u,1.4,3.6),b=Math.abs(Math.sin(w*9))*(w<1?1:0);musi(mix(1900,1600,eio(pr(u,1.2,1.9)))+b*24,430,1.05,'hati',{fl:1,fly:1})})},
  e6a(t){up(t,'e6a','navy',{m:'worry',aL:.3,aR:.3})},
- e6b(t){kaC(t,'e6b',()=>{const u=Z('e6b');spr('berry',1240,860,520,{id:9});musi(1560,330+Math.sin(u*5)*20,1.15,'hati',{fl:1,fly:1});maru(1620,700,back(pr(t,v_('e6b')+1.2,v_('e6b')+1.5)))})},
+ e6b(t){kaC(t,'e6b',()=>{const u=Z('e6b');spr('berry',1240,860,520,{id:9});musi(1660,270+Math.sin(u*5)*20,1.15,'hati',{fl:1,fly:1});maru(1620,700,back(pr(t,v_('e6b')+1.2,v_('e6b')+1.5)))})},
  e6c(t){up(t,'e6c','kraft',{m:'ok',aL:.3,aR:.3})},
  e7(t){up(t,'e7','navy',{m:'flat',aL:.3,aR:.3})},
  e8(t){const u=Z('e8');cacB(t,()=>{const q=eio(pr(u,.2,1.8)),p=u>2?Math.max(0,Math.sin(u*7)):0;kaM(mix(300,1088,q)+p*30,900-Math.abs(Math.sin(u*4))*(u<2?40:0),1.6,{m:u<2?'ok':'angry',aL:1.1,aR:.9});hanaC(1400,404,.34,{hako:1,fl:1});if(p>.7)for(let i=0;i<4;i++){const a=-2.6+i*.7;line([[1396+Math.cos(a)*60,404+Math.sin(a)*60],[1396+Math.cos(a)*104,404+Math.sin(a)*104]],9,YE)}})},

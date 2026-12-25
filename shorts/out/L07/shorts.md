@@ -39,7 +39,6 @@
 けむり：Sheila Sund https://www.flickr.com/photos/sheila_sund/8372704636
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
 夕焼けの空：Monstar888 https://www.flickr.com/photos/52335130@N03/5540274534
 海の紙：jackoscage https://www.flickr.com/photos/jackoscage/14680573143
@@ -88,7 +87,6 @@ https://creativecommons.org/licenses/by/2.0/
 けむり：Sheila Sund https://www.flickr.com/photos/sheila_sund/8372704636
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
 夕焼けの空：Monstar888 https://www.flickr.com/photos/52335130@N03/5540274534
 海の紙：jackoscage https://www.flickr.com/photos/jackoscage/14680573143
@@ -137,7 +135,6 @@ https://creativecommons.org/licenses/by/2.0/
 けむり：Sheila Sund https://www.flickr.com/photos/sheila_sund/8372704636
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
 夕焼けの空：Monstar888 https://www.flickr.com/photos/52335130@N03/5540274534
 海の紙：jackoscage https://www.flickr.com/photos/jackoscage/14680573143

@@ -31,7 +31,6 @@
 岩のかべ：Mike Bean https://www.flickr.com/photos/38226774@N00/9440190161
 ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -69,7 +68,6 @@ https://creativecommons.org/licenses/by/2.0/
 岩のかべ：Mike Bean https://www.flickr.com/photos/38226774@N00/9440190161
 ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -107,7 +105,6 @@ https://creativecommons.org/licenses/by/2.0/
 岩のかべ：Mike Bean https://www.flickr.com/photos/38226774@N00/9440190161
 ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 

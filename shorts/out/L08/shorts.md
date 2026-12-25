@@ -41,7 +41,6 @@
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
 木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
 家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/
@@ -92,7 +91,6 @@ https://creativecommons.org/licenses/by/2.0/
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
 木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
 家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/
@@ -142,7 +140,6 @@ https://creativecommons.org/licenses/by/2.0/
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
 木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
 家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/

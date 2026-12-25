@@ -30,7 +30,6 @@
 いけがき：Morgan Kern https://www.flickr.com/photos/morgan_kern/19502448796
 カ：Peter Stevens https://www.flickr.com/photos/nordique/12917268694
 牛：U.S. Department of Agriculture https://www.flickr.com/photos/usdagov/16802162424
-いちご：JustyCinMD https://www.flickr.com/photos/justycinmd/5748051403
 扇風機：hobvias sudoneighm https://www.flickr.com/photos/striatic/1006382
 へや：Salvation Army USA West https://www.flickr.com/photos/tsausawest/8655866982
 雪の原：David~O https://www.flickr.com/photos/8106459@N07/4139580378

@@ -54,7 +54,7 @@
 ・宇宙の温度：約−270度。いちばん下：−273.15度
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-monkeywing、Remy Remmerswaal、Media Mike Hazard、Jeffrey、Eric、Ronnie Macdonald、Mike Lewinski、Joel Penner、Roberto Verzo、Toshihiro Gamo、Ian Hong、mozzercork、ML Spooky、summonedbyfells、doctorho、Lars K Jensen、microphylum、Global Water Forum、Alosh Bennett、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Filter Forge、Lwp Kommunikáció、Brian J. Geiger、stuff by anna（元ページは、固定コメントにあります）
+monkeywing、Remy Remmerswaal、Media Mike Hazard、Jeffrey、Eric、Ronnie Macdonald、Mike Lewinski、Joel Penner、Roberto Verzo、Toshihiro Gamo、Ian Hong、mozzercork、ML Spooky、summonedbyfells、doctorho、Lars K Jensen、microphylum、Global Water Forum、Alosh Bennett、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Filter Forge、Brian J. Geiger、stuff by anna（元ページは、固定コメントにあります）
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -87,7 +87,6 @@ https://creativecommons.org/licenses/by/2.0/
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
 木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
 家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/

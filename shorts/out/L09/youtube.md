@@ -49,7 +49,6 @@
 ・光る：本当は、ちぢんで光りはじめるまでに、とても長い年月がかかります。地球の近くに太陽が2つあると大変なので、朝の場面はお話です
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-プリン：DeepBluC https://www.flickr.com/photos/deepsphotos/4763821781
 プリンの表面（スポンジの断面）：Kate https://www.flickr.com/photos/sparklykate/3980268742
 富士山：Robert Young https://www.flickr.com/photos/robertpaulyoung/188026792
 街のビル：Janine https://www.flickr.com/photos/geishabot/2297114345
@@ -61,7 +60,6 @@
 台所：Ben Heinrich https://flickr.com/129544501@N02/16518872105
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
 木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
-シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
 里の山：Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
 昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
