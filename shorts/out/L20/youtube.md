@@ -57,7 +57,7 @@
 ・カブトムシの大きさ：幼虫のときの食べ物の量と質で、大きく変わります。親からの遺伝や、温度なども関係します
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-Yoshihiro HIRANO、Tatsuo Yamashita、Morten Liebach、Bev Sykes、Kiah Ankoor、Peter Stevens、Bosque Village、Justus Blümer、Benny Mazur、Hypnotica Studios Infinite、TRAILSOURCE.COM、downing.amanda、Reishunger、tenaciousme、Salvation Army USA West、Robert Young、Michael Gil、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Thomas Shahan、Brian J. Geiger、Umair、Exclusive Distribution、MdAgDept、stuff by anna（元ページは、固定コメントにあります）
+Justus Blümer、Benny Mazur、Hypnotica Studios Infinite、TRAILSOURCE.COM、downing.amanda、Reishunger、tenaciousme、Salvation Army USA West、Robert Young、Michael Gil、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Thomas Shahan、Brian J. Geiger、Umair、Exclusive Distribution、MdAgDept、stuff by anna（元ページは、固定コメントにあります）
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -68,13 +68,6 @@ https://creativecommons.org/licenses/by/2.0/
 
 ## 固定コメント（公開したら、このコメントを書いて固定する）
 ▼写真の元ページ（CC BY 2.0。切り抜き・色の変更などをしています）
-カブトムシ：Yoshihiro HIRANO https://www.flickr.com/photos/freeheelskiing_2/6028556287
-カブトムシ：Tatsuo Yamashita https://www.flickr.com/photos/yto/20567850406
-トンボ：Morten Liebach https://www.flickr.com/photos/morten_liebach/110780058
-金魚：Bev Sykes https://www.flickr.com/photos/basykes/8504810412
-セミ：Kiah Ankoor https://www.flickr.com/photos/93903729@N04/8987568781
-カ：Peter Stevens https://www.flickr.com/photos/nordique/12917268694
-カブトムシのなかまの 幼虫：Bosque Village https://www.flickr.com/photos/thebosque/6736515551
 りんご：Justus Blümer https://www.flickr.com/photos/justusbluemer/6042863021
 とうもろこし：Benny Mazur https://www.flickr.com/photos/benimoto/1057213592
 切りかぶ：Hypnotica Studios Infinite https://www.flickr.com/photos/stinkiepinkie_infinity/8378869288

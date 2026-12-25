@@ -13,6 +13,7 @@ nekoS='4984629727',zou='5392396404',dogR='9455989556',nekoT='4984629727',gullW='
 if EP>='L07':
     for n in('bear','pud','berry'):OLD.pop(n,0);PG.pop(n,0)   # 第7号からは 紙の絵（kit2.js）
 KAMI='capS inuS inuF pengK nekoB hen niwaT nekoT gullW arai zou turt sunfish mola maguro shark'.split() if EP in('L08','L09','L10','L15','L16','L18','L19','L20') else []   # 動物も 紙の絵の号（kit2.js の KAMI_NO と そろえる）
+if EP=='L20':KAMI+='kabu kabuB kabuT kingyo semi tonD haneA kaA youT'.split()   # 虫も 紙の絵（L20/scene2.js）
 for n in KAMI:OLD.pop(n,0);PG.pop(n,0)
 FREE='bear pud berry cream kraft navy desk hill hill2 earth earthN moon moonL'.split()+KAMI   # 自分で作った紙・NASA
 o=[];seen=set()
