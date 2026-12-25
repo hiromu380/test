@@ -30,11 +30,8 @@
 落ち葉：Kullez https://www.flickr.com/photos/kullez/4002621042
 落ち葉：Michael Gil https://www.flickr.com/photos/msvg/5042118076
 ボール：Nuraishah Bazilah Affandi https://www.flickr.com/photos/gulaley/6598021231
-ネコ：Will https://www.flickr.com/photos/foamz/5937902990
 プリン：DeepBluC https://www.flickr.com/photos/deepsphotos/4763821781
 ドーナツ：Juan Carlos Guijarro Moreno https://www.flickr.com/photos/guijarro85/10298552975
-テレビ：Andrés Cabanes https://www.flickr.com/photos/caban0es/5867470839
-イヌ：Kipp Jones https://www.flickr.com/photos/kippster/9455989556
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 台所：Ben Heinrich https://flickr.com/129544501@N02/16518872105
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
@@ -88,11 +85,8 @@ https://creativecommons.org/licenses/by/2.0/
 落ち葉：Kullez https://www.flickr.com/photos/kullez/4002621042
 落ち葉：Michael Gil https://www.flickr.com/photos/msvg/5042118076
 ボール：Nuraishah Bazilah Affandi https://www.flickr.com/photos/gulaley/6598021231
-ネコ：Will https://www.flickr.com/photos/foamz/5937902990
 プリン：DeepBluC https://www.flickr.com/photos/deepsphotos/4763821781
 ドーナツ：Juan Carlos Guijarro Moreno https://www.flickr.com/photos/guijarro85/10298552975
-テレビ：Andrés Cabanes https://www.flickr.com/photos/caban0es/5867470839
-イヌ：Kipp Jones https://www.flickr.com/photos/kippster/9455989556
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 台所：Ben Heinrich https://flickr.com/129544501@N02/16518872105
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
@@ -145,11 +139,8 @@ https://creativecommons.org/licenses/by/2.0/
 落ち葉：Kullez https://www.flickr.com/photos/kullez/4002621042
 落ち葉：Michael Gil https://www.flickr.com/photos/msvg/5042118076
 ボール：Nuraishah Bazilah Affandi https://www.flickr.com/photos/gulaley/6598021231
-ネコ：Will https://www.flickr.com/photos/foamz/5937902990
 プリン：DeepBluC https://www.flickr.com/photos/deepsphotos/4763821781
 ドーナツ：Juan Carlos Guijarro Moreno https://www.flickr.com/photos/guijarro85/10298552975
-テレビ：Andrés Cabanes https://www.flickr.com/photos/caban0es/5867470839
-イヌ：Kipp Jones https://www.flickr.com/photos/kippster/9455989556
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 台所：Ben Heinrich https://flickr.com/129544501@N02/16518872105
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118

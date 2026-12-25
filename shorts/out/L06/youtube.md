@@ -45,39 +45,36 @@
 ・月曜日が休みになるのは、日曜日が祝日のときです
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-Monstar888 https://www.flickr.com/photos/52335130@N03/5540274534
-chia ying Yang https://www.flickr.com/photos/enixii/1475578129
-zenjiro https://www.flickr.com/photos/zenjiro/5524914063
-Toomore Chiang https://www.flickr.com/photos/toomore/20758796004
-Brad.K https://www.flickr.com/photos/stopbits/2819560670
-monkeywing https://www.flickr.com/photos/colinsite/6743931105
-Peter Trimming https://www.flickr.com/photos/peter-trimming/5717134656
-Adan Garcia https://www.flickr.com/photos/adangarcia/3477497985
-Kullez https://www.flickr.com/photos/kullez/4002621042
-Michael Gil https://www.flickr.com/photos/msvg/5042118076
-Nuraishah Bazilah Affandi https://www.flickr.com/photos/gulaley/6598021231
-Will https://www.flickr.com/photos/foamz/5937902990
-DeepBluC https://www.flickr.com/photos/deepsphotos/4763821781
-Juan Carlos Guijarro Moreno https://www.flickr.com/photos/guijarro85/10298552975
-Andrés Cabanes https://www.flickr.com/photos/caban0es/5867470839
-Kipp Jones https://www.flickr.com/photos/kippster/9455989556
-Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
-Ben Heinrich https://flickr.com/129544501@N02/16518872105
-Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
-Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
-Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
-Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
-Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
-Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
-Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
-Susan Hubbard https://www.flickr.com/photos/northernbc/4324908452
-TheDeliciousLife https://www.flickr.com/photos/thedelicious/4165101137
-Exclusive Distribution https://www.flickr.com/photos/exclusive-distribution/9413663273
-designm.ag https://www.flickr.com/photos/designmag/3387776371
-GaBiTo_11 https://www.flickr.com/photos/67259318@N06/6122224855
-ayako https://www.flickr.com/photos/ayk/6960943
-Chris Kuga https://www.flickr.com/photos/126928999@N04/18246792538
-jackoscage https://www.flickr.com/photos/jackoscage/14680573143
+夕方の空：Monstar888 https://www.flickr.com/photos/52335130@N03/5540274534
+夕方の町と鳥：chia ying Yang https://www.flickr.com/photos/enixii/1475578129
+道：zenjiro https://www.flickr.com/photos/zenjiro/5524914063
+道：Toomore Chiang https://www.flickr.com/photos/toomore/20758796004
+公園：Brad.K https://www.flickr.com/photos/stopbits/2819560670
+カラス：monkeywing https://www.flickr.com/photos/colinsite/6743931105
+カモメ：Peter Trimming https://www.flickr.com/photos/peter-trimming/5717134656
+カモメ：Adan Garcia https://www.flickr.com/photos/adangarcia/3477497985
+落ち葉：Kullez https://www.flickr.com/photos/kullez/4002621042
+落ち葉：Michael Gil https://www.flickr.com/photos/msvg/5042118076
+ボール：Nuraishah Bazilah Affandi https://www.flickr.com/photos/gulaley/6598021231
+プリン：DeepBluC https://www.flickr.com/photos/deepsphotos/4763821781
+ドーナツ：Juan Carlos Guijarro Moreno https://www.flickr.com/photos/guijarro85/10298552975
+相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
+台所：Ben Heinrich https://flickr.com/129544501@N02/16518872105
+床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
+草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
+木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
+シロクマ：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/8269137469
+里の山：Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
+天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
+星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
+クジラの尾：Susan Hubbard https://www.flickr.com/photos/northernbc/4324908452
+マグカップ：TheDeliciousLife https://www.flickr.com/photos/thedelicious/4165101137
+皿：Exclusive Distribution https://www.flickr.com/photos/exclusive-distribution/9413663273
+土：designm.ag https://www.flickr.com/photos/designmag/3387776371
+屋上の床：GaBiTo_11 https://www.flickr.com/photos/67259318@N06/6122224855
+ショートケーキ：ayako https://www.flickr.com/photos/ayk/6960943
+戻ってくる波：Chris Kuga https://www.flickr.com/photos/126928999@N04/18246792538
+海の紙：jackoscage https://www.flickr.com/photos/jackoscage/14680573143
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
