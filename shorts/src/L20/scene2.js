@@ -63,5 +63,5 @@ function yama(t,f){const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1f
 function tikyu(x,y,R,q=0){glow(x,y,R*(1.7+.5*q),.35+.3*q,'110,190,255');at(x,y,1,()=>{c.strokeStyle=`rgba(140,210,255,${.25+.4*q})`;c.lineWidth=R*(.05+.06*q);c.beginPath();c.arc(0,0,R*1.07,0,7);c.stroke();const s=R*1.05;c.save();sh(24,12,.5);c.drawImage(IM.earth,-s,-s,s*2,s*2);c.restore()})}
 const hako=(x,y,k)=>at(x,y,k,()=>{paper(()=>c.roundRect(-80,-110,160,110,14),'#7fc9a0',9);c.fillStyle='rgba(255,255,255,.5)';c.beginPath();c.roundRect(-62,-98,28,80,10);c.fill();paper(()=>c.rect(-92,-124,184,22),'#f2b51f',7)});
 // 2人の おきゃくの シロクマ と カブト
-const kuma_=(x,y,w,o={})=>{spr('bear',x,y,w,{id:73,r:o.r||0,fl:o.fl});if(o.kab)kab(x+(o.kx??-.02)*w,y-w*(o.ky??1.02),o.kab,{B:1,fl:1,s:0})};
+const kuma_=(x,y,w,o={})=>{spr('bear',x,y,w,{id:73,...o,r:o.r||0,kab:0});if(o.kab)kab(x+(o.kx??-.02)*w,y-w*(o.ky??1.02),o.kab,{B:1,fl:1,s:0})};
 const hudN_=(a,b,k=1)=>at(400,112,k,()=>{c.save();sh(14,8,.4);c.fillStyle='#fdfbf4';c.beginPath();c.roundRect(-300,-62,600,124,20);c.fill();c.restore();tx(b,0,4,74,RE,{f:DG})});

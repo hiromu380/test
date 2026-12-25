@@ -42,3 +42,27 @@ window.render=t=>{t2=Math.floor(t*12)/12;t2x=t;c.setTransform(1,0,0,1,0,0);c.glo
  for(const[n,x,y,q,col,r]of NAMES)name(t,n,x,y,v_(q)+.1,e_(q)+.3,col,r);finish(window.GR??1);
  for(const q in CUT){const v=CUT[q];if(window.VS0!==undefined&&Math.abs(s_(q)-VS0)<.5)continue;if(v[0]=='w')wipe(t,s_(q),v.slice(2),.42);if(v[0]=='i'){const u=pr(t,s_(q),s_(q)+.45),[,x=960,y=560]=v.split(':');if(u<1&&t>=s_(q)){c.fillStyle='#0c0a10';c.beginPath();c.rect(0,0,W,H);c.arc(+x,+y,1900*eio(u)+1,0,P2,true);c.fill()}}}
  if(!window.NOSUB)sub(t)};
+
+// 紙の シロクマ（手・頭・口が 動く）。第7号からは spr('bear',…) と書くと これが 出る。o: sn ねる、as びっくり、hap にっこり、wk 歩く、aL/aR うで、ay・r・s は 写真と同じ
+const kumaP=(()=>{const kami=(x,y,k,r,parts,face)=>at(x,y,k,()=>{const go=q=>parts((f,fill,line)=>{c.beginPath();f();if(q){c.lineWidth=26;c.lineJoin='round';c.strokeStyle=c.fillStyle='#faf7ee';c.stroke();c.fill()}else{c.fillStyle=fill;c.fill();if(line){c.lineWidth=4;c.strokeStyle=line;c.stroke()}}},q);c.save();sh(18,10);go(1);c.restore();go(0);if(face)face()},r);
+const turn=(x,y,a,f)=>{c.save();c.translate(x,y);c.rotate(a);f();c.restore()};
+const omega=(x,y,w,h,l)=>{c.strokeStyle=INK;c.lineWidth=l;c.lineCap='round';c.beginPath();c.moveTo(x-w,y);c.bezierCurveTo(x-w,y+h,x,y+h,x,y);c.bezierCurveTo(x,y+h,x+w,y+h,x+w,y);c.stroke()};
+const BL='#a9bac6',BW='#eaf1f4';
+function draw(x,y,w,o={}){const tk=!o.sn&&!o.as&&!o.mute&&talk('bear'),s=Math.sin,m=t2>0?1:0,br=m*s(t2*2.2)*4,ht=o.sn?-.10:o.as?.10:m*(s(t2*1.3)*.035+(tk?s(t2*9)*.03:0)),hy=o.sn?-16:o.as?26:br+(tk?-Math.abs(s(t2*11))*10:0),
+ aL=o.aL??(o.sn?2.15:o.as?.9:o.hap?1.9+m*s(t2*10)*.35:tk?1.0+s(t2*7)*.35:.42+m*s(t2*1.6)*.05),aR=o.aR??(o.sn?2.15:o.as?.9:o.hap?1.9-m*s(t2*10)*.35:tk?.55+s(t2*5+1)*.2:.42-m*s(t2*1.6)*.05),bl=m&&t2%4.1<.12;
+ const head=f=>turn(0,-400+hy,ht,f),arm=(P,e,a)=>turn(e*116,-318+br,-e*a,()=>{P(()=>c.roundRect(-40,-34,80,208,40),BW,BL);P(()=>c.ellipse(0,150,45,40,0,0,7),BW,BL)});
+ kami(x,y,w/700,o.r??0,(P,q)=>{if(o.wk!=null)for(const e of[-1,1]){const l=Math.max(0,e*o.wk)*46;P(()=>c.roundRect(e*88-54,-90-l,108,136,44),BW,BL)}for(const e of[-1,1])if(!o.front)arm(P,e,e<0?aL:aR);
+  P(()=>{c.moveTo(-112,-350);c.bezierCurveTo(-190,-250,-226,-60,-150,-14);c.quadraticCurveTo(0,8,150,-14);c.bezierCurveTo(226,-60,190,-250,112,-350);c.closePath()},BW,BL);if(o.back)P(()=>c.ellipse(0,-70,38,34,0,0,7),'#f9fbfa',BL);else P(()=>c.ellipse(0,-128-br*.5,112,112,0,0,7),'#f9fbfa');
+  if(!o.back&&o.wk==null)for(const e of[-1,1]){P(()=>c.ellipse(e*146,-60,74,66,e*.12,0,7),BW,BL);if(!q){P(()=>c.ellipse(e*148,-48,32,25,0,0,7),'#b99a94');for(const d of[-36,0,36])P(()=>c.arc(e*148+d,-93+Math.abs(d)*.22,12,0,7),'#b99a94')}}
+  if(o.front||o.sn||o.hap)for(const e of[-1,1])arm(P,e,e<0?aL:aR);
+  turn(70,-330,.12+m*s(t2*2)*.05,()=>P(()=>c.roundRect(-30,0,60,146,10),'#1f7f86'));
+  P(()=>{c.moveTo(-136,-374);c.quadraticCurveTo(0,-318,136,-374);c.quadraticCurveTo(156,-336,134,-306);c.quadraticCurveTo(0,-246,-134,-306);c.quadraticCurveTo(-156,-336,-136,-374);c.closePath()},'#2b98a0');
+  head(()=>{for(const e of[-1,1]){P(()=>c.arc(e*132,-206,48,0,7),BW,BL);if(!q&&!o.back)P(()=>c.arc(e*132,-204,25,0,7),'#d8b7b0')}P(()=>c.ellipse(0,-104,188,150,0,0,7),BW,BL);if(!q&&!o.back)P(()=>c.ellipse(0,-58,92,70,0,0,7),'#fdfefd')})
+ },()=>{turn(70,-330,.12+m*s(t2*2)*.05,()=>{c.fillStyle='#f3ead2';c.fillRect(-30,96,60,14);c.fillRect(-30,120,60,8)});if(!o.back)head(()=>{
+  for(const e of[-1,1]){const X=e*84,Y=-128;if(o.sn||o.as)pen([[X+e*24,Y-20],[X-e*20,Y],[X+e*24,Y+20]],10,INK,1,840+e);else if(o.hap||bl)pen([[X-19,Y+8],[X,Y-10],[X+19,Y+8]],9,INK,1,842+e);else{c.fillStyle=INK;c.beginPath();c.ellipse(X,Y,13,17,0,0,7);c.fill();c.fillStyle='#fff';c.beginPath();c.arc(X+4,Y-7,5,0,7);c.fill()}c.fillStyle='rgba(235,120,100,.3)';c.beginPath();c.ellipse(e*128,-84,24,15,0,0,7);c.fill()}
+  c.fillStyle='#2a2730';c.beginPath();c.ellipse(0,-94,34,23,0,0,7);c.fill();c.fillStyle='rgba(255,255,255,.55)';c.beginPath();c.ellipse(-9,-101,10,5,-.3,0,7);c.fill();
+  const op=o.sn?34:o.as?44:o.op?20:tk?8+Math.abs(s(t2*13))*18:0;if(op){c.fillStyle='#7c2a2a';c.strokeStyle=INK;c.lineWidth=5;c.beginPath();c.ellipse(0,-42+op*.35,o.sn?30:26,op,0,0,7);c.fill();c.stroke();c.fillStyle='#e58a86';c.beginPath();c.ellipse(0,-42+op*.95,17,op*.32,0,0,7);c.fill()}else omega(0,-56,27,19,7)})})}
+return draw})();
+// くまの 手の 位置。e: -1 左／1 右、a: うでの角度（aL・aR と 同じ値）
+const paw=(x,y,w,e,a)=>[x+e*(116+150*Math.sin(a))*w/700,y+(150*Math.cos(a)-318)*w/700];
+if(+location.hash.slice(2)>=7&&location.hash!='#L25'){const spr0=spr;spr=(n,x,y,w,o={})=>{if(n!='bear')return spr0(n,x,y,w,o);const{ay=1,r=0,fl,id,b,sy,...p}=o;at(x,y,1,()=>kumaP(0,(1-ay)*w*.93,w,p),r+jit(id||w,.008))}}

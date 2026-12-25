@@ -186,7 +186,7 @@ const KEY={
  // ---- 9. もどる ----
  j0(t){const u=t-s_('j0');if(u<1.5)mawasu(t,s_('j0')+.1,s_('j0')+1.4,-273,ondo(s_('j0')+1.5),{bg:'navy'});else{const T=ondo(t);go(t,[...ALL,'kuroi'],{m:u>4?'wow':'flat',aL:.3,aR:.3},{k:.94,ko:{dx:-60},lit:u>4.6?1:0,z0:1.1,z1:1,u:pr(u,1.5,6),f2:()=>{const a=cl((T+225)/20)*cl((-60-T)/60);if(a>0)fade(a,()=>{for(let i=0;i<22;i++){const q=(t*.75+hash(i))%1;puff(hash(i+7)*2000-40,mix(960,60,q),40+130*q,i+100)}})}})}},
  j1(t){shout(t,{aL:2.9,aR:2.9,m:'ok'})},
- j2(t){const u=pr(t,s_('j2'),s_('j2')+3);kaeri(t,['capy','inu','peng','kuroi'],()=>spr('bear',mix(1500,1900,u),1000-Math.abs(Math.sin(t*6))*16,560,{id:824,fl:1}))},
+ j2(t){const u=pr(t,s_('j2'),s_('j2')+3);kaeri(t,['capy','inu','peng','kuroi'],()=>spr('bear',mix(1500,1900,u),1000-Math.abs(Math.sin(t*6))*16,560,{id:824,wk:Math.sin(t*6),aL:2.3+Math.sin(t*9)*.3,aR:.42+Math.sin(t*6)*.3}))},
  j3(t){const u=pr(t,s_('j3'),s_('j3')+2.6);kaeri(t,['capy','inu','kuroi'],()=>{const x=mix(330,0,u);spr('pengK',x,1000-Math.abs(Math.sin(t*7))*10,250,{id:823,r:Math.sin(t*7)*.07})})},
  j4(t){const u=pr(t,s_('j4'),nx_('j4'));kaeri(t,['kuroi'],()=>{spr('capS',mix(420,-300,u),1000-Math.abs(Math.sin(t*6))*12,560,{id:820});spr('inuS',mix(1300,2200,u*u),1000-Math.abs(Math.sin(t*12))*70,330,{id:822,fl:1})})},
  j5(t){near(t,['kuroi'],{m:'ok',aL:1.6,aR:.5},{ko:{dx:-120,kx:90},cy:620,z0:1.35})},

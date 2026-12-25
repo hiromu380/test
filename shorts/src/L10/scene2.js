@@ -39,7 +39,7 @@ function ki(x,y,k,o={}){at(x,y,k,()=>{shd(0,6,520,.35);paper(()=>{c.moveTo(-44,1
 const KX=1560,KY=905,KK=.98,AK=[KX+206*KK,KY-690*KK];    // 木の場所と、赤い風船の場所
 function koen(t,f,o={}){c.drawImage(IM.skyd,-900,-1300,W+1800,1900);const e=()=>{c.beginPath();c.moveTo(-300,1300);for(let i=0;i<=50;i++)c.lineTo(-300+i*50,-168+hash(i+17)*16);c.lineTo(2220,1300);c.closePath()};c.save();sh(22,-8,.3);c.fillStyle='#faf7ee';e();c.fill();c.restore();c.save();c.translate(0,10);e();c.clip();c.drawImage(IM.parkB,-250,-200,2430,1370);c.restore();if(o.b)o.b();if(o.ki!==0)ki(KX,KY,KK,{rd:o.rd??(t>=s_('a6'))});if(f){c.save();c.translate(0,-62);f();c.restore()}}
 // シロクマの風船屋
-const miseX=430;function mise(t,x=miseX){taba(t,x+190,760,130,16,{len:120,ph:2,r:60});spr('bear',x,975-(talk('bear')?Math.abs(Math.sin(t2*13))*12:0),470,{id:824});note(['ふうせん'],x-20,966,50,{bg:'#ffe58a',r:-.03,tape:0})}
+const miseX=430;function mise(t,x=miseX){taba(t,x+190,760,130,16,{len:120,ph:2,r:60});spr('bear',x,975,470,{id:824,aR:1.5});note(['ふうせん'],x-20,966,50,{bg:'#ffe58a',r:-.03,tape:0})}
 // ---- 空 ----
 const SKC=[[0,[86,158,226],[206,232,248]],[3,[52,124,212],[186,220,246]],[8,[18,66,160],[134,184,234]],[15,[8,30,96],[90,140,212]],[22,[4,10,40],[50,92,172]],[30,[1,2,9],[20,44,110]]];
 const skyK=h=>{let i=0;while(i<SKC.length-2&&h>SKC[i+1][0])i++;const u=cl((h-SKC[i][0])/(SKC[i+1][0]-SKC[i][0]));return[1,2].map(k=>`rgb(${SKC[i][k].map((v,j)=>Math.round(mix(v,SKC[i+1][k][j],u)))})`)};
