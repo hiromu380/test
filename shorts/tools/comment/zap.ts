@@ -35,6 +35,14 @@ function findQuestion(title: string, description: string): string {
   return descKey ? (SHORT[BY_DESCRIPTION[descKey]] ?? "") : "";
 }
 
+// 日本語をそのまま送ると Zapier で「'snippet'」という失敗になる（2026-12-25 17:01）。\uXXXX に直して送る
+function asciiJson(value: unknown): string {
+  return JSON.stringify(value).replace(
+    /[\u007f-\uffff]/g,
+    (c) => "\\u" + c.charCodeAt(0).toString(16).padStart(4, "0"),
+  );
+}
+
 const workflow = defineDurable({
   name: "youtube-first-comment",
   inputSchema: InputSchema,
@@ -77,9 +85,10 @@ const workflow = defineDurable({
           inputs: {
             fail_on_errors: true,
             method: "POST",
-            url: `${API}?part=snippet`,
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({
+            url: API,
+            querystring: { part: "snippet" },
+            headers: { "Content-Type": "application/json; charset=utf-8" },
+            body: asciiJson({
               snippet: { videoId: video.id, topLevelComment: { snippet: { textOriginal: text } } },
             }),
           },
