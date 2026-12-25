@@ -24,3 +24,10 @@ for l in script.LINES:
 print('■4 家具・道具・乗り物を自分で描いた関数（字幕なしの大きい絵で、名前を知らない人が見て何かわかるか）')
 print('  ',' '.join(sorted(set(re.findall(r'(?:function |const )(\w+)=?\(?(?:\(?[xyut],)',code)))))
 print('■5 穴・ドア・窓・傷・口を描く所：付いている物の面の中にあるか、床や机にはみ出していないか → 大きい絵で見る')
+# 字幕の長さ：29文字ぶんをこえると画面の外に出る（12/25 第21号で見つけた）
+def _w():
+    import re as _r,unicodedata as _u,importlib.util as _i,sys as _s
+    R_=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'..','..');p=_i.spec_from_file_location('s_',f'{R_}/src/{_s.argv[1]}/script.py');Z_=_i.module_from_spec(p);p.loader.exec_module(Z_)
+    W=lambda s:sum(1 if _u.east_asian_width(c) in 'WFA' else .6 for c in _r.sub(r'[\[\]]','',s) if c!=' ')+.3*s.count(' ')
+    x=[s for l in Z_.LINES for s in l[1] if W(s)>29];print('■字幕が長すぎる行（画面の外に出る）：',x or 'なし')
+_w()
