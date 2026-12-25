@@ -25,7 +25,7 @@
 5:14 ひとりで、さかあがり
 5:42 365日目の日曜日
 6:42 月曜日が来ます
-7:30 つぎの日
+7:34 つぎの日
 
 ▼登場人物
 もしも：苦情を言う人（VOICEVOX:四国めたん）
@@ -71,8 +71,6 @@ Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
 Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
 Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
 Susan Hubbard https://www.flickr.com/photos/northernbc/4324908452
-Satoshi KINOKUNI https://www.flickr.com/photos/nikunoki/21324727281
-Ian Hong https://www.flickr.com/photos/99133032@N06/16038193569
 TheDeliciousLife https://www.flickr.com/photos/thedelicious/4165101137
 Exclusive Distribution https://www.flickr.com/photos/exclusive-distribution/9413663273
 designm.ag https://www.flickr.com/photos/designmag/3387776371

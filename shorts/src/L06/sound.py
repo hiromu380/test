@@ -58,7 +58,7 @@ cut_('f12');M_(tu.run,s('f12')+.02,.6,s('f13')+.05,2);steps(s('f12')+.05,s('f13'
 cut_('f15');off('f15',v('f16')-.05,.36);hei('f15');pop(v('f15')+1.,450);jetq=m['f15b'];whoosh(jetq-.1,1.,.5);pop(jetq+.4,480);cut_('f16');boom(v('f16')-.05,.8);cut_('f17');off('f17',e('f17')+.2,.36);cut_('f18');boom(v('f18')-.05,1.)
 # 8 動かす
 M_(tu.alone,s('g1')+.05,.7,v('g4')-.2,5,fade=.4);cut_('g2');hei('g2');cut_('g3');cut_('g4');thud(m['p2'],1.1);powerup(m['p2'],.8,.25)
-cut_('g5');wind(v('g5')+.45,v('g5')+1.7,.12);thud(v('g5')+.35,1.1);tick(e('g5')+.5,v('g9')-.1,.2);cut_('g6');M_(tu.eve,v('g6')-.1,.38,v('g9')-.1,6,fade=.1);cut_('g8');cut_('g9');boom(v('g9')-.05,.8);tap(v('g9')+.1,.6,200);M_(tu.eve,e('g9')+.05,.42,v('g12')-.3,8,2,fade=.1);tick(e('g9')+.3,v('g12')-.3,.14);cut_('g11','g12')
+cut_('g5');wind(v('g5')+.45,v('g5')+1.7,.12);thud(v('g5')+.35,1.1);tick(e('g5')+.5,v('g9')-.1,.2);cut_('g6');M_(tu.eve,v('g6')-.1,.38,v('g9')-.1,6,fade=.1);cut_('g8');cut_('g9');boom(v('g9')-.05,.8);tap(v('g9')+.1,.6,200);M_(tu.eve,e('g9')+.05,.42,v('g12')-.3,8,2,fade=.1);tick(e('g9')+.3,v('g12')-.3,.14);cut_('g11','g12');cut_('g12b')
 q=s('g13');cut_('g13');M_(tu.grand,q+.05,1.05,v('g15')-.1,10,fade=.3);[tap(q+.78+j*.25,.6-.12*j,260) for j in range(3)];tap(q+1.85,.4,300);tap(q+3.7,.4,300);[bark(q+2.3+j*.45,.35) for j in range(2)];wind(q,s('g15'),.10);cut_('g15');boom(v('g15')-.05,.6);cut_('g16');M_(tu.eve,s('g16')+.05,.34,e('g16')+.1,2);hei('g16')
 cut_('g18');thud(m['stamp0'],.0001);cues['stampT']=e('g18')+.25;thud(e('g18')+.25,1.1);cut_('g19');boom(v('g19')-.05,1.)
 # 9 つぎの日

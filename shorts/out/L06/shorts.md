@@ -45,8 +45,6 @@
 天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
 クジラの尾：Susan Hubbard https://www.flickr.com/photos/northernbc/4324908452
-犬：Satoshi KINOKUNI https://www.flickr.com/photos/nikunoki/21324727281
-犬の顔：Ian Hong https://www.flickr.com/photos/99133032@N06/16038193569
 マグカップ：TheDeliciousLife https://www.flickr.com/photos/thedelicious/4165101137
 皿：Exclusive Distribution https://www.flickr.com/photos/exclusive-distribution/9413663273
 土：designm.ag https://www.flickr.com/photos/designmag/3387776371
@@ -105,8 +103,6 @@ https://creativecommons.org/licenses/by/2.0/
 天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
 クジラの尾：Susan Hubbard https://www.flickr.com/photos/northernbc/4324908452
-犬：Satoshi KINOKUNI https://www.flickr.com/photos/nikunoki/21324727281
-犬の顔：Ian Hong https://www.flickr.com/photos/99133032@N06/16038193569
 マグカップ：TheDeliciousLife https://www.flickr.com/photos/thedelicious/4165101137
 皿：Exclusive Distribution https://www.flickr.com/photos/exclusive-distribution/9413663273
 土：designm.ag https://www.flickr.com/photos/designmag/3387776371
@@ -164,8 +160,6 @@ https://creativecommons.org/licenses/by/2.0/
 天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
 クジラの尾：Susan Hubbard https://www.flickr.com/photos/northernbc/4324908452
-犬：Satoshi KINOKUNI https://www.flickr.com/photos/nikunoki/21324727281
-犬の顔：Ian Hong https://www.flickr.com/photos/99133032@N06/16038193569
 マグカップ：TheDeliciousLife https://www.flickr.com/photos/thedelicious/4165101137
 皿：Exclusive Distribution https://www.flickr.com/photos/exclusive-distribution/9413663273
 土：designm.ag https://www.flickr.com/photos/designmag/3387776371
