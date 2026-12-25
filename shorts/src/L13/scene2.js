@@ -1,5 +1,5 @@
 // 第13号「流しそうめんで 地球1周」の部品
-window.MATX='niwJ takeF menT snwM sabE takT hakoD earthN hall skyd skye dawn starN wood fuji camel gullW sea1 seaE1 moon trainS bldA bldB bldC bldD trainF cldT snowD lawn plate'.split(' ');
+window.MATX='niwJ takeF menT snwM sabE takT hakoD earthN hall skyd skye dawn starN wood fuji sea1 seaE1 moon trainS bldA bldB bldC bldD trainF cldT snowD lawn plate'.split(' ');
 const EPNO='第13号',SK={};
 const SHM='o1 o3 a7 a11 a12 b5 b8 b13 c2 c5 c10 c20 d9 d13 d16 e4 e8 e17 e20 f5 f13 g8 g16 h7 h13 h14 h16 j8 k4';
 const Z=k=>t2x-s_(k),kuro=(t,x=1560,y=300,k=.5)=>{const i=S.findIndex((s,n)=>t>=s&&t<E[n]);if(i>=0&&LN[i][0]=='clerk'&&t>=TM['v'+i]-.12)clerkS(x,y-(1-back(pr(t,TM['v'+i]-.12,TM['v'+i]+.12)))*520,k)};

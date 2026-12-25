@@ -58,8 +58,6 @@
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
 ドーナツ：Timothy Vollmer https://www.flickr.com/photos/sixteenmilesofstring/9705074574
-すわるネコ：Adam D. https://www.flickr.com/photos/adam10414/4984629727
-ねているネコ：Miran  Rijavec https://www.flickr.com/photos/miran/2286461712
 仮設トイレ：Anthony Easton https://www.flickr.com/photos/pinkmoose/1299478016
 テント：Jelle Vandebeeck https://www.flickr.com/photos/jellevandebeeck/697126180
 広い地面：turbulentflow https://www.flickr.com/photos/turbulentflow/12184470586

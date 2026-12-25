@@ -12,8 +12,8 @@ PG=dict(niwaS='8491629579',fern2='347096311',tonD='110780058',haneA='110780058',
 nekoS='4984629727',zou='5392396404',dogR='9455989556',nekoT='4984629727',gullW='4133597665',nekoU='4984629727',nekoY='2286461712',nekoZ='2286461712',iceC='5229531953',ikeT='15894427780',boatR='19362234498',maguro='15180866664',turt='6192803976',dumpY='14229840535',yakan='7783665828',tokage='2733393225',tokaR='2733393225',trainF='6484988757',trainM='15778986634',trainS='15778986634',camel='2254528745',camelF='7180195871',fuji='188026792',dune='17279726545',snowD='4139580378',snowN='4139580378',snowE='4139580378',sponge='3980268742',marsG='2816811574',cldT='16883959683',cldJ='2675714838',cldN='6011222366',moonG='3088247128',ballY='6598021231',leafO='5042118076',leafY='4002621042',pud='4763821781',rockA='176928302',rockB='9440190161',nekoB='208259954',inuS='8347673287',inuF='16038193569',pengK='126255671',capS='2985606227',parkB='3530763547',town1='4983149143',town2='526518660',field2='15439841102',cumI='2675714838',balP='225833750')
 if EP>='L07':
     for n in('bear','pud','berry'):OLD.pop(n,0);PG.pop(n,0)   # 第7号からは 紙の絵（kit2.js）
-KAMI='capS inuS inuF pengK nekoB hen niwaT nekoT gullW arai zou turt sunfish mola maguro shark'.split() if EP in('L08','L09','L10','L15','L16','L18','L19','L20') else []   # 動物も 紙の絵の号（kit2.js の KAMI_NO と そろえる）
-if EP=='L20':KAMI+='kabu kabuB kabuT kingyo semi tonD haneA kaA youT'.split()   # 虫も 紙の絵（L20/scene2.js）
+KAMI='capS capyA capyB inuS inuF dogR pengK nekoB nekoT nekoU nekoY nekoZ hen niwaT gullW arai zou turt sunfish mola maguro shark chiA chiS kameL camel kamoS tokaR cowS usiC tona tubaA'.split() if EP>='L08' else []   # 動物も 紙の絵（kit2.js の DOB と そろえる）
+if EP in('L20','L22'):KAMI+='kabu kabuB kabuT kingyo semi tonD haneA kaA youT'.split()   # 虫も 紙の絵（kit2.js）
 for n in KAMI:OLD.pop(n,0);PG.pop(n,0)
 FREE='bear pud berry cream kraft navy desk hill hill2 earth earthN moon moonL'.split()+KAMI   # 自分で作った紙・NASA
 o=[];seen=set()

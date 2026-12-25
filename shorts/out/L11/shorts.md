@@ -21,7 +21,6 @@
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
 さつまいもの皮：Mike Licht https://www.flickr.com/photos/notionscapital/10894990276
 消火器：Steve Simpson https://www.flickr.com/photos/commercialdivingequipment/6005057608
-とぶネコ：Chika Watanabe https://www.flickr.com/photos/chikawatanabe/5433830031
 天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
 天の川のある夜空：Sergio.Poppi https://www.flickr.com/photos/orsobruco/2818595218
 船の かべの金属：DaveBleasdale https://www.flickr.com/photos/sidelong/16432778786
@@ -29,7 +28,6 @@
 赤い砂漠：Parker Knight https://www.flickr.com/photos/rocketboom/2816811574
 岩のかべ：Justin Clements https://www.flickr.com/photos/giustino/176928302
 岩のかべ：Mike Bean https://www.flickr.com/photos/38226774@N00/9440190161
-ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
@@ -58,7 +56,6 @@ https://creativecommons.org/licenses/by/2.0/
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
 さつまいもの皮：Mike Licht https://www.flickr.com/photos/notionscapital/10894990276
 消火器：Steve Simpson https://www.flickr.com/photos/commercialdivingequipment/6005057608
-とぶネコ：Chika Watanabe https://www.flickr.com/photos/chikawatanabe/5433830031
 天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
 天の川のある夜空：Sergio.Poppi https://www.flickr.com/photos/orsobruco/2818595218
 船の かべの金属：DaveBleasdale https://www.flickr.com/photos/sidelong/16432778786
@@ -66,7 +63,6 @@ https://creativecommons.org/licenses/by/2.0/
 赤い砂漠：Parker Knight https://www.flickr.com/photos/rocketboom/2816811574
 岩のかべ：Justin Clements https://www.flickr.com/photos/giustino/176928302
 岩のかべ：Mike Bean https://www.flickr.com/photos/38226774@N00/9440190161
-ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
@@ -95,7 +91,6 @@ https://creativecommons.org/licenses/by/2.0/
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
 さつまいもの皮：Mike Licht https://www.flickr.com/photos/notionscapital/10894990276
 消火器：Steve Simpson https://www.flickr.com/photos/commercialdivingequipment/6005057608
-とぶネコ：Chika Watanabe https://www.flickr.com/photos/chikawatanabe/5433830031
 天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
 天の川のある夜空：Sergio.Poppi https://www.flickr.com/photos/orsobruco/2818595218
 船の かべの金属：DaveBleasdale https://www.flickr.com/photos/sidelong/16432778786
@@ -103,7 +98,6 @@ https://creativecommons.org/licenses/by/2.0/
 赤い砂漠：Parker Knight https://www.flickr.com/photos/rocketboom/2816811574
 岩のかべ：Justin Clements https://www.flickr.com/photos/giustino/176928302
 岩のかべ：Mike Bean https://www.flickr.com/photos/38226774@N00/9440190161
-ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/

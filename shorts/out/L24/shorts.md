@@ -22,8 +22,6 @@
 庭：Number 10 https://www.flickr.com/photos/number10gov/8491629579
 シダの森：Leigh Blackall https://www.flickr.com/photos/leighblackall/347096311
 へや：Salvation Army USA West https://www.flickr.com/photos/tsausawest/8655866982
-イヌ：Kipp Jones https://www.flickr.com/photos/kippster/9455989556
-すわるネコ：Adam D. https://www.flickr.com/photos/adam10414/4984629727
 公園：Pat (Cletch) Williams https://www.flickr.com/photos/cletch/3530763547
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
@@ -31,8 +29,6 @@
 木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
 夜の空：Iñaki de Bilbao https://www.flickr.com/photos/inakidebilbao/11195668525
 昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
-ニワトリ：Miguel Balles Teros https://www.flickr.com/photos/faustografia/8548198871
-カピバラ：Roberto Verzo https://www.flickr.com/photos/verzo/2985606227
 家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/

@@ -1,0 +1,4 @@
+import {createRequire} from 'node:module';import {readFileSync} from 'node:fs';import path from 'node:path';import {pathToFileURL} from 'node:url';
+const {chromium}=createRequire(import.meta.url)('playwright'),root=process.cwd(),EP=process.argv[2],A=process.argv[3].split(','),tm=JSON.parse(readFileSync(path.join(root,'build',EP,'timing.json')));
+const br=await chromium.launch({args:['--allow-file-access-from-files']}),p=await br.newPage();await p.goto(pathToFileURL(path.join(root,'src/long/long.html')).href+'#'+EP);await p.evaluate(([t,s])=>setup(t,s),[tm,'']);
+console.log(await p.evaluate(A=>{let H=new Set;for(const n of A)if(IM[n]){const m=IM[n];Object.defineProperty(IM,n,{get:()=>{H.add(n);return m},configurable:true})}const o=[];for(const k in TM.id){const i=TM.id[k];H=new Set;const t=S[i]+(E[i]-S[i])*.6;try{render(t)}catch(e){o.push('ERR '+k+e.message)}if(H.size)o.push(k+' '+t.toFixed(2)+' '+[...H].join('+'))}return o.join('\n')},A));await br.close();

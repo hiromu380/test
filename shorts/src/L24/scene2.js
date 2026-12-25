@@ -1,5 +1,5 @@
 // 第24号「恐竜を 飼いたい」の部品
-window.MATX='nikuA wara niwaS heyaR floorW parkB house cakeP hen niwaT dogR dog nekoT nekoZ capyA capyB kameL skyd skyn starN lawn wood fern fern2 earth mway moonL roomK'.split(' ');
+window.MATX='nikuA wara niwaS heyaR floorW parkB house cakeP skyd skyn starN lawn wood fern fern2 earth mway moonL roomK'.split(' ');
 const EPNO='第24号',SK={};
 const SHM='o1 a3 a6 b5 b10 c6 d5 e1 e4 e19 f3 e2a';
 function fig(x,y,k,d={}){doll(x,y,k,{m:'ok',aL:.2,aR:.2,...d})}
@@ -51,7 +51,7 @@ const michi=(X,o={})=>{const y=o.y??800,i0=Math.floor(X/52)-1,p=()=>{c.beginPath
 const hud=(s,q=1)=>hudN_('',s,q);
 // どうぶつ。みんな 右むきに そろえる
 const FLP={kameL:1,capyA:1,capyB:1,nekoZ:1,chiA:1,zou:1,crab:0,dogR:0,hen:0,nekoT:0};
-const ani=(n,x,y,w,o={})=>{shd(x,y+4,w*.9,.28);spr(n,x,y+(o.h||0),w,{id:o.id||w+3,r:o.r||0,fl:o.l?!FLP[n]:!!FLP[n],ay:o.ay})};
+const ani=(n,x,y,w,o={})=>{shd(x,y+4,w*.9,.28);spr(n,x,y+(o.h||0),w,{wk:n=='dogR'||n=='hen'?(o.h?t2x*16:undefined):undefined,id:o.id||w+3,r:o.r||0,fl:o.l?!FLP[n]:!!FLP[n],ay:o.ay})};
 // 運動会の 会場
 const HC=['#d9523b','#f2b51f','#2f7f86','#fbf0cf','#4a78c8'];
 const hata=(X=0,y=70,q=0)=>{const n0=Math.floor(X/150)-1;const P=i=>[i*150-60-X,y+Math.sin((((i%5)+5)%5)/5*Math.PI)*46];for(let i=n0;i<n0+17;i++){const a=P(i),b=P(i+1);line([a,b],6,'#f3ecdb');at((a[0]+b[0])/2,(a[1]+b[1])/2,1,()=>paper(()=>{c.moveTo(-42,0);c.lineTo(42,0);c.lineTo(0,84);c.closePath()},HC[((i%5)+5)%5],7),Math.sin(t2*2+i)*.08+q*Math.sin(t2x*20+i)*.7)}};

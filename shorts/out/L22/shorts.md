@@ -18,18 +18,11 @@
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
 蚊が花粉をはこぶランのなかま：Forest Service Northern Region https://www.flickr.com/photos/fsnorthernregion/14708713672
-トナカイ：Chris Robertshaw https://www.flickr.com/photos/chrisrobertshaw/1803123947
-北の原っぱ：Robin McConnell https://www.flickr.com/photos/robinmcconnell/6269955182
 アイスランドの花畑：tsduff https://www.flickr.com/photos/48303796@N00/329588863/
 南極の海：amanderson2 https://www.flickr.com/photos/amanderson/533694743
-とんでいるツバメ：USFWS - Pacific Region https://www.flickr.com/photos/usfwspacific/5697247509
-トンボ：Morten Liebach https://www.flickr.com/photos/morten_liebach/110780058
-牛と うんちの山：RikkisRefuge Other https://www.flickr.com/photos/rikkisrefugeother/16598088979
 森の池：alpha6006 https://www.flickr.com/photos/alpha6studios/5740804257
 ひまわり：peachberry98 https://www.flickr.com/photos/24334583@N06/2328808401
 いけがき：Morgan Kern https://www.flickr.com/photos/morgan_kern/19502448796
-カ：Peter Stevens https://www.flickr.com/photos/nordique/12917268694
-牛：U.S. Department of Agriculture https://www.flickr.com/photos/usdagov/16802162424
 扇風機：hobvias sudoneighm https://www.flickr.com/photos/striatic/1006382
 へや：Salvation Army USA West https://www.flickr.com/photos/tsausawest/8655866982
 雪の原：David~O https://www.flickr.com/photos/8106459@N07/4139580378

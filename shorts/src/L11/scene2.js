@@ -1,5 +1,5 @@
 // 第11号「宇宙で うごけない」の舞台と小道具
-window.MATX='skinI exS spcA spcB hullT panL starN bear nekoB rockA rockB flashl marsG moonG galA tail wood smk'.split(' ');
+window.MATX='skinI exS spcA spcB hullT panL starN bear rockA rockB flashl marsG moonG galA tail wood smk'.split(' ');
 const EPNO='第11号',SK={};
 const SHM='a2 a5 a9 a14 a21 b6 b8 c1 c10 c15 c19 c20 d9 e1 e5 e9 e11 e16 e20 f8 f9 f11 g3 g7 g9 h4e h13 h21 h23 h25 j10 j17 k2 k5';
 const kuro=(t,x=1560,y=300,k=.5)=>{const i=S.findIndex((s,n)=>t>=s&&t<E[n]);if(i>=0&&LN[i][0]=='clerk'&&t>=TM['v'+i]-.12)clerkS(x,y-(1-back(pr(t,TM['v'+i]-.12,TM['v'+i]+.12)))*520,k)};

@@ -1,5 +1,5 @@
 // 第14号「水の上を 歩きたい」の部品
-window.MATX='tokaR ikeJ ikeM ikeT ikeW ikeMW ikeA koriT kamoS tokage chiS dumpY sakR ballY lawn wood town2 parkB bldA bldB bldC bldD trainF sea1 seaE1 skyd skye dawn starN moonG moonL earthN leafO leafY leafG hill snowD cldT rope'.split(' ');
+window.MATX='ikeJ ikeM ikeT ikeW ikeMW ikeA koriT dumpY sakR ballY lawn wood town2 parkB bldA bldB bldC bldD trainF sea1 seaE1 skyd skye dawn starN moonG moonL earthN leafO leafY leafG hill snowD cldT rope'.split(' ');
 const EPNO='第14号',SK={};
 const SHM='o1 o3 a8 a13 a17 b2 b6 b9 b15 c4 c8 c17 x7 x9 x14 d3 d10 d15 d17 e1 e13 e15 f3 f12 f16 g12 g16 h12b h14';
 const Z=k=>t2x-s_(k),kuro=(t,x=1560,y=300,k=.5)=>{const i=S.findIndex((s,n)=>t>=s&&t<E[n]);if(i>=0&&LN[i][0]=='clerk'&&t>=TM['v'+i]-.12)clerkS(x,y-(1-back(pr(t,TM['v'+i]-.12,TM['v'+i]+.12)))*520,k)};
@@ -62,7 +62,7 @@ function kiro(x0,x1,y,h=64,o={}){paper(()=>{c.moveTo(x0,y-h);c.lineTo(x1-h*1.2,y
 const asiX=wk=>[Math.sin(.06+wk)*122,(1-Math.cos(.06+wk))*122];
 function bkutu(x,y,k,t,on=1,wk=0){const[ax,ay]=asiX(wk);for(const e of[-1,1])at(x+e*(30+ax)*k,y-ay*k,k,()=>{if(on)for(let i=0;i<4;i++){const q=(t*7+i/4)%1;fade(1-q,()=>disc(-30-q*70,-6+(hash(i)-.5)*20,18-10*q,['#ffb13a','#ff7a2a'][i%2],0.01))}paper(()=>c.roundRect(-34,-34,82,34,14),'#c8402e',9);c.fillStyle='#ffd84a';c.fillRect(-30,-14,72,7)})}
 // トカゲが走る
-function toka(x,y,k,t){const q=Math.sin(t*22),hx=x-20*k,hy=y-150*k;for(const e of[-1,1])line([[hx,hy],[hx+(40+e*q*70)*k,y-84*k],[hx+(-6+e*q*100)*k,y-10*k]],26*k,e<0?'#3f5a34':'#5f7c42');spr('tokaR',hx-105*k,hy+96*k,640*k,{r:-.10+Math.sin(t*22)*.02,id:31})}
+function toka(x,y,k,t){const q=Math.sin(t*22),hx=x-20*k,hy=y-150*k;for(const e of[-1,1])line([[hx,hy],[hx+(40+e*q*70)*k,y-84*k],[hx+(-6+e*q*100)*k,y-10*k]],26*k,e<0?'#4f8a3c':'#6fae52');spr('tokaR',hx-105*k,hy+96*k,640*k,{r:-.10+Math.sin(t*22)*.02,id:31})}
 // ボウルの片栗粉。u: てを入れた深さ、m: かたい
 function bouru(x,y,k,f){at(x,y,k,()=>{shd(0,150,900,.35);if(f){c.save();c.beginPath();c.rect(-900,-1200,1800,1290);c.clip();f();c.restore()}paper(()=>{c.moveTo(-360,-60);c.quadraticCurveTo(-330,150,-150,160);c.lineTo(150,160);c.quadraticCurveTo(330,150,360,-60);c.closePath()},'#4a7fb0',18);c.fillStyle='#faf7ee';c.beginPath();c.ellipse(0,-60,368,74,0,0,Math.PI);c.fill();c.fillStyle='#e9e2d2';c.beginPath();c.ellipse(0,-62,340,58,0,0,Math.PI);c.fill();c.fillStyle='#4a7fb0';c.beginPath();c.moveTo(-352,-50);c.quadraticCurveTo(0,80,352,-50);c.quadraticCurveTo(320,40,0,60);c.quadraticCurveTo(-320,40,-352,-50);c.fill()})}
 // 月の上の 池とドーム

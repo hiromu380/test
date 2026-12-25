@@ -52,9 +52,6 @@
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
 池：Ladislav Boháč https://www.flickr.com/photos/56013034@N07/15894427780
-カモ：Elma https://www.flickr.com/photos/24710622@N05/3710477146
-トカゲ（バシリスク。しっぽは描きたし）：Dave Pape https://www.flickr.com/photos/dpape/2733393225
-チーター：Jim Bowen https://www.flickr.com/photos/jamiedfw/3799619174
 ダンプ：blastpaintrestore https://www.flickr.com/photos/blastpaintrestore/14229840535
 さくら：tenaciousme https://www.flickr.com/photos/tenaciousme/437395026
 街のビル：Janine https://www.flickr.com/photos/geishabot/2297114345

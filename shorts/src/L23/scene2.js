@@ -1,5 +1,5 @@
 // 第23号「音の速さで 走りたい」の部品
-window.MATX='chiA kameL roadF umiB mameB fuusB roadS zou capyA capyB nekoT nekoZ dogR hen crab trainS skyd skyn starN lawn heyaR floorW wood sand parkB'.split(' ');
+window.MATX='roadF umiB mameB fuusB roadS trainS skyd skyn starN lawn heyaR floorW wood sand parkB'.split(' ');
 const EPNO='第23号',SK={};
 const SHM='o1 a3 a7 b7 b17 c3 d0 d5 d6 e9 e14 f3 g5';
 function fig(x,y,k,d={}){doll(x,y,k,{m:'ok',aL:.2,aR:.2,...d})}
@@ -53,7 +53,7 @@ const hud=(s,q=1)=>hudN_('',s,q);
 const oto=(x,y,k,o={})=>at(x,y,k,()=>{if(o.fl)c.scale(-1,1);const col=o.col||'#2f7f86';paper(()=>{c.rect(34,-190,20,176);c.moveTo(34,-190);c.quadraticCurveTo(60,-150,104,-126);c.quadraticCurveTo(112,-90,92,-64);c.quadraticCurveTo(92,-108,54,-124);c.closePath()},col,10);paper(()=>c.ellipse(0,0,62,46,-.25,0,7),col,11);for(const e of[-1,1]){c.fillStyle='#fff';c.beginPath();c.arc(e*20-4,-6,14,0,7);c.fill();c.fillStyle='#1a1a22';c.beginPath();c.arc(e*20-4+(o.dx??5),-4+(o.dy||0),7,0,7);c.fill()}if(o.m=='o'){c.fillStyle='#1a1a22';c.beginPath();c.ellipse(0,22,8,9,0,0,7);c.fill()}else curve([[-14,18],[-2,25],[10,18]],5,'#fff6d8')},(o.r||0)+Math.sin(t2*6+x*.01)*.05);
 // どうぶつ。みんな 右むきに そろえる
 const FLP={kameL:1,capyA:1,capyB:1,nekoZ:1,chiA:1,zou:1,crab:0,dogR:0,hen:0,nekoT:0};
-const ani=(n,x,y,w,o={})=>{shd(x,y+4,w*.9,.28);spr(n,x,y+(o.h||0),w,{id:o.id||w+3,r:o.r||0,fl:o.l?!FLP[n]:!!FLP[n],ay:o.ay})};
+const ani=(n,x,y,w,o={})=>{shd(x,y+4,w*.9,.28);spr(n,x,y+(o.h||0),w,{wk:n=='dogR'||n=='hen'?(o.h?t2x*16:undefined):undefined,id:o.id||w+3,r:o.r||0,fl:o.l?!FLP[n]:!!FLP[n],ay:o.ay})};
 // 運動会の 会場
 const HC=['#d9523b','#f2b51f','#2f7f86','#fbf0cf','#4a78c8'];
 const hata=(X=0,y=70,q=0)=>{const n0=Math.floor(X/150)-1;const P=i=>[i*150-60-X,y+Math.sin((((i%5)+5)%5)/5*Math.PI)*46];for(let i=n0;i<n0+17;i++){const a=P(i),b=P(i+1);line([a,b],6,'#f3ecdb');at((a[0]+b[0])/2,(a[1]+b[1])/2,1,()=>paper(()=>{c.moveTo(-42,0);c.lineTo(42,0);c.lineTo(0,84);c.closePath()},HC[((i%5)+5)%5],7),Math.sin(t2*2+i)*.08+q*Math.sin(t2x*20+i)*.7)}};
@@ -70,7 +70,7 @@ function gool(t,u,o={}){const p=o.p??99,b=o.b??99,w=u-b,J=(i,h=170)=>w>0&&w<1.5?
 // 目に とまらない 通りすぎ
 const suji=(a,d,y)=>{const q=a/d,X=mix(-700,2500,q);for(const[dy,h,col]of[[-300,56,'#2b2430'],[-250,60,'#f8d9b6'],[-185,88,'#ffae1a'],[-100,50,'#2c3e66'],[-40,40,'#e2402f']]){const g=c.createLinearGradient(X-900,0,X+300,0);g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(.7,col);g.addColorStop(1,col);c.fillStyle=g;c.beginPath();c.roundRect(X-900,y+dy,1200,h,h/2);c.fill()}};
 const don=(x,y,w,s='ドーン',z=300)=>{const k=back(pr(w,0,.14)),a=1-pr(w,.95,1.3);if(a>0)fade(a,()=>at(x,y,k,()=>{c.save();sh(24,12,.5);c.fillStyle=YE;c.beginPath();for(let i=0;i<32;i++){const r=i%2?1:1.28+.12*hash(i);c.lineTo(Math.cos(i*P2/32)*z*2.05*r,Math.sin(i*P2/32)*z*.86*r)}c.closePath();c.fill();c.restore();tx(s,0,8,z,RE,{f:DG,sw:z*.12,st:'#fff'})},-.04+Math.sin(w*40)*.012*(1-pr(w,0,.6))))};
-const kora=(x,y,w)=>{shd(x,y+4,w*1.7,.3);at(x,y,w/150,()=>{const P=()=>{c.beginPath();c.moveTo(-118,-6);c.bezierCurveTo(-112,-108,-40,-146,12,-142);c.bezierCurveTo(80,-138,122,-70,120,-6);c.quadraticCurveTo(0,14,-118,-6);c.closePath()};c.save();sh(14,8,.35);P();c.lineWidth=14;c.strokeStyle='#faf7ee';c.lineJoin='round';c.stroke();c.fillStyle='#6a5a34';c.fill();c.restore();c.save();P();c.clip();c.scale(-1,1);const m=IM.kameL,z=.62;c.drawImage(m,-m.width*z*.56,-150,m.width*z,m.height*z*1.12);c.restore()},Math.sin(t2x*30)*.03)};
+const kora=(x,y,w)=>{shd(x,y+4,w*1.7,.3);at(x,y,w/150,()=>{const P=()=>{c.beginPath();c.moveTo(-118,-6);c.bezierCurveTo(-112,-108,-40,-146,12,-142);c.bezierCurveTo(80,-138,122,-70,120,-6);c.quadraticCurveTo(0,14,-118,-6);c.closePath()};c.save();sh(14,8,.35);P();c.lineWidth=14;c.strokeStyle='#faf7ee';c.lineJoin='round';c.stroke();c.fillStyle='#6a5a34';c.fill();c.restore();c.save();P();c.clip();c.fillStyle='#8a7340';c.fillRect(-140,-160,280,180);for(const[x,y,r]of[[-72,-58,30],[2,-80,38],[76,-58,30]])for(const[k,f]of[[1,'#b59a58'],[.5,'#c9b073']]){c.fillStyle=f;c.beginPath();for(let i=0;i<6;i++)c.lineTo(x+Math.cos(i*1.047)*r*k,y+Math.sin(i*1.047)*r*k);c.closePath();c.fill()}c.fillStyle='#a88d4c';c.fillRect(-140,-20,280,40);c.restore()},Math.sin(t2x*30)*.03)};
 const sta=(x,y,k,o={})=>run(x,y,k,0,{v:0,lean:0,...o});
 const parasol=(x,y,k,r=0)=>at(x,y,k,()=>{line([[0,0],[0,-420]],24,'#faf7ee');line([[0,0],[0,-420]],13,'#c98d4e');for(let i=0;i<6;i++)paper(()=>{const a=-Math.PI+i*Math.PI/6,b=a+Math.PI/6;c.moveTo(0,-520);c.quadraticCurveTo(Math.cos(a)*220,-540+Math.sin(a)*40+40,Math.cos(a)*300,-370);c.quadraticCurveTo((Math.cos(a)+Math.cos(b))*150,-350,Math.cos(b)*300,-370);c.quadraticCurveTo(Math.cos(b)*220,-540+Math.sin(b)*40+40,0,-520);c.closePath()},i%2?'#fbf0cf':'#2f7f86',6)},r);
 // おにぎり。y: 焼け 0〜1
