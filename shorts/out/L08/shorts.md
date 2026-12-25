@@ -27,11 +27,6 @@
 雨のまど：Ronnie Macdonald https://www.flickr.com/photos/ronmacphotos/13967940337
 まどの霜：Mike Lewinski https://www.flickr.com/photos/ikewinski/15423414144
 こたつぶとん：Joel Penner https://www.flickr.com/photos/featheredtar/77628264
-カピバラ：Roberto Verzo https://www.flickr.com/photos/verzo/2985606227
-犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
-犬の顔：Ian Hong https://www.flickr.com/photos/99133032@N06/16038193569
-ペンギン：mozzercork https://www.flickr.com/photos/mozzercork/126255671
-ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
 やかん：summonedbyfells https://www.flickr.com/photos/summonedbyfells/7783665828
 魚：doctorho https://www.flickr.com/photos/doctorho/15180866664
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
@@ -77,11 +72,6 @@ https://creativecommons.org/licenses/by/2.0/
 雨のまど：Ronnie Macdonald https://www.flickr.com/photos/ronmacphotos/13967940337
 まどの霜：Mike Lewinski https://www.flickr.com/photos/ikewinski/15423414144
 こたつぶとん：Joel Penner https://www.flickr.com/photos/featheredtar/77628264
-カピバラ：Roberto Verzo https://www.flickr.com/photos/verzo/2985606227
-犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
-犬の顔：Ian Hong https://www.flickr.com/photos/99133032@N06/16038193569
-ペンギン：mozzercork https://www.flickr.com/photos/mozzercork/126255671
-ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
 やかん：summonedbyfells https://www.flickr.com/photos/summonedbyfells/7783665828
 魚：doctorho https://www.flickr.com/photos/doctorho/15180866664
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
@@ -126,11 +116,6 @@ https://creativecommons.org/licenses/by/2.0/
 雨のまど：Ronnie Macdonald https://www.flickr.com/photos/ronmacphotos/13967940337
 まどの霜：Mike Lewinski https://www.flickr.com/photos/ikewinski/15423414144
 こたつぶとん：Joel Penner https://www.flickr.com/photos/featheredtar/77628264
-カピバラ：Roberto Verzo https://www.flickr.com/photos/verzo/2985606227
-犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
-犬の顔：Ian Hong https://www.flickr.com/photos/99133032@N06/16038193569
-ペンギン：mozzercork https://www.flickr.com/photos/mozzercork/126255671
-ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
 やかん：summonedbyfells https://www.flickr.com/photos/summonedbyfells/7783665828
 魚：doctorho https://www.flickr.com/photos/doctorho/15180866664
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/

@@ -54,7 +54,25 @@
 ・宇宙の温度：約−270度。いちばん下：−273.15度
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-monkeywing、Remy Remmerswaal、Media Mike Hazard、Jeffrey、Eric、Ronnie Macdonald、Mike Lewinski、Joel Penner、Roberto Verzo、Toshihiro Gamo、Ian Hong、mozzercork、ML Spooky、summonedbyfells、doctorho、Lars K Jensen、microphylum、Global Water Forum、Alosh Bennett、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Filter Forge、Brian J. Geiger、stuff by anna（元ページは、固定コメントにあります）
+monkeywing https://www.flickr.com/photos/colinsite/4259084669
+Remy Remmerswaal https://www.flickr.com/photos/fotoremy/6874798704
+Media Mike Hazard https://www.flickr.com/photos/88709139@N08/14206409307
+Jeffrey https://www.flickr.com/photos/brainware3000/5295195
+Eric https://www.flickr.com/photos/47919858@N00/11134109635
+Ronnie Macdonald https://www.flickr.com/photos/ronmacphotos/13967940337
+Mike Lewinski https://www.flickr.com/photos/ikewinski/15423414144
+Joel Penner https://www.flickr.com/photos/featheredtar/77628264
+summonedbyfells https://www.flickr.com/photos/summonedbyfells/7783665828
+doctorho https://www.flickr.com/photos/doctorho/15180866664
+Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
+microphylum https://www.flickr.com/photos/32258957@N06/3129670771
+Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
+Alosh Bennett https://www.flickr.com/photos/aloshbennett/540105576
+Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
+Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
+Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
+Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
+stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -62,31 +80,3 @@ https://creativecommons.org/licenses/by/2.0/
 
 ## タグ（Studio の「タグ」欄にそのまま貼り付け）
 絶対零度,雪の結晶,ダイヤモンドダスト,オイミャコン,世界一寒い村,液体空気,液体窒素,液体酸素,氷点下,寒さ,南極,気温,華氏,バナナで釘,こたつ,カピバラ,ペンギン,シロクマ,空気,科学,科学 雑学,雑学,面白い雑学,もしも,もしもシリーズ,アニメ 解説,VOICEVOX,青山龍星,四国めたん,物理法則お客様相談室
-
-## 固定コメント（公開したら、このコメントを書いて固定する）
-▼写真の元ページ（CC BY 2.0。切り抜き・色の変更などをしています）
-雪の表面：monkeywing https://www.flickr.com/photos/colinsite/4259084669
-白い木：Remy Remmerswaal https://www.flickr.com/photos/fotoremy/6874798704
-雪の原：Media Mike Hazard https://www.flickr.com/photos/88709139@N08/14206409307
-こおった湖：Jeffrey https://www.flickr.com/photos/brainware3000/5295195
-雪の中の家：Eric https://www.flickr.com/photos/47919858@N00/11134109635
-雨のまど：Ronnie Macdonald https://www.flickr.com/photos/ronmacphotos/13967940337
-まどの霜：Mike Lewinski https://www.flickr.com/photos/ikewinski/15423414144
-こたつぶとん：Joel Penner https://www.flickr.com/photos/featheredtar/77628264
-カピバラ：Roberto Verzo https://www.flickr.com/photos/verzo/2985606227
-犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
-犬の顔：Ian Hong https://www.flickr.com/photos/99133032@N06/16038193569
-ペンギン：mozzercork https://www.flickr.com/photos/mozzercork/126255671
-ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
-やかん：summonedbyfells https://www.flickr.com/photos/summonedbyfells/7783665828
-魚：doctorho https://www.flickr.com/photos/doctorho/15180866664
-相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
-みかん：microphylum https://www.flickr.com/photos/32258957@N06/3129670771
-里の山：Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
-電球：Alosh Bennett https://www.flickr.com/photos/aloshbennett/540105576
-床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
-草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
-木のつくえ：Filter Forge https://www.flickr.com/photos/filterforge/8888305854/
-星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
-家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
-https://creativecommons.org/licenses/by/2.0/

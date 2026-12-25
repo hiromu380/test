@@ -1,5 +1,5 @@
 // 第8号「もっと寒くして」の舞台と小道具
-window.MATX='hillD hillW house bear starN wood lawn mikan bulb yuki juhy nanky kori mura amado shimo quil capS inuS inuF pengK nekoB yakan maguro floorW earthN'.split(' ');
+window.MATX='hillD hillW house bear starN wood lawn mikan bulb yuki juhy nanky kori mura amado shimo quil yakan maguro floorW earthN'.split(' ');
 const EPNO='第8号',SK={b13:'b13b',d3:'d3b',d6:'d6b',d10:'d10b',e1:'e1b',e21:'e21b',f4:'f4b',f17:'f17b',h10:'h10b',h13:'h13b'};
 const SHM='o5 a3 a9 a13 b1 b10 b17 c6 c10 c19 d4 e8 f3 f9 g7 g11 h20 j1 j8';
 const kuro=(t,x=1560,y=300,k=.5)=>{const i=S.findIndex((s,n)=>t>=s&&t<E[n]);if(i>=0&&LN[i][0]=='clerk'&&t>=TM['v'+i]-.12)clerkS(x,y-(1-back(pr(t,TM['v'+i]-.12,TM['v'+i]+.12)))*520,k)};
@@ -36,7 +36,7 @@ function soto(t,o={}){const T=o.T??ondo(t),y=o.y??yukiA(t),[a,b]=skyC(T),g=c.cre
  if(dk>0){c.save();c.globalCompositeOperation='multiply';const M=[255,255,255].map((v,i)=>Math.round(mix(v,[112,128,190][i],dk))),G=c.createLinearGradient(0,330,0,640);G.addColorStop(0,'rgb(255,255,255)');G.addColorStop(1,`rgb(${M})`);c.fillStyle=G;c.fillRect(-900,330,W+1800,1800);c.restore()}
  if(o.f)o.f(T);if(o.w!==0)tenki(t,T);if(o.f2)o.f2(T)}
 // こたつ。g: 入っているみんな
-const GP={capy:[-440,-110,560,1],inu:[372,-236,290],peng:[-740,-120,250],bear:[730,10,560],kuroi:[190,-560]};
+const GP={capy:[-530,-110,520,1],inu:[372,-236,290],peng:[-740,-120,250],bear:[730,10,560],kuroi:[190,-560]};
 function guest(n,x,y,o={}){const tk=talk(n)?Math.abs(Math.sin(t2*13))*12:0;if(n=='capy')spr('capS',x,y-tk,o.w||560,{fl:o.fl??1,id:820});if(n=='inu')spr('inuF',x,y,o.w||280,{id:821});if(n=='inus')spr('inuS',x,y,o.w||330,{id:822,fl:o.fl});if(n=='peng')spr('pengK',x,y-tk,o.w||250,{id:823,r:o.r});if(n=='bear')spr('bear',x,y-tk,o.w||560,{id:824,fl:o.fl});if(n=='kuroi')clerkS(x,y,o.k||.46)}
 function kota(t,x,y,k,o={}){const g=o.g||[],w=o.w||(g.filter(n=>n=='peng'||n=='bear').length?690:g.includes('capy')&&g.includes('inu')?540:470);at(x,y,k,()=>{shd(0,16,w*2.6,.35);
   for(const n of['bear','peng','capy','inu'])if(g.includes(n)){const p=GP[n],s=w<600?(n=='capy'?.9:1):1.05;guest(n,p[0]*s+(o.gx?.[n]||0),p[1]+(o.gy?.[n]||0),{w:p[2],fl:p[3]})}
@@ -61,7 +61,7 @@ const yukiD=(x,y,k,o={})=>at(x,y,k,()=>{const u=o.u||0;c.save();if(u){c.scale(1+
 const banana=(x,y,k,r=0)=>at(x,y,k,()=>{paper(()=>{c.moveTo(-190,-60);c.quadraticCurveTo(-150,70,10,84);c.quadraticCurveTo(150,84,206,-40);c.lineTo(222,-84);c.lineTo(196,-90);c.quadraticCurveTo(120,6,10,6);c.quadraticCurveTo(-110,0,-160,-80);c.closePath()},'#ffd43a',14);curve([[-160,-40],[-90,50],[20,52],[140,40],[196,-60]],6,'#e3a91c');c.fillStyle='#5b4320';c.fillRect(196,-104,24,22);c.fillStyle='rgba(255,255,255,.75)';for(let i=0;i<14;i++){c.beginPath();c.arc(-140+i*24,20+Math.sin(i*.5)*30+(hash(i)-.5)*30-Math.abs(i-7)*6,3+hash(i+3)*5,0,7);c.fill()}},r);
 // こたつの中
 function naka(t,g=[],d={},o={}){const lit=o.lit??1;fill(lit?'#6a2210':'#2a130c');glow(960,240,1100,lit?.95:.55,lit?'255,130,60':'255,170,110');c.save();sh(30,14,.6);c.fillStyle='#4a2c1a';c.fillRect(420,0,1080,92);c.restore();for(let i=0;i<6;i++){c.fillStyle=lit?'#ff6a3a':'#5a3a30';c.beginPath();c.roundRect(500+i*160,24,130,44,20);c.fill();if(lit)glow(565+i*160,46,130,.5,'255,120,60')}
- c.save();c.translate(0,-70);const G=n=>g.includes(n);if(G('bear'))guest('bear',1540,1180,{w:820,fl:1});if(G('peng'))guest('peng',300,1160,{w:400});if(G('capy'))guest('capy',560+(o.sq||0),1200,{w:860,fl:1});doll(960+(o.dx||0),1330,2.2,{m:'ok',aL:.2,aR:.2,...d});if(G('inu'))guest('inu',1290-(o.sq||0),1140,{w:400});if(o.neko!==0)spr('nekoB',745,1060,300,{id:840});if(G('kuroi'))clerkS(1560,330,.6);c.restore();
+ c.save();c.translate(0,-70);const G=n=>g.includes(n);if(G('bear'))guest('bear',1540,1180,{w:820,fl:1});if(G('peng'))guest('peng',235,1160,{w:380});if(G('capy'))guest('capy',405+(o.sq||0),1180,{w:570,fl:1});doll(960+(o.dx||0),1330,2.2,{m:'ok',aL:.2,aR:.2,...d});if(G('inu'))guest('inu',1290-(o.sq||0),1140,{w:400});if(o.neko!==0)spr('nekoB',745,1060,300,{id:840});if(G('kuroi'))clerkS(1560,330,.6);c.restore();
  c.save();c.beginPath();for(const e of[0,1]){const X=q=>e?W-q:q;c.moveTo(X(-20),-20);c.quadraticCurveTo(X(210),300,X(90),700);c.quadraticCurveTo(X(60),900,X(150),1100);c.lineTo(X(-20),1100);c.closePath()}c.clip();c.drawImage(IM.quil,-40,-20,1100,1120);c.save();c.translate(W+40,0);c.scale(-1,1);c.drawImage(IM.quil,0,-20,1100,1120);c.restore();c.fillStyle='rgba(20,4,10,.45)';c.fillRect(0,0,W,H);c.restore();rim('navy',928);if(o.f)o.f()}
 const bonbe=(x,y,k,r=0)=>at(x,y,k,()=>{paper(()=>{c.roundRect(-60,-230,120,250,46)},'#2f9e6e',14);c.fillStyle='#8c93a1';c.fillRect(-18,-268,36,40);c.fillRect(-40,-280,80,16);tx('空気',0,-110,44,'#fff',{f:DG})},r);
 const kakeyu=(x,y,k,r=0)=>at(x,y,k,()=>spr('yakan',0,0,360,{id:845}),r);
