@@ -63,7 +63,7 @@
 ・アサリのいる所：潮の満ち引きする所から、深さ約10mくらいまでの、砂や泥の浅い海です
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-U.S. Fish and Wildlife Service Headquarters、Remus Pereni、isamiga76、Conal Gallagher、nagranee、Jason Cartwright、abnederveld、downing.amanda、Steven Straiton、Sandip Bhattacharya、Salvation Army USA West、*Yaco*、Ilse Reijs and Jan-Noud Hutten、doctorho、Derek Keats、Robert Young、mozzercork、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Global Water Forum、Thomas Shahan、Brian J. Geiger、Umair、MdAgDept、georgereyes、stuff by anna、jackoscage（元ページは、固定コメントにあります）
+U.S. Fish and Wildlife Service Headquarters、Remus Pereni、isamiga76、Conal Gallagher、nagranee、Jason Cartwright、abnederveld、downing.amanda、Steven Straiton、Salvation Army USA West、Robert Young、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Global Water Forum、Thomas Shahan、Brian J. Geiger、Umair、MdAgDept、georgereyes、stuff by anna、jackoscage（元ページは、固定コメントにあります）
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -83,14 +83,8 @@ https://creativecommons.org/licenses/by/2.0/
 サンゴ：abnederveld https://www.flickr.com/photos/abnederveld/16389449879
 バケツ：downing.amanda https://www.flickr.com/photos/tinkerroll21/2684633384
 砂漠：Steven Straiton https://www.flickr.com/photos/st33vo/17279726545
-マンボウ：Sandip Bhattacharya https://www.flickr.com/photos/sandipb/14324812415
 へや：Salvation Army USA West https://www.flickr.com/photos/tsausawest/8655866982
-サメ：*Yaco* https://www.flickr.com/photos/yacoco/4885153608
-マンボウ：Ilse Reijs and Jan-Noud Hutten https://www.flickr.com/photos/39891373@N07/4163166661
-魚：doctorho https://www.flickr.com/photos/doctorho/15180866664
-カメ：Derek Keats https://www.flickr.com/photos/dkeats/6192803976
 富士山：Robert Young https://www.flickr.com/photos/robertpaulyoung/188026792
-ペンギン：mozzercork https://www.flickr.com/photos/mozzercork/126255671
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825

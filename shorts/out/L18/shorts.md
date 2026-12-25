@@ -21,19 +21,15 @@
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
 地球儀：Yortw https://www.flickr.com/photos/yortw/5880709820
-ニワトリ：John Chu https://www.flickr.com/photos/22338126@N02/15375708226
 じゃがいも：KateMonkey https://www.flickr.com/photos/katemonkey/4639647687
 ぼうし：torbakhopper https://www.flickr.com/photos/gazeronly/5884106719
 サッカーボール：Nuraishah Bazilah Affandi https://www.flickr.com/photos/gulaley/6598021231
 へや：Salvation Army USA West https://www.flickr.com/photos/tsausawest/8655866982
 谷：Neil Conway https://www.flickr.com/photos/neilconway/11004042543
 飛行機：Blue Stahli Luân https://www.flickr.com/photos/100824800@N07/9722646335
-すわるネコ：Adam D. https://www.flickr.com/photos/adam10414/4984629727
 浮かぶ小舟：Remus Pereni https://www.flickr.com/photos/remus/19362234498
 富士山：Robert Young https://www.flickr.com/photos/robertpaulyoung/188026792
 砂漠：Steven Straiton https://www.flickr.com/photos/st33vo/17279726545
-犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
-ペンギン：mozzercork https://www.flickr.com/photos/mozzercork/126255671
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 みかん：microphylum https://www.flickr.com/photos/32258957@N06/3129670771
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
@@ -74,19 +70,15 @@ https://creativecommons.org/licenses/by/2.0/
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
 地球儀：Yortw https://www.flickr.com/photos/yortw/5880709820
-ニワトリ：John Chu https://www.flickr.com/photos/22338126@N02/15375708226
 じゃがいも：KateMonkey https://www.flickr.com/photos/katemonkey/4639647687
 ぼうし：torbakhopper https://www.flickr.com/photos/gazeronly/5884106719
 サッカーボール：Nuraishah Bazilah Affandi https://www.flickr.com/photos/gulaley/6598021231
 へや：Salvation Army USA West https://www.flickr.com/photos/tsausawest/8655866982
 谷：Neil Conway https://www.flickr.com/photos/neilconway/11004042543
 飛行機：Blue Stahli Luân https://www.flickr.com/photos/100824800@N07/9722646335
-すわるネコ：Adam D. https://www.flickr.com/photos/adam10414/4984629727
 浮かぶ小舟：Remus Pereni https://www.flickr.com/photos/remus/19362234498
 富士山：Robert Young https://www.flickr.com/photos/robertpaulyoung/188026792
 砂漠：Steven Straiton https://www.flickr.com/photos/st33vo/17279726545
-犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
-ペンギン：mozzercork https://www.flickr.com/photos/mozzercork/126255671
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 みかん：microphylum https://www.flickr.com/photos/32258957@N06/3129670771
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
@@ -127,19 +119,15 @@ https://creativecommons.org/licenses/by/2.0/
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
 地球儀：Yortw https://www.flickr.com/photos/yortw/5880709820
-ニワトリ：John Chu https://www.flickr.com/photos/22338126@N02/15375708226
 じゃがいも：KateMonkey https://www.flickr.com/photos/katemonkey/4639647687
 ぼうし：torbakhopper https://www.flickr.com/photos/gazeronly/5884106719
 サッカーボール：Nuraishah Bazilah Affandi https://www.flickr.com/photos/gulaley/6598021231
 へや：Salvation Army USA West https://www.flickr.com/photos/tsausawest/8655866982
 谷：Neil Conway https://www.flickr.com/photos/neilconway/11004042543
 飛行機：Blue Stahli Luân https://www.flickr.com/photos/100824800@N07/9722646335
-すわるネコ：Adam D. https://www.flickr.com/photos/adam10414/4984629727
 浮かぶ小舟：Remus Pereni https://www.flickr.com/photos/remus/19362234498
 富士山：Robert Young https://www.flickr.com/photos/robertpaulyoung/188026792
 砂漠：Steven Straiton https://www.flickr.com/photos/st33vo/17279726545
-犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
-ペンギン：mozzercork https://www.flickr.com/photos/mozzercork/126255671
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 みかん：microphylum https://www.flickr.com/photos/32258957@N06/3129670771
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118

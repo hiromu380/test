@@ -28,15 +28,11 @@
 たくさんの風船：Ishrona https://www.flickr.com/photos/ishmaelo/225833750
 子ども部屋：Heather Cowper https://www.flickr.com/photos/heatheronhertravels/2276798529
 街のビル：Janine https://www.flickr.com/photos/geishabot/2297114345
-カモメ：jans canon https://www.flickr.com/photos/43158397@N02/4133597665
-ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
-犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
 里の山：Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
 昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
-ニワトリ：Miguel Balles Teros https://www.flickr.com/photos/faustografia/8548198871
 家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
@@ -73,15 +69,11 @@ https://creativecommons.org/licenses/by/2.0/
 たくさんの風船：Ishrona https://www.flickr.com/photos/ishmaelo/225833750
 子ども部屋：Heather Cowper https://www.flickr.com/photos/heatheronhertravels/2276798529
 街のビル：Janine https://www.flickr.com/photos/geishabot/2297114345
-カモメ：jans canon https://www.flickr.com/photos/43158397@N02/4133597665
-ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
-犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
 里の山：Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
 昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
-ニワトリ：Miguel Balles Teros https://www.flickr.com/photos/faustografia/8548198871
 家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
@@ -118,15 +110,11 @@ https://creativecommons.org/licenses/by/2.0/
 たくさんの風船：Ishrona https://www.flickr.com/photos/ishmaelo/225833750
 子ども部屋：Heather Cowper https://www.flickr.com/photos/heatheronhertravels/2276798529
 街のビル：Janine https://www.flickr.com/photos/geishabot/2297114345
-カモメ：jans canon https://www.flickr.com/photos/43158397@N02/4133597665
-ネコ：ML Spooky https://www.flickr.com/photos/mlspooky/208259954
-犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825
 里の山：Global Water Forum https://www.flickr.com/photos/globalwaterforum/7746274048
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
 昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
-ニワトリ：Miguel Balles Teros https://www.flickr.com/photos/faustografia/8548198871
 家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/

@@ -56,14 +56,10 @@
 ・地球のうごきや、しおの満ち引きなどへの影響、宇宙へはこぶ方法は、話の都合ではぶきました
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-ゾウ：Simon Yeo https://www.flickr.com/photos/smjb/5392396404
-アライグマ：Jon Rawlinson https://www.flickr.com/photos/london/2093013416
 春の花：nnice https://www.flickr.com/photos/shao/4473400008
-すわるネコ：Adam D. https://www.flickr.com/photos/adam10414/4984629727
 ダンプ：blastpaintrestore https://www.flickr.com/photos/blastpaintrestore/14229840535
 富士山：Robert Young https://www.flickr.com/photos/robertpaulyoung/188026792
 雪の原：David~O https://www.flickr.com/photos/8106459@N07/4139580378
-ペンギン：mozzercork https://www.flickr.com/photos/mozzercork/126255671
 上から見た町：Paulo Marcos https://www.flickr.com/photos/nacangaia/4983149143
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118

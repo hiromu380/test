@@ -32,11 +32,8 @@
 炊飯器：Reishunger https://www.flickr.com/photos/reishunger/21980437228
 さくら：tenaciousme https://www.flickr.com/photos/tenaciousme/437395026
 へや：Salvation Army USA West https://www.flickr.com/photos/tsausawest/8655866982
-すわるネコ：Adam D. https://www.flickr.com/photos/adam10414/4984629727
 富士山：Robert Young https://www.flickr.com/photos/robertpaulyoung/188026792
 落ち葉：Michael Gil https://www.flickr.com/photos/msvg/5042118076
-犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
-ペンギン：mozzercork https://www.flickr.com/photos/mozzercork/126255671
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 床板：Jan-Erik Finnberg https://www.flickr.com/photos/wheany/2233342118
 草：Davidwhitewolf of Random Nuclear Strikes blog https://www.flickr.com/photos/8143727@N07/14134378825

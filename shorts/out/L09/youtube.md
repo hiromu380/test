@@ -52,9 +52,6 @@
 プリンの表面（スポンジの断面）：Kate https://www.flickr.com/photos/sparklykate/3980268742
 富士山：Robert Young https://www.flickr.com/photos/robertpaulyoung/188026792
 街のビル：Janine https://www.flickr.com/photos/geishabot/2297114345
-カピバラ：Roberto Verzo https://www.flickr.com/photos/verzo/2985606227
-犬：Toshihiro Gamo https://www.flickr.com/photos/dakiny/8347673287
-ペンギン：mozzercork https://www.flickr.com/photos/mozzercork/126255671
 赤い砂漠：Parker Knight https://www.flickr.com/photos/rocketboom/2816811574
 相談室の電話：Lars K Jensen https://www.flickr.com/photos/larskjensen/3039765111/
 台所：Ben Heinrich https://flickr.com/129544501@N02/16518872105
@@ -64,7 +61,6 @@
 星空：Brian J. Geiger https://www.flickr.com/photos/ninja-bear/16105689596
 昼の空：Umair https://www.flickr.com/photos/89854496@N08/8253143344
 皿：Exclusive Distribution https://www.flickr.com/photos/exclusive-distribution/9413663273
-ニワトリ：Miguel Balles Teros https://www.flickr.com/photos/faustografia/8548198871
 家：stuff by anna https://www.flickr.com/photos/60362587@N02/5509584808
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
