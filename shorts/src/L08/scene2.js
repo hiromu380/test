@@ -80,7 +80,10 @@ const still=f=>{const q=t2;t2=0;f();t2=q};
 // ---- 断熱ドーム ----
 // 黒井は 外にいて、だんだん 寒くなる。sn: 頭の雪 / sh: ふるえ
 const kSn=t=>pr(t,s_('g0')+1,s_('g2')),kSh=t=>t<s_('h0')?.25*pr(t,s_('g5'),s_('g6')):mix(.45,1,pr(t,s_('h1'),s_('h6')));
-function kuroC(t,x,y,k,o={}){const sn=o.sn??kSn(t),sh=o.sh??kSh(t);at(x+Math.sin(t*46)*5*sh*k*1.6,y,k,()=>{clerkS(0,0,1);if(sn>0)fade(cl(sn*2),()=>{c.save();c.translate(0,-40*(1-sn));paper(()=>{const Q=i=>Math.PI*(1.2+i/6*.6);c.moveTo(Math.cos(Q(0))*200,Math.sin(Q(0))*200-14);c.quadraticCurveTo(0,-300,Math.cos(Q(6))*200,Math.sin(Q(6))*200-14);for(let i=6;i>0;i--){const a=Q(i),b=Q(i-1),m=(a+b)/2,r=[150,128,158,132,160,134][i-1];c.quadraticCurveTo(Math.cos(m)*r*.86,Math.sin(m)*r*.86-14,Math.cos(b)*(i==1?200:166),Math.sin(b)*(i==1?200:166)-14)}},'#fff',8);c.restore()});if(sh>.4)shiver(0,280,1.7)})}
+// 頭・ヘッドホン・輪の「上」に つもる雪。n: 0→1 で 厚くなる。おでこや目には かけない
+function yukiN(n){const m=(P,h,B)=>paper(()=>{const L=P.length-1;c.moveTo(...P[0]);for(let i=0;i<L;i++){const[a,b]=P[i],[x,y]=P[i+1],u=(i+.5)/L,q=Math.pow(Math.sin(u*Math.PI),.55)*h*n;c.quadraticCurveTo((a+x)/2,(b+y)/2-q*1.28-10*n,x,y-(i+1<L?Math.pow(Math.sin((i+1)/L*Math.PI),.55)*h*n:0))}for(let i=L;i>0;i--){const[a,b]=P[i],[x,y]=P[i-1];c.quadraticCurveTo((a+x)/2,(b+y)/2+B*(i%2?1:.55),x,y+(i>1?B*.25:0))}c.closePath()},'#fff',5);
+ const A=[];for(let i=0;i<=6;i++){const a=Math.PI*(1.235+.53*i/6);A.push([Math.cos(a)*192,-61+Math.sin(a)*192])}fade(cl(n*3),()=>{m([[212,-184],[250,-184],[288,-166],[306,-146]],26,14);m(A,58,34);m([[-234,-122],[-200,-130],[-168,-124]],30,14)})}
+function kuroC(t,x,y,k,o={}){const sn=o.sn??kSn(t),sh=o.sh??kSh(t);at(x+Math.sin(t*46)*5*sh*k*1.6,y,k,()=>{clerkS(0,0,1);if(sn>0)yukiN(sn);if(sh>.4)shiver(0,205,1.7)})}
 // 外から見たドーム。底の中心が (x,y)。o.in: 窓の中（ドームと同じ座標で描く）
 function dome(x,y,k,o={}){at(x,y,k,()=>{shd(0,14,1900,.35);const q=()=>{c.moveTo(-900,0);c.bezierCurveTo(-900,-520,-480,-800,0,-800);c.bezierCurveTo(480,-800,900,-520,900,0);c.closePath()};paper(q,'#e9edf2',20);c.save();c.beginPath();q();c.clip();
   const g=c.createLinearGradient(-900,0,900,0);g.addColorStop(0,'rgba(120,136,170,.42)');g.addColorStop(.35,'rgba(255,255,255,.25)');g.addColorStop(1,'rgba(96,112,150,.5)');c.fillStyle=g;c.fillRect(-900,-820,1800,840);
