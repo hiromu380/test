@@ -1,7 +1,7 @@
 // 第8号「もっと寒くして」の舞台と小道具
 window.MATX='hillD hillW house bear starN wood lawn mikan bulb yuki juhy nanky kori mura amado shimo quil yakan maguro floorW earthN'.split(' ');
-const EPNO='第8号',SK={b13:'b13b',d3:'d3b',d6:'d6b',d10:'d10b',e1:'e1b',e21:'e21b',f4:'f4b',f17:'f17b',h10:'h10b',h13:'h13b'};
-const SHM='o5 a3 a9 a13 b1 b10 b17 c6 c10 c19 d4 e8 f3 f9 g7 g11 h20 j1 j8';
+const EPNO='第8号',SK={b13:'b13b',d3:'d3b',d6:'d6b',d10:'d10b',e1:'e1b',n5:'n5b',e21:'e21b',f4:'f4b',f17:'f17b',h10:'h10b',h13:'h13b'};
+const SHM='hb o5 a3 a9 a13 b1 b10 b17 c6 c10 c19 d4 e8 f3 f9 g7 g11 h20 j1 j8';
 const kuro=(t,x=1560,y=300,k=.5)=>{const i=S.findIndex((s,n)=>t>=s&&t<E[n]);if(i>=0&&LN[i][0]=='clerk'&&t>=TM['v'+i]-.12)clerkS(x,y-(1-back(pr(t,TM['v'+i]-.12,TM['v'+i]+.12)))*520,k)};
 const cardN=(x,y,k,s,o={})=>at(x,y,k,()=>{c.save();sh(16,9,.45);c.fillStyle=o.bg||WH;const z=o.z||110;c.font=`400 ${z}px ${DG}`;const w=c.measureText(s).width+90;c.fillRect(-w/2,-z*.75,w,z*1.5);c.restore();big_(s,0,4,z,o.col||INK)},o.r??-.02);
 const walkD=(t,x,y,k,o={})=>doll(x,y-Math.abs(Math.sin(t*6.5))*9*k,k,{m:'ok',wk:Math.sin(t*6.5)*.34,aL:.22+Math.sin(t*6.5)*.24,aR:.22-Math.sin(t*6.5)*.24,...o});
@@ -22,7 +22,7 @@ function kira(t,a,n=60){if(a<=0)return;c.save();c.globalAlpha*=a;for(let i=0;i<n
 const tenki=(t,T=ondo(t),o={})=>{const g=(a,b,q,d)=>cl(Math.min((T-a)/(b-a),(d-T)/(d-q)));if(T>2.4)ame(t,cl((T-2.4)/.8));furu(t,g(-17,-13,1.9,2.6),120,T<-5?90:130);kira(t,g(-46,-38,-19,-15));ame(t,g(-214,-207,-187,-180),'rgba(130,205,255,.95)',900,150);furu(t,g(-262,-245,-216,-209),150,70,{w:.4,col:'#eef4ff'})};
 const ondoS=T=>(T<0?'−':'')+Math.abs(T<=-273?-273.15:Math.round(T))+'度';
 // 左上の温度計。−114度でこおり、そのあとは手書きの紙になる
-function kei(t,T=ondo(t)){const x=(window.VX||0),fz=t>=TM['v'+TM.id.e14]+.5&&t<s_('f0')+.45,dg=t>=s_('f0')+.45,s=ondoS(fz?-114:T),col=T>0&&!fz?'#d8543a':'#1d5f9a';
+function kei(t,T=ondo(t)){const x=(window.VX||0),fz=t>=TM['v'+TM.id.e14]+.5&&t<s_('f0')+.45,dg=t>=s_('f0')+.45,s=(dg&&t<s_('j0')+5?'外 ':'')+ondoS(fz?-114:T),col=T>0&&!fz?'#d8543a':'#1d5f9a';
  if(dg){at(x+262,mix(-160,120,back(pr(t,s_('f0')+.5,s_('f0')+.85))),1,()=>{const w=Math.max(330,s.length*56+90);c.save();sh(14,8,.45);c.fillStyle='#faf7ee';c.beginPath();c.roundRect(-212,-70,w+24,140,24);c.fill();c.restore();c.fillStyle='#2b3345';c.beginPath();c.roundRect(-200,-58,w,116,16);c.fill();c.fillStyle='#0f1a24';c.beginPath();c.roundRect(-184,-44,w-32,88,10);c.fill();tx(s,-200+w/2,4,70,'#8ff0d8',{f:DG})},-.02);return}
  at(x+255,116+(t>=s_('f0')?1200*pr(t,s_('f0')+.1,s_('f0')+.45)**2:0),1,()=>{c.save();sh(14,8,.45);c.fillStyle=WH;c.fillRect(-205,-62,Math.max(400,s.length*62+110),124);c.restore();c.fillStyle=col;c.fillRect(-205,-62,78,124);c.fillStyle='#fff';c.beginPath();c.roundRect(-176,-44,20,66,10);c.arc(-166,26,19,0,7);c.fill();const h=mix(6,52,cl((T+120)/130));c.fillStyle=col;c.fillRect(-170,14-h+10,8,h);c.beginPath();c.arc(-166,26,12,0,7);c.fill();tx(s,-100,4,74,INK,{f:DG,al:'left'});
   if(fz){fade(.62,()=>{c.fillStyle='#bfe4fb';c.beginPath();for(let i=0;i<=26;i++){const a=i/26*P2;c.lineTo(20+Math.cos(a)*(250+hash(i)*26),Math.sin(a)*(82+hash(i+9)*20))}c.fill()});for(const[a,b,e,f]of[[-150,-50,-90,-10],[-90,-10,-130,40],[90,-46,140,0],[140,0,110,44]])line([[a,b],[e,f]],5,'#fff');for(let i=0;i<7;i++){c.fillStyle='#dff2ff';c.beginPath();c.moveTo(-190+i*66,70);c.lineTo(-166+i*66,70);c.lineTo(-178+i*66,104+hash(i)*30);c.fill()}}},-.02);
@@ -77,3 +77,32 @@ const tsubu=(x,y,w,h,n,m,a,col='#e8742a')=>{for(let i=0;i<n;i++)for(let j=0;j<m;
 // 目もりのたて線
 function meneki(t,o={}){bg('cream');const x=620;line([[x,-40],[x,980]],22,'#fff');line([[x,-40],[x,980]],12,INK)}
 const still=f=>{const q=t2;t2=0;f();t2=q};
+// ---- 断熱ドーム ----
+// 黒井は 外にいて、だんだん 寒くなる。sn: 頭の雪 / sh: ふるえ
+const kSn=t=>pr(t,s_('g0')+1,s_('g2')),kSh=t=>t<s_('h0')?.25*pr(t,s_('g5'),s_('g6')):mix(.45,1,pr(t,s_('h1'),s_('h6')));
+function kuroC(t,x,y,k,o={}){const sn=o.sn??kSn(t),sh=o.sh??kSh(t);at(x+Math.sin(t*46)*5*sh*k*1.6,y,k,()=>{clerkS(0,0,1);if(sn>0)fade(cl(sn*2),()=>{c.save();c.translate(0,-40*(1-sn));paper(()=>{const Q=i=>Math.PI*(1.2+i/6*.6);c.moveTo(Math.cos(Q(0))*200,Math.sin(Q(0))*200-14);c.quadraticCurveTo(0,-300,Math.cos(Q(6))*200,Math.sin(Q(6))*200-14);for(let i=6;i>0;i--){const a=Q(i),b=Q(i-1),m=(a+b)/2,r=[150,128,158,132,160,134][i-1];c.quadraticCurveTo(Math.cos(m)*r*.86,Math.sin(m)*r*.86-14,Math.cos(b)*(i==1?200:166),Math.sin(b)*(i==1?200:166)-14)}},'#fff',8);c.restore()});if(sh>.4)shiver(0,280,1.7)})}
+// 外から見たドーム。底の中心が (x,y)。o.in: 窓の中（ドームと同じ座標で描く）
+function dome(x,y,k,o={}){at(x,y,k,()=>{shd(0,14,1900,.35);const q=()=>{c.moveTo(-900,0);c.bezierCurveTo(-900,-520,-480,-800,0,-800);c.bezierCurveTo(480,-800,900,-520,900,0);c.closePath()};paper(q,'#e9edf2',20);c.save();c.beginPath();q();c.clip();
+  const g=c.createLinearGradient(-900,0,900,0);g.addColorStop(0,'rgba(120,136,170,.42)');g.addColorStop(.35,'rgba(255,255,255,.25)');g.addColorStop(1,'rgba(96,112,150,.5)');c.fillStyle=g;c.fillRect(-900,-820,1800,840);
+  for(const w of[-600,-300,300,600]){c.strokeStyle='rgba(120,134,164,.55)';c.lineWidth=7;c.beginPath();c.moveTo(w*1.18,0);c.quadraticCurveTo(w*1.12,-520,w*.12,-800);c.stroke()}
+  for(const h of[-250,-520])line([[-900,h],[900,h]],7,'rgba(120,134,164,.55)');c.fillStyle='#d8573f';c.fillRect(-900,-74,1800,34);if(o.sn>0)fade(o.sn,()=>{c.fillStyle='#fff';c.beginPath();c.moveTo(-620,-900);c.lineTo(-590,-560);for(let i=0;i<=12;i++)c.quadraticCurveTo(-590+i*98-50,-560-Math.sin((i-.5)/12*Math.PI)*190+66,-590+i*98,-560-Math.sin(i/12*Math.PI)*190);c.lineTo(620,-900);c.closePath();c.fill()});c.restore();
+  // 入口
+  c.save();sh(10,6,.4);c.fillStyle='#c3ccd8';c.beginPath();c.roundRect(480,-370,230,356,[110,110,12,12]);c.fill();c.restore();c.lineWidth=8;c.strokeStyle='#8793a8';c.stroke();line([[660,-190],[660,-130]],16,'#d8573f');
+  // 窓
+  const X=-60,Y=-400,R=262;disc(X,Y,R+22,'#8793a8',12);c.save();c.beginPath();c.arc(X,Y,R,0,7);c.clip();c.fillStyle='#e8b978';c.fillRect(X-R,Y-R,R*2,R*2);glow(X,Y+60,R*1.2,.7,'255,226,160');if(o.in){c.save();c.translate(X,0);o.in();c.restore()}c.restore();c.strokeStyle='rgba(255,255,255,.6)';c.lineWidth=16;c.lineCap='round';c.beginPath();c.arc(X,Y,R-34,Math.PI*1.08,Math.PI*1.34);c.stroke();
+  if(o.nm!==0)note('断熱ドーム',-60,-750,54,{tape:0,bg:'#fff',r:0})})}
+const uchi=(t,d,g=ALL)=>()=>kota(t,0,0,.94,{g,d:{m:'ok',aL:.3,aR:.3,...d},lit:0});
+// 外の景色とドーム
+const dsoto=(t,o={})=>soto(t,{ie:0,f:()=>{if(o.b)o.b();dome(o.x??1010,o.y??1000,o.k??.86,{sn:kSn(t)*(t<s_('j0')?1:1-pr(t,s_('j0')+2,s_('j0')+4)),in:uchi(t,o.d,o.g),...o.o});if(o.f)o.f()},f2:()=>{if(o.f2)o.f2();if(o.m!==0)kei(t)},...o.s});
+// ドームの かべ（中から見たところ）と、横に長い窓。窓の外に 黒井がいる
+function kabe(t,o={}){fill('#e3c190');glow(960,620,1300,.75,'255,232,180');for(let i=-4;i<=4;i++){c.strokeStyle='rgba(150,104,52,.38)';c.lineWidth=8;c.beginPath();c.moveTo(960+i*70,-60);c.quadraticCurveTo(960+i*250,240,960+i*300,900);c.stroke()}for(const y of[210,560]){c.strokeStyle='rgba(150,104,52,.3)';c.lineWidth=8;c.beginPath();c.moveTo(-60,y+110);c.quadraticCurveTo(960,y-70,1980,y+110);c.stroke()}
+ const x=570,y=54,w=880,h=390;c.save();sh(16,9,.45);c.fillStyle='#8793a8';c.beginPath();c.roundRect(x-26,y-26,w+52,h+52,216);c.fill();c.restore();c.lineWidth=8;c.strokeStyle='#faf7ee';c.stroke();c.save();c.beginPath();c.roundRect(x,y,w,h,190);c.clip();c.save();c.translate(x-90,y-60);c.scale(.62,.62);const vx=window.VX;soto(t,{ie:0,w:0,gy:700,sx:520,sy:300});c.restore();if(o.ku!==0)kuroC(t,x+w-(o.kx??235),y+178+(o.ky||0),.52);if(o.wf)o.wf(x,y,w,h);c.save();c.translate(x-90,y-60);c.scale(.62,.62);tenki(t);c.restore();c.restore();c.strokeStyle='rgba(255,255,255,.4)';c.lineWidth=14;c.lineCap='round';c.beginPath();c.arc(x+190,y+190,150,Math.PI*1.05,Math.PI*1.36);c.stroke()}
+const domeIn=(t,g,d,o={})=>{kabe(t,o);c.save();sh(22,-6,.35);c.drawImage(IM.floorW,-60,850,2040,600);c.restore();if(o.b)o.b();kota(t,o.x??960,o.y??975,o.k??.94,{g,d,lit:0,...o.ko});if(o.f)o.f()};
+const dgo=(t,g,d,o={})=>{cam(o.cx??960,o.cy??540,mix(o.z0||1,o.z1||o.z0||1,o.u??0),()=>domeIn(t,g,d,o));if(o.fg)o.fg();if(o.m!==0)kei(t)};
+const dnear=(t,g,d,o={})=>dgo(t,g,d,{cy:600,z0:1.32,...o});
+// 窓の外から見た もしも
+function mado(t,d,o={}){const T=ondo(t);soto(t,{ie:0,w:0});c.save();sh(30,0,.5);c.fillStyle='#dfe5ee';c.beginPath();c.moveTo(-400,-200);c.lineTo(1330,-200);c.quadraticCurveTo(1510,520,1540,1300);c.lineTo(-400,1300);c.closePath();c.fill();c.restore();c.lineWidth=14;c.strokeStyle='#faf7ee';c.stroke();for(const h of[60,1010])line([[-400,h],[1400,h]],8,'rgba(120,134,164,.5)');mulW('#aab6da');
+ const x=880,y=560,R=370;disc(x,y,R+34,'#8793a8',14);c.save();c.beginPath();c.arc(x,y,R,0,7);c.clip();c.fillStyle='#e8b978';c.fillRect(x-R,y-R,R*2,R*2);glow(x,y+80,R*1.3,.8,'255,230,170');doll(x-10,1190,1.95,{m:'ok',aL:.3,aR:.3,...d});if(o.inu)spr('inuF',x+270,y+R+30,300,{id:821});c.restore();c.strokeStyle='rgba(255,255,255,.55)';c.lineWidth=22;c.lineCap='round';c.beginPath();c.arc(x,y,R-46,Math.PI*1.08,Math.PI*1.32);c.stroke();if(o.ku!==0)kuroC(t,1690,430,.62,o.k);if(o.f)o.f();tenki(t,T);if(o.m!==0)kei(t)}
+const mulW=col=>{c.save();c.globalCompositeOperation='multiply';c.globalAlpha=.55;c.fillStyle=col;c.beginPath();c.moveTo(-400,-200);c.lineTo(1330,-200);c.quadraticCurveTo(1510,520,1540,1300);c.lineTo(-400,1300);c.fill();c.restore()};
+// ドームの中の つくえ
+function takuD(t,d,f,o={}){kabe(t,o);doll(o.dx??960,1230,2.0,d);c.save();sh(26,-8,.4);c.fillStyle='#faf7ee';c.fillRect(-20,806,W+40,300);c.restore();c.drawImage(IM.wood,-40,816,2000,900);if(f)f();if(o.m!==0)kei(t)}
