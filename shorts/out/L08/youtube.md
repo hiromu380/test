@@ -56,7 +56,7 @@
 ・宇宙の温度：約−270度。いちばん下：−273.15度
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-monkeywing、Remy Remmerswaal、Media Mike Hazard、Jeffrey、Eric、Ronnie Macdonald、Mike Lewinski、Joel Penner、summonedbyfells、doctorho、Lars K Jensen、microphylum、Global Water Forum、Alosh Bennett、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Filter Forge、Brian J. Geiger、stuff by anna（元ページは、固定コメントにあります）
+monkeywing、Remy Remmerswaal、Media Mike Hazard、Jeffrey、Eric、Ronnie Macdonald、Mike Lewinski、Joel Penner、summonedbyfells、doctorho、Lars K Jensen、microphylum、Global Water Forum、Alosh Bennett、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Filter Forge、Brian J. Geiger、stuff by anna（元ページは、コメント欄に書いています）
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -65,7 +65,7 @@ https://creativecommons.org/licenses/by/2.0/
 ## タグ（Studio の「タグ」欄にそのまま貼り付け）
 絶対零度,雪の結晶,ダイヤモンドダスト,オイミャコン,世界一寒い村,液体空気,液体窒素,液体酸素,氷点下,断熱,魔法瓶,寒さ,南極,気温,華氏,バナナで釘,こたつ,カピバラ,ペンギン,シロクマ,空気,科学,科学 雑学,雑学,面白い雑学,もしも,もしもシリーズ,アニメ 解説,VOICEVOX,青山龍星,四国めたん,物理法則お客様相談室
 
-## 固定コメント（公開したら、このコメントを書いて固定する）
+## 最初のコメントに入る写真の元ページ（公開後に自動で書かれる。貼り付け不要）
 ▼写真の元ページ（CC BY 2.0。切り抜き・色の変更などをしています）
 雪の表面：monkeywing https://www.flickr.com/photos/colinsite/4259084669
 白い木：Remy Remmerswaal https://www.flickr.com/photos/fotoremy/6874798704

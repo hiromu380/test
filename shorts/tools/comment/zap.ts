@@ -1,21 +1,12 @@
 import { defineDurable } from "@zapier/zapier-durable";
 import { createZapierSdk } from "@zapier/zapier-sdk";
 import { z } from "zod";
+import { SHORT, LONG, BY_DESCRIPTION } from "./lib/questions.ts";
+import { findCredits, CREDITS_SHA } from "./lib/credits.ts";
 
 const sdk = createZapierSdk();
 const CHANNEL_ID = "UCT7nChgnqU1fMmSPyOFHS8Q";
 const API = "https://www.googleapis.com/youtube/v3/commentThreads";
-
-// 回の番号 → 最初のコメント。No.043・E04 からは説明欄の【窓口からの質問】を使う
-const SHORT: Record<string, string> = /*SHORT*/{};
-// ロング：題名に入っている言葉 → 最初のコメント
-const LONG: Record<string, string> = /*LONG*/{};
-// 題名が日付のまま公開されたとき用：説明欄の言葉 → 回の番号
-const BY_DESCRIPTION: Record<string, string> = {
-  "本日の苦情：「空を飛べない。羽つけて」": "019",
-  "本日の苦情：「地球が丸くて遠くが見えない」": "032",
-  "本日のご注文：「雲に乗りたい」": "E02",
-};
 
 const InputSchema = z.object({
   id: z.string(),
@@ -49,7 +40,9 @@ const workflow = defineDurable({
   run: async (ctx, rawInput) => {
     const video = InputSchema.parse(rawInput);
     if (video.channelId !== CHANNEL_ID) return { skipped: true, reason: "other-channel" };
-    const text = findQuestion(video.title ?? "", video.description ?? "");
+    const question = findQuestion(video.title ?? "", video.description ?? "");
+    // 説明欄に入りきらないロングだけ、質問の下に写真の元ページを足す
+    const text = [question, findCredits(video.title ?? "")].filter(Boolean).join("\n\n");
     if (!text) return { skipped: true, reason: "no-question", title: video.title ?? "" };
 
     const existing = await ctx.step("read-video-comments", async () =>
@@ -71,7 +64,7 @@ const workflow = defineDurable({
     const mine = items.some(
       (t: any) => t?.snippet?.topLevelComment?.snippet?.authorChannelId?.value === CHANNEL_ID,
     );
-    if (mine) return { skipped: true, reason: "already-commented", text };
+    if (mine) return { skipped: true, reason: "already-commented", text, creditsSha: CREDITS_SHA };
 
     await ctx.step({
       name: "post-first-comment",

@@ -57,7 +57,7 @@
 ・カブトムシの大きさ：幼虫のときの食べ物の量と質で、大きく変わります。親からの遺伝や、温度なども関係します
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-Justus Blümer、Benny Mazur、Hypnotica Studios Infinite、TRAILSOURCE.COM、downing.amanda、Reishunger、tenaciousme、Salvation Army USA West、Robert Young、Michael Gil、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Thomas Shahan、Brian J. Geiger、Umair、Exclusive Distribution、MdAgDept、stuff by anna（元ページは、固定コメントにあります）
+Justus Blümer、Benny Mazur、Hypnotica Studios Infinite、TRAILSOURCE.COM、downing.amanda、Reishunger、tenaciousme、Salvation Army USA West、Robert Young、Michael Gil、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Thomas Shahan、Brian J. Geiger、Umair、Exclusive Distribution、MdAgDept、stuff by anna（元ページは、コメント欄に書いています）
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -66,7 +66,7 @@ https://creativecommons.org/licenses/by/2.0/
 ## タグ（Studio の「タグ」欄にそのまま貼り付け）
 酸素,カブトムシ,巨大昆虫,昆虫,トンボ,メガネウラ,古代生物,石炭紀,幼虫,エベレスト,富士山,さび,地球,もしも,もしもシリーズ,科学,科学 雑学,雑学,面白い雑学,アニメ 解説,VOICEVOX,青山龍星,四国めたん,物理法則お客様相談室
 
-## 固定コメント（公開したら、このコメントを書いて固定する）
+## 最初のコメントに入る写真の元ページ（公開後に自動で書かれる。貼り付け不要）
 ▼写真の元ページ（CC BY 2.0。切り抜き・色の変更などをしています）
 りんご：Justus Blümer https://www.flickr.com/photos/justusbluemer/6042863021
 とうもろこし：Benny Mazur https://www.flickr.com/photos/benimoto/1057213592

@@ -45,7 +45,7 @@
 ・永遠に届かない：いまの宇宙のふくらみ方が続く場合
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-Lwp Kommunikáció、Maxwell Hamilton、äquinoktium、NASA Remix Man、Davide De Martin、Ballee、Sam Churchill、Parker Knight、Strange Ones、Electric-Eye、Iain A Wanless、TRAILSOURCE.COM、Leigh Blackall、Todd Vanyo、Anders Sandberg、vijay chennupati、J. Ott、Lars K Jensen、thekirbster、tomohisa suna、Ben Heinrich、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Filter Forge、EvelynGiggles、Thomas Shahan、Brian J. Geiger、Iñaki de Bilbao（元ページは、固定コメントにあります）
+Lwp Kommunikáció、Maxwell Hamilton、äquinoktium、NASA Remix Man、Davide De Martin、Ballee、Sam Churchill、Parker Knight、Strange Ones、Electric-Eye、Iain A Wanless、TRAILSOURCE.COM、Leigh Blackall、Todd Vanyo、Anders Sandberg、vijay chennupati、J. Ott、Lars K Jensen、thekirbster、tomohisa suna、Ben Heinrich、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Filter Forge、EvelynGiggles、Thomas Shahan、Brian J. Geiger、Iñaki de Bilbao（元ページは、コメント欄に書いています）
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -54,7 +54,7 @@ https://creativecommons.org/licenses/by/2.0/
 ## タグ（Studio の「タグ」欄にそのまま貼り付け）
 宇宙の果て,宇宙のはて,宇宙の果て どうなってる,宇宙,宇宙 雑学,光の速さ,光年,恐竜,ティラノサウルス,火星,火星 夕焼け,木星,海王星,ボイジャー1号,ボイジャー1号 1光日,ブラックホール,銀河,天の川銀河,宇宙の膨張,プロキシマケンタウリ,かくれんぼ,科学,科学 雑学,雑学,面白い雑学,もしも,もしもシリーズ,アニメ 解説,VOICEVOX,青山龍星,四国めたん,物理法則お客様相談室
 
-## 固定コメント（公開したら、このコメントを書いて固定する）
+## 最初のコメントに入る写真の元ページ（公開後に自動で書かれる。貼り付け不要）
 ▼写真の元ページ（CC BY 2.0。切り抜き・色の変更などをしています）
 天の川銀河の想像図：Lwp Kommunikáció https://www.flickr.com/photos/lwpkommunikacio/16227397141
 銀河：Maxwell Hamilton https://www.flickr.com/photos/mualphachi/20908548189

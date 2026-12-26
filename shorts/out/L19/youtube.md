@@ -63,7 +63,7 @@
 ・アサリのいる所：潮の満ち引きする所から、深さ約10mくらいまでの、砂や泥の浅い海です
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-U.S. Fish and Wildlife Service Headquarters、Remus Pereni、isamiga76、Conal Gallagher、nagranee、Jason Cartwright、abnederveld、downing.amanda、Steven Straiton、Salvation Army USA West、Robert Young、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Global Water Forum、Thomas Shahan、Brian J. Geiger、Umair、MdAgDept、georgereyes、stuff by anna、jackoscage（元ページは、固定コメントにあります）
+U.S. Fish and Wildlife Service Headquarters、Remus Pereni、isamiga76、Conal Gallagher、nagranee、Jason Cartwright、abnederveld、downing.amanda、Steven Straiton、Salvation Army USA West、Robert Young、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Global Water Forum、Thomas Shahan、Brian J. Geiger、Umair、MdAgDept、georgereyes、stuff by anna、jackoscage（元ページは、コメント欄に書いています）
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -72,7 +72,7 @@ https://creativecommons.org/licenses/by/2.0/
 ## タグ（Studio の「タグ」欄にそのまま貼り付け）
 海水,海の底,深海,潮干狩り,アサリ,瀬戸内海,海底ケーブル,マリアナ海溝,海嶺,ハワイ,富士山,干潮,満潮,地球,宇宙,もしも,もしもシリーズ,科学,科学 雑学,雑学,面白い雑学,アニメ 解説,VOICEVOX,青山龍星,四国めたん,物理法則お客様相談室
 
-## 固定コメント（公開したら、このコメントを書いて固定する）
+## 最初のコメントに入る写真の元ページ（公開後に自動で書かれる。貼り付け不要）
 ▼写真の元ページ（CC BY 2.0。切り抜き・色の変更などをしています）
 アサリのかわりの 貝がら：U.S. Fish and Wildlife Service Headquarters https://www.flickr.com/photos/usfwshq/12369294993
 小さい船：Remus Pereni https://www.flickr.com/photos/remus/19362234498

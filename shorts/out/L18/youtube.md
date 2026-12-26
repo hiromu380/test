@@ -61,7 +61,7 @@
 ・山は約10kmが限界：地球の岩のかたさと重さから考えた、だいたいの目安です
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-Yortw、KateMonkey、torbakhopper、Nuraishah Bazilah Affandi、Salvation Army USA West、Neil Conway、Blue Stahli Luân、Remus Pereni、Robert Young、Steven Straiton、Lars K Jensen、microphylum、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Global Water Forum、Thomas Shahan、Brian J. Geiger、Umair、MdAgDept、ayako、Zanpei、stuff by anna、jackoscage（元ページは、固定コメントにあります）
+Yortw、KateMonkey、torbakhopper、Nuraishah Bazilah Affandi、Salvation Army USA West、Neil Conway、Blue Stahli Luân、Remus Pereni、Robert Young、Steven Straiton、Lars K Jensen、microphylum、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Global Water Forum、Thomas Shahan、Brian J. Geiger、Umair、MdAgDept、ayako、Zanpei、stuff by anna、jackoscage（元ページは、コメント欄に書いています）
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -70,7 +70,7 @@ https://creativecommons.org/licenses/by/2.0/
 ## タグ（Studio の「タグ」欄にそのまま貼り付け）
 地球,四角い地球,立方体,地球儀,重力,坂道,海の深さ,空気,宇宙,月食,朝日,富士山,ロープウェイ,小惑星,惑星,もしも,もしもシリーズ,科学,科学 雑学,宇宙 雑学,雑学,面白い雑学,アニメ 解説,VOICEVOX,青山龍星,四国めたん,物理法則お客様相談室
 
-## 固定コメント（公開したら、このコメントを書いて固定する）
+## 最初のコメントに入る写真の元ページ（公開後に自動で書かれる。貼り付け不要）
 ▼写真の元ページ（CC BY 2.0。切り抜き・色の変更などをしています）
 地球儀：Yortw https://www.flickr.com/photos/yortw/5880709820
 じゃがいも：KateMonkey https://www.flickr.com/photos/katemonkey/4639647687

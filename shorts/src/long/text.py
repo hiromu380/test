@@ -23,10 +23,10 @@ ex=getattr(P,'EXTRA','')
 ph=f'▼写真（CC BY 2.0。切り抜き・色の変更などをしています）\n{cr}\nhttps://creativecommons.org/licenses/by/2.0/\n{ex}楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/'
 def desc(ph):return f"{P.DESC.strip()}\n\nあなたの苦情も、コメント欄の窓口で受付中です。\n\n▼目次\n"+'\n'.join(f'{tm(k)} {l}' for k,l in ch)+f"\n\n▼登場人物\n{CAST}\n\n▼計算の条件\n{P.COND.strip()}\n\n{ph}\n\n{P.HASH}"
 d=desc(ph);pin=''
-if len(d.encode())>4950:   # 入りきらない時: 用途を省く → 作者名だけにして、元ページは固定コメントへ
+if len(d.encode())>4950:   # 入りきらない時: 用途を省く → 作者名だけにして、元ページは最初のコメントへ（Zapier が公開後に自動で書く）
     c2='\n'.join(l.split('：',1)[-1] for l in cr.split('\n'));d=desc(ph.replace(cr,c2))
 if len(d.encode())>4950:
-    names='、'.join(dict.fromkeys(l.split('：',1)[-1].rsplit(' ',1)[0] for l in cr.split('\n')));d=desc(ph.replace(cr,names+'（元ページは、固定コメントにあります）'));pin=f'\n## 固定コメント（公開したら、このコメントを書いて固定する）\n▼写真の元ページ（CC BY 2.0。切り抜き・色の変更などをしています）\n{cr}\nhttps://creativecommons.org/licenses/by/2.0/\n'
+    names='、'.join(dict.fromkeys(l.split('：',1)[-1].rsplit(' ',1)[0] for l in cr.split('\n')));d=desc(ph.replace(cr,names+'（元ページは、コメント欄に書いています）'));pin=f'\n## 最初のコメントに入る写真の元ページ（公開後に自動で書かれる。貼り付け不要）\n▼写真の元ページ（CC BY 2.0。切り抜き・色の変更などをしています）\n{cr}\nhttps://creativecommons.org/licenses/by/2.0/\n'
 for x in(P.TITLE,*[s[1] for s in P.SHORTS]):
     if len(x)>100:raise SystemExit('題名が長い '+x)
 if len(d.encode())>5000:print('説明欄が長い（5000バイトまで）',len(d.encode()),file=sys.stderr)

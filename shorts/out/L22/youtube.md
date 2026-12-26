@@ -60,7 +60,7 @@
 ・扇風機：風で、人のにおいや息がうすまり、蚊も飛びにくくなります。完全にふせげるわけではありません。蚊が多い所では、虫よけや、かやも使ってください
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-Forest Service Northern Region、tsduff、amanderson2、alpha6006、peachberry98、Morgan Kern、hobvias sudoneighm、Salvation Army USA West、David~O、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Filter Forge、Thomas Shahan、Brian J. Geiger、Iñaki de Bilbao、Umair（元ページは、固定コメントにあります）
+Forest Service Northern Region、tsduff、amanderson2、alpha6006、peachberry98、Morgan Kern、hobvias sudoneighm、Salvation Army USA West、David~O、Lars K Jensen、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Filter Forge、Thomas Shahan、Brian J. Geiger、Iñaki de Bilbao、Umair（元ページは、コメント欄に書いています）
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -69,7 +69,7 @@ https://creativecommons.org/licenses/by/2.0/
 ## タグ（Studio の「タグ」欄にそのまま貼り付け）
 蚊の話,昆虫,ハエ,アブ,ヌカカ,絶滅,生態系,カカオ,チョコレート,マラリア,アイスランド,トナカイ,もしも,もしもシリーズ,科学,科学 雑学,雑学,面白い雑学,アニメ 解説,VOICEVOX,青山龍星,四国めたん,物理法則お客様相談室
 
-## 固定コメント（公開したら、このコメントを書いて固定する）
+## 最初のコメントに入る写真の元ページ（公開後に自動で書かれる。貼り付け不要）
 ▼写真の元ページ（CC BY 2.0。切り抜き・色の変更などをしています）
 蚊が花粉をはこぶランのなかま：Forest Service Northern Region https://www.flickr.com/photos/fsnorthernregion/14708713672
 アイスランドの花畑：tsduff https://www.flickr.com/photos/48303796@N00/329588863/

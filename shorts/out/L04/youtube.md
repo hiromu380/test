@@ -45,7 +45,7 @@
 ・電気をつけなおす順番は、実際の「ブラックスタート」を短くまとめたもの。実際は水力発電所を、非常用の発電機や電池で動かしはじめます（まわし車はお話です）
 
 ▼写真（CC BY 2.0。切り抜き・色の変更などをしています）
-Jakob Montrasio、Thomas Shahan、Brian J. Geiger、Richie Diesterheft、Snarky1、bettyx1138、Janine、Alper Çuğun、stockicide、My Nikon D700 World、Jamie、Duncan Verrall、Josué Goge、Alosh Bennett、Cezary Borysiuk、U.S. Department of Agriculture、Jan Ramroth、David A、Rachel Kramer、Carl Wycoff、RURU HEBE Lucero del Alba、Serene Vannoy、Moorthy Gounder、H.C. Williams、DeSmogCanada、Elias Gayles、Reishunger、GaBiTo_11、BeckyF、David Murray、Lars K Jensen、thekirbster、tomohisa suna、Ben Heinrich、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Filter Forge、EvelynGiggles、Lwp Kommunikáció、Umair、Exclusive Distribution、MdAgDept、Miguel Balles Teros、Tony Austin、georgereyes、Karri Huhtanen、Roberto Verzo、stuff by anna（元ページは、固定コメントにあります）
+Jakob Montrasio、Thomas Shahan、Brian J. Geiger、Richie Diesterheft、Snarky1、bettyx1138、Janine、Alper Çuğun、stockicide、My Nikon D700 World、Jamie、Duncan Verrall、Josué Goge、Alosh Bennett、Cezary Borysiuk、U.S. Department of Agriculture、Jan Ramroth、David A、Rachel Kramer、Carl Wycoff、RURU HEBE Lucero del Alba、Serene Vannoy、Moorthy Gounder、H.C. Williams、DeSmogCanada、Elias Gayles、Reishunger、GaBiTo_11、BeckyF、David Murray、Lars K Jensen、thekirbster、tomohisa suna、Ben Heinrich、Jan-Erik Finnberg、Davidwhitewolf of Random Nuclear Strikes blog、Filter Forge、EvelynGiggles、Lwp Kommunikáció、Umair、Exclusive Distribution、MdAgDept、Miguel Balles Teros、Tony Austin、georgereyes、Karri Huhtanen、Roberto Verzo、stuff by anna（元ページは、コメント欄に書いています）
 https://creativecommons.org/licenses/by/2.0/
 楽器の音：FluidR3 GM　声：VOICEVOX https://voicevox.hiroshiba.jp/
 
@@ -54,7 +54,7 @@ https://creativecommons.org/licenses/by/2.0/
 ## タグ（Studio の「タグ」欄にそのまま貼り付け）
 電気が止まったら,電気がなくなったら,もし電気がなかったら,停電,電気,星空,天の川,流れ星,星 見えない,光害,発電所,水力発電,ブラックスタート,冷蔵庫,糸電話,人力発電,乳牛,宇宙 雑学,科学,科学 雑学,雑学,面白い雑学,理科,もしも,もしもシリーズ,アニメ 解説,VOICEVOX,青山龍星,四国めたん,物理法則お客様相談室
 
-## 固定コメント（公開したら、このコメントを書いて固定する）
+## 最初のコメントに入る写真の元ページ（公開後に自動で書かれる。貼り付け不要）
 ▼写真の元ページ（CC BY 2.0。切り抜き・色の変更などをしています）
 夜の町：Jakob Montrasio https://www.flickr.com/photos/yakobusan/3836763010
 天の川：Thomas Shahan https://www.flickr.com/photos/49580580@N02/19935074914
