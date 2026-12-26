@@ -36,7 +36,7 @@ const KEY={
  a7(t){kao(t,'a7',{aL:1.57,aR:1.57})},
  a8(t){kyo(t,()=>{clerkS(330,360,.62);const u=eio(pr(t,v_('a8'),v_('a8')+1.4));for(let i=0;i<4;i++){const k=1-i*.2;still(()=>toi(560+i*60,820-i*140,mix(560+i*60,1840-i*90,u),860-i*150,74*k,{wt:1}))}cardN(1200,250,back(pr(u,.7,1)),'約4.1km',{z:150,col:RE})})},
  a9(t){niwa(t,()=>doll(900,905,1.3,{m:'ok',aL:.4,aR:2.6}),{z:1.1,x:60})},
- a10(t){kyo(t,()=>{clerkS(480,420,.8);const u=eio(pr(t,v_('a10')-.1,v_('a10')+1.0));tokei(1310,500,290,1+u,u*60)})},
+ a10(t){kyo(t,()=>{clerkS(480,420,.8);const u=eio(pr(t,v_('a10')-.1,v_('a10')+1.0));tokei(1310,500,290,u,u*60)})},
  a11(t){kao(t,'a11',{aL:2.2,aR:2.2})},a12(t){kao(t,'a12',{aL:2.8,aR:2.8})},
  a13(t){kyo(t,()=>{clerkS(960,470,1.05)})},
  a14(t){kyo(t,()=>{doll(430,905,1.25,{m:'ok',aL:.4,aR:mix(1.0,2.2,.5+.5*Math.sin(t*5))});wa(t,1260,500,280,eio(pr(t,v_('a14'),v_('a14')+2.0)))})},
