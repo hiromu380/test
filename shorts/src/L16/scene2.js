@@ -10,10 +10,7 @@ const star4=(x,y,r,col)=>{c.fillStyle=col;c.beginPath();for(let j=0;j<8;j++){con
 const still=f=>{const q=t2;t2=0;f();t2=q};
 function haku(x,y,k,o={}){const f=o.hz??7,q=Math.sin(t2x*f),run=o.run?1.5:1;doll(x,y-Math.abs(Math.cos(t2x*f))*(o.bo??10)*k,k,{m:'ok',aL:.35+q*.5*run,aR:.35-q*.5*run,wk:q*.42*run,lean:o.run?.12:.02,...o})}
 const lerp3=(a,b,u)=>a.map((v,i)=>Math.round(mix(v,b[i],cl(u)))),rgb=a=>`rgb(${a})`;
-function taiyo(x,y,R,o={}){const h=o.h||0,A=h<0?lerp3([255,226,120],[255,120,70],-h):lerp3([255,226,120],[255,255,255],h),B=h<0?lerp3([255,166,40],[176,34,20],-h):lerp3([255,166,40],[168,214,255],h),G=h<0?'255,120,70':h>.4?'220,236,255':'255,214,120';
- if(o.gl!==0)glow(x,y,R*(o.gl||2.2),(o.ga??.75),G);at(x,y,1,()=>{c.save();sh(18,6,.25);c.fillStyle='#fffaf0';c.beginPath();for(let i=0;i<56;i++){const a=i*P2/56,r=R*(1.035+.012*hash(i));c.lineTo(Math.cos(a)*r,Math.sin(a)*r)}c.closePath();c.fill();c.restore();c.save();c.beginPath();c.arc(0,0,R,0,7);c.clip();const g=c.createRadialGradient(-R*.2,-R*.25,R*.1,0,0,R*1.05);g.addColorStop(0,rgb(A));g.addColorStop(1,rgb(B));c.fillStyle=g;c.fillRect(-R,-R,2*R,2*R);
- if(R>120)for(let i=0;i<46;i++){const a=hash(i)*P2,q=Math.sqrt(hash(i+50))*R*.96,s=R*(.03+.05*hash(i+90));c.fillStyle=i%2?'rgba(255,255,255,.22)':h<0?'rgba(120,10,0,.16)':'rgba(226,100,10,.13)';c.beginPath();c.ellipse(Math.cos(a+t2*.03)*q,Math.sin(a+t2*.03)*q,s*1.5,s,a,0,7);c.fill()}c.restore()},jit(31,.006));
- if(o.ray)for(let i=0;i<20;i++){const a=i*P2/20+t2*.1,q=1.12+.05*Math.sin(t2*5+i);pen([[x+Math.cos(a)*R*q,y+Math.sin(a)*R*q],[x+Math.cos(a)*R*(q+o.ray),y+Math.sin(a)*R*(q+o.ray)]],Math.max(8,R*.05),h>.4?'#fff':'#ffd84a',1,1400+i)}}
+const taiyo=honoo;
 const uch=(t,v=10)=>{fill('#070b1c');const X=(t*v)%800;c.drawImage(IM.starN,-80-X*.5,-80,2700,1300)};
 const bez=(a,b,d,n=26)=>[...Array(n+1).keys()].map(i=>{const u=i/n;return[(1-u)**2*a[0]+2*u*(1-u)*b[0]+u*u*d[0],(1-u)**2*a[1]+2*u*(1-u)*b[1]+u*u*d[1]]});
 const spd=(t,n,col='rgba(255,255,255,.5)',y0=120,y1=900,v=3600)=>{for(let i=0;i<n;i++){const x=W+300-((hash(i)*2600+t*v*(.7+hash(i+3)*.6))%2700),y=mix(y0,y1,hash(i+30));line([[x,y],[x+160+hash(i)*240,y]],3+hash(i+8)*5,col)}};

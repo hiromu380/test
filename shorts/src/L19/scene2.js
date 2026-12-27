@@ -82,3 +82,5 @@ const yuu=(a=.55)=>mul('#ff9d62',a),yoru=(a=.8)=>mul('#2a3878',a);
 const hosi=(y=560)=>{for(let i=0;i<60;i++)star4(hash(i*3)*W,hash(i*3+1)*y,2+hash(i+2)**3*8,'rgba(255,250,235,.9)')};
 // 谷の かべ。両がわ。a: すきまの 半分（上）、b: 下
 function kabe(t,a,b,sy=0,o={}){for(const e of[-1,1]){const p=(j=0)=>{c.beginPath();c.moveTo(960+e*1100,-60);for(let i=0;i<=24;i++){const y=-60+i*52;c.lineTo(960+e*(mix(a,b,i/24)+(hash(i+Math.floor(sy/52)*1+(e>0?40:0))-.5)*46+j),y)}c.lineTo(960+e*1100,1200);c.closePath()};c.save();sh(30,0,.5);p();c.fillStyle='#f3ecdb';c.fill();c.restore();c.save();p(12);c.clip();const m=IM.canyA,h=1400,Y=((sy%h)+h)%h;for(const q of[0,1]){const f=(Math.floor(sy/h)+q)%2;c.save();c.translate(0,-Y+q*h-60);if(f){c.translate(0,h);c.scale(1,-1)}c.filter='grayscale(.75)';c.drawImage(m,0,m.height*.27,m.width,m.height*.6,e<0?-420:960,-1,1500,h+2);c.restore()}c.fillStyle='rgba(58,62,96,.35)';c.fillRect(0,0,W,H);c.fillStyle=`rgba(24,18,40,${o.dk??.35})`;c.fillRect(0,0,W,H);c.restore()}}
+// 太陽は まぶしい 白っぽい 黄色と 光の線（プリンや ボールに 見えないように）
+function sunD(x,y,R,q=0,o={}){hiru(x,y,R*.92,q*.8)}

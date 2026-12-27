@@ -82,3 +82,5 @@ function bin(x,y,k,n,lab){at(x,y,k,()=>{c.save();sh(16,9,.35);c.fillStyle='rgba(
 const iwa=(x,y,s,i=0)=>at(x,y,s/100,()=>{const q=j=>(hash(i*9+j)-.5)*22,P=[[-60,10],[-54+q(1),-38+q(2)],[-20+q(3),-70+q(4)],[24+q(5),-62+q(6)],[52+q(7),-28+q(8)],[62,10]];paper(()=>{P.forEach((p,k)=>k?c.lineTo(...p):c.moveTo(...p));c.closePath()},['#8c7c70','#7d6f66','#99897a'][i%3],9);c.fillStyle='rgba(255,255,255,.13)';c.beginPath();c.moveTo(...P[1]);c.lineTo(...P[2]);c.lineTo(-6,-26);c.closePath();c.fill();c.fillStyle='rgba(20,10,20,.16)';c.beginPath();c.moveTo(...P[3]);c.lineTo(...P[4]);c.lineTo(...P[5]);c.lineTo(4,4);c.closePath();c.fill()});
 // 飛行機。a: 進む向き（右=0、上=マイナス）
 const hiko=(x,y,w,a)=>spr('hikoki',x,y,w,{ay:.5,id:91,fl:1,r:a-.82});
+// 太陽は まぶしい 白っぽい 黄色と 光の線（プリンや ボールに 見えないように）
+function sunD(x,y,R,q=0,o={}){hiru(x,y,R*.92,q*.8)}

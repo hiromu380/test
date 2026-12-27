@@ -101,3 +101,5 @@ const maru=(t,a,x,y,rx,ry)=>pen(oval(x,y,rx,ry),14,RE,cl((t-a)/.45),770);
 /* 飛んでいるカモメ：足は出さず、羽ばたく羽を紙で足す（x,yは おなかの下） */
 function gullF(t,x,y,w){const h=w*.842,f=Math.sin(Math.floor(t*12)/12*13),wing=(k,col,s)=>{c.save();c.translate(x+.05*w,y-.36*h);c.rotate(k);c.scale(s,s);paper(()=>{c.moveTo(-.17*w,0);c.quadraticCurveTo(-.10*w,-.42*w,.20*w,-.72*w);c.quadraticCurveTo(.24*w,-.30*w,.17*w,.02*w);c.closePath()},col,9);c.beginPath();c.moveTo(.055*w,-.585*w);c.lineTo(.20*w,-.72*w);c.quadraticCurveTo(.225*w,-.56*w,.222*w,-.47*w);c.closePath();c.fillStyle='#4a4f58';c.fill();c.restore()};
  wing(.55+f*.55,'#b9bec6',.86);c.save();c.beginPath();c.rect(x-w,y-h*2,w*2,h*2);c.clip();spr('gullW',x,y+.345*h,w,{id:829,fl:1});c.restore();wing(.15+f*.75,'#d9dde2',1)}
+// 太陽は まぶしい 白っぽい 黄色と 光の線（プリンや ボールに 見えないように）
+function sunD(x,y,R,q=0,o={}){hiru(x,y,R*.92,q*.8)}

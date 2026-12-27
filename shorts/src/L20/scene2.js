@@ -65,3 +65,5 @@ const hako=(x,y,k)=>at(x,y,k,()=>{paper(()=>c.roundRect(-80,-110,160,110,14),'#7
 // 2人の おきゃくの シロクマ と カブト
 const kuma_=(x,y,w,o={})=>{spr('bear',x,y,w,{id:73,...o,r:o.r||0,kab:0});if(o.kab)kab(x+(o.kx??-.02)*w,y-w*(o.ky??1.02),o.kab,{B:1,fl:1,s:0})};
 const hudN_=(a,b,k=1)=>at(400,112,k,()=>{c.save();sh(14,8,.4);c.fillStyle='#fdfbf4';c.beginPath();c.roundRect(-300,-62,600,124,20);c.fill();c.restore();tx(b,0,4,74,RE,{f:DG})});
+// 太陽は まぶしい 白っぽい 黄色と 光の線（プリンや ボールに 見えないように）
+function sunD(x,y,R,q=0,o={}){hiru(x,y,R*.92,q*.8)}
