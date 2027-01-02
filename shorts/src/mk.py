@@ -1,4 +1,4 @@
-"""台本の下書きを src/<回>/script.json に書き出す。使い方: python src/mk.py（No.005〜042 と、お見積り課 E01〜。直したいときはここを編集して実行し直す）
+"""台本の下書きを src/<回>/script.json に書き出す。使い方: python src/mk.py（No.005〜043 と、お見積り課 E01〜。直したいときはここを編集して実行し直す）
 行の書き方: (話す人, 字幕, 声[(文, 口調, {上書き})], {then など})。文の終わりに end、始まりに mark の印を付けられる。印の後ろの gap が「間」になる"""
 import json, os
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -554,6 +554,17 @@ EP["042"] = dict(title="背がのびない", q=["背が", "のびない"], stamp
  K(["なんで [いまごろー！？]"], ("なんで、いまごろー！？", "k", dict(end="hush", gap=2.4))),
  end("遠いです。", ("足が。", "d", dict(gap=.45)))],
  sheet="S2+.9 dewa+1 grow+.7 grow+1.5 grow+2.7 S3+.5 walk+1.2 hit+.2 nai+.7 S5+1.8 S6+.5 S7+1.8 wait+.8 wait+2 S8+.7 S9+1 S10+.8 hush+1.2 hush+2.1 S11+.4")
+EP["043"] = dict(title="メガネがくもる", q=["メガネが", "くもる"], stamp="サングラスです", open=hook("見えなーい！", s=1.0, i=2.0), hook="S2+0", lines=[
+ ask2(["メガネが [くもる！]"], ("ねえ！", "k", dict(s=1.25, i=1.7, gap=.08)), ("メガネが、くもるんだけど！",)),
+ K(["くもり [ぜんぶ]", "[なくして！]"], ("くもり、ぜんぶ、なくして！", "k", dict(k="クモリ'、ゼ'ンブ、ナクシテ'", s=1.05, gap=.4))),
+ C(["では [ぜんぶ]"], ("では。", "d", dict(gap=.3)), ("ぜんぶ。", "d", dict(end="kyu", gap=1.6))),
+ K(["[見えるー！]"], ("見えるー！", "k", dict(s=1.0, i=2.0, gap=.7))),
+ C(["なお [空の雲]も", "同じ [水の粒]です"], ("なお。", "d", dict(gap=.45)), ("空の雲も、同じ、水の粒です。", "c", dict(s=1.05, mark="sora", gap=.75))),
+ C(["地球の [約7割]は", "[雲の下]です"], ("地球の、およそ7割は、雲の下です。", "c", dict(k="チキュウノ'、オヨソ'/ナナ'ワリワ、ク'モノ/シタデ'_ス", s=1.06, end="fuku", gap=3.45)), lead=.5),
+ K(["[晴れたー！]"], ("晴れたー！", "k", dict(s=1.0, i=2.0, mark="hare0", end="hare", gap=4.25)), lead=1.5),
+ K(["まぶしくて", "[見えなーーい！]"], ("まぶしくて、見えなーーい！", "k", dict(s=.92, i=2.0, mark="mabu", end="hush", gap=.7)), lead=1.05),
+ C([], ("サングラスです。", "d", dict(s=.98, p=-.05, v=1, mark="sg", end="stamp", gap=.95)))],
+ sheet=".9 hi+.5 beat1-.1 S2+.8 kyu+.3 kyu+1 S4+.4 S5+.4 sora+.5 sora+1.4 S6+.8 fuku+.5 fuku+1.2 fuku+2 fuku+2.7 S7+.6 hare-.2 hare+.9 hare+1.6 hare+2.4 S8-.1 S8+.4 mabu+.8 sg+.3")
 EP["E03"] = dict(title="富士山を動かしたい", q=["富士山を", "動かしたい"], stamp="E席です", next=["E04", "家に温泉がほしい"], open=EP["E01"]["open"], lines=[
  K(["富士山を [うちの前に]", "[動かしたい！]"], ("ねえ！", "k", dict(s=1.1, i=1.7, gap=.18)), ("富士山を、うちの前に、動かしたいんだけど！", "k", {}), ("いくら？", "k", dict(end="beat1", gap=1.0))),
  C(["[お見積り]いたします"], ("お見積り、いたします。", "e", dict(end="go", gap=.7))),
@@ -568,7 +579,7 @@ EP["E03"] = dict(title="富士山を動かしたい", q=["富士山を", "動か
  K(["[反対側だったー！]"], ("反対側だったー！", "k", dict(end="hush", gap=1.1))),
  C([], ("富士山は。", "f", dict(gap=.35)), ("イーせきです。", "f", dict(s=.95, v=1, mark="stamp", gap=1.2)), lead=.12)],
  sheet="S2+.8 go+.4 S4+1.2 truck+.6 S5+.6 S6+1.2 oku+1 print+1 total2+.8 S8+.6 S9+1.5 oi+.8 S10+1 S11+.8 shin+1.2 ride+.8 ride+2 S12+.7")
-NEXT = {"004": "冬が寒い", **{f"{int(k)-1:03d}": e["title"] for k, e in EP.items() if k.isdigit()}, "042": "メガネがくもる"}
+NEXT = {"004": "冬が寒い", **{f"{int(k)-1:03d}": e["title"] for k, e in EP.items() if k.isdigit()}, "043": "学校が遠い"}
 cast = json.load(open(f"{ROOT}/src/003/script.json", encoding="utf-8"))["cast"]
 if __name__ == "__main__":
     for ep, e in EP.items():
