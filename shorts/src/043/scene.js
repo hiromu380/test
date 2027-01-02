@@ -1,4 +1,4 @@
-// No.043「メガネがくもる」 レンズのくもりも空の雲も、小さな水の粒。雲に おおわれているのは 地球の約67%（数え方で56〜73%）。20度・湿度50%の露点は 9.3度
+// No.043「メガネがくもる」 レンズのくもりも空の雲も、小さな水の粒。雲に おおわれているのは 地球の約67%。20度・湿度50%の露点は 9.3度
 // 日なたの計算: 太陽の高さ33度。高さ2mの窓から 2÷tan33°＝約3.1m奥まで届く。窓から0.5mの人には (ふちの奥行き−0.5)×tan33° の高さまで当たり、窓の上わくの分で 約1.7m が上限
 // 画面の約束: 左の壁に掃き出し窓がある部屋を、1点透視でかく。消失点 VX,VY。f: 手前ほど大きい。窓からの奥行き m（外はマイナス）の点は x=VX-(470-248m)f, y=VY+310f。1m=248f px
 // 陸の形: Natural Earth（公有）を 東経130度・北緯18度 の正面から見たもの。半径1000
@@ -38,7 +38,7 @@ function home(o={}){const cl=o.cl??1;c.fillStyle='#ffeccc';c.fillRect(-500,-200,
  c.fillStyle='#c08a55';c.fillRect(-900,1010,3000,1500);c.strokeStyle='#a87444';c.lineWidth=5;c.beginPath();for(let i=-9;i<12;i++){const k=i*150;c.moveTo(VX+k,1010);c.lineTo(VX+k*5,VY+1550)}c.stroke();c.fillStyle='#8f6238';c.fillRect(430,996,1500,18);
  // 棚・植木ばち・額
  box(760,850,330,160,10,'#a5683a',INK,8);c.fillStyle='#8a5530';c.fillRect(920,858,8,146);for(const x of[895,953]){c.fillStyle=YE;c.beginPath();c.arc(x,930,8,0,7);c.fill()}
- c.strokeStyle='#3f8a4a';c.lineWidth=14;c.lineCap='round';for(const[a,b]of[[-60,-70],[-28,-110],[10,-120],[46,-96],[70,-56]]){c.beginPath();c.moveTo(990,800);c.quadraticCurveTo(990+a*.3,800+b*.8,990+a,800+b);c.stroke()}poly([[948,790],[1032,790],[1018,848],[962,848]],'#e07a4a');c.strokeStyle=INK;c.lineWidth=7;c.stroke();
+ if(!o.bare){c.strokeStyle='#3f8a4a';c.lineWidth=14;c.lineCap='round';for(const[a,b]of[[-60,-70],[-28,-110],[10,-120],[46,-96],[70,-56]]){c.beginPath();c.moveTo(990,800);c.quadraticCurveTo(990+a*.3,800+b*.8,990+a,800+b);c.stroke()}poly([[948,790],[1032,790],[1018,848],[962,848]],'#e07a4a');c.strokeStyle=INK;c.lineWidth=7;c.stroke()}
  box(770,520,190,150,8,'#fffdf2',INK,9);c.fillStyle='#9fd6ff';c.fillRect(786,536,158,70);c.fillStyle='#5cc26a';c.fillRect(786,604,158,50);
  // 左の壁
  poly([[430,1010],[430,-200],[-900,-200],[-900,VY+310*1800/470],[430,1010]],'#f3d9ac');c.strokeStyle='#d9b985';c.lineWidth=8;c.beginPath();c.moveTo(430,1010);c.lineTo(430,-200);c.stroke();c.strokeStyle='#8f6238';c.lineWidth=18;c.beginPath();c.moveTo(430,1004);c.lineTo(-900,VY+310*1800/470-6);c.stroke();
@@ -46,8 +46,9 @@ function home(o={}){const cl=o.cl??1;c.fillStyle='#ffeccc';c.fillRect(-500,-200,
  const X=f=>GX(0,f),B=f=>GV(f),U=f=>GV(f)-496*f,Q=[[X(FN),B(FN)],[X(FN),U(FN)],[X(FF),U(FF)],[X(FF),B(FF)]];c.save();poly(Q);c.clip();
  let g=c.createLinearGradient(0,340,0,VY);g.addColorStop(0,'#aeb9c9');g.addColorStop(1,'#cdd5e0');c.fillStyle=g;c.fillRect(0,300,430,420);if(cl>0){fade(cl,()=>{for(const[x,y,s]of[[60,430,.6],[210,500,.5],[340,560,.45],[120,590,.5],[290,650,.35],[20,660,.4]])cloudG(x,y,s,y%20?'#bcc6d4':'#c3ccd9')})}
  if(cl<1)fade(1-cl,()=>{g=c.createLinearGradient(0,340,0,VY);g.addColorStop(0,'#3f9fec');g.addColorStop(1,'#c9ebff');c.fillStyle=g;c.fillRect(0,300,430,420)});
+ if(o.sl!=null&&o.sl<.5){const L=x=>VY-(VX-x)*o.sl,PF=[[-20,.52,-46],[95,.3,-12],[175,.44,-44],[262,.24,-14],[318,.33,-30],[392,.2,-10]];for(const[d,k,col]of[[0,1,'#eef2f7'],[16,.97,'#cbd4e0'],[40,.9,'#b6c0ce']]){c.save();c.filter='blur(3px)';c.fillStyle=col;c.beginPath();c.moveTo(-60,150);c.lineTo(460,150);c.lineTo(460,L(460)-34-d);c.lineTo(-60,L(-60)-56-d);c.fill();for(const[x,q,y]of PF)cloudG(x+d*.3,L(x)+y-d-30*q,q*k,col);c.restore()}} // 雲。下のはしから晴れていく
  c.fillStyle='#b7c4da';c.fillRect(0,VY,430,700);const D=o.D??99;c.fillStyle='#93a9c8';c.beginPath();c.moveTo(0,VY+2);for(let i=0;i<=10;i++)c.lineTo(i*43,VY-22-26*hash(i+4));c.lineTo(430,VY+2);c.fill();
- if(D<60){const k=310/(470+248*D);c.save();c.filter='blur(5px)';poly([[VX,VY],[-200,VY],[-200,VY+1100*k]],'#fffbe6');c.restore();if(o.m==null)fade(.9,()=>{c.strokeStyle='#ffd95a';c.lineWidth=5;c.beginPath();c.moveTo(VX,VY);c.lineTo(-200,VY+1100*k);c.stroke()})}
+ if(D<60){const k=310/(470+248*D);c.save();c.filter='blur(5px)';poly([[VX,VY],[-200,VY],[-200,VY+1100*k]],'#fffbe6');c.restore();if(o.m==null)fade(.45,()=>{c.strokeStyle='#ffd95a';c.lineWidth=5;c.beginPath();c.moveTo(VX,VY);c.lineTo(-200,VY+1100*k);c.stroke()})}
  fir(128,798,.8);fir(232,764,.55);fir(330,742,.36);
  fade(.35,()=>{c.strokeStyle=WH;c.lineWidth=12;c.beginPath();c.moveTo(70,700);c.lineTo(190,520);c.moveTo(100,760);c.lineTo(220,580);c.moveTo(290,760);c.lineTo(350,660);c.stroke()});c.restore();
  // わく: ガラス2枚・まん中の柱・取っ手
@@ -60,10 +61,10 @@ function patch(m,sx){if(m<=0)return;m=Math.min(m,3.1);c.save();c.filter='blur(5p
  if(sx){const e=Math.max(0,m-.62);if(e>0)poly([[GX(.55,FC-.13),GV(FC-.13)],[GX(.55,FC+.05),GV(FC+.05)],[GX(.55+e,FC+.05),GV(FC+.05)],[GX(.55+e,FC-.13),GV(FC-.13)]],'rgba(120,80,60,.45)')}c.restore()}
 // 人を別の紙にかいて、日の当たる所（下）と かげの所（上）をぬり分ける。ly: ふちの高さ（画面の y）、k: 1mのpx（画面）
 function person(draw,ly,cx,k,wh=0){c.save();c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,W,H);c.restore();draw();oc.globalCompositeOperation='copy';oc.drawImage(c.canvas,0,0);oc.globalCompositeOperation='source-atop';
- const dim=`rgba(38,54,104,${DM*1.3})`,lit='rgba(255,236,150,.13)';if(ly==null)oc.fillStyle=dim;else{const a=.3,n=Math.hypot(1,a),dx=-a/n*40,dy=1/n*40,g=oc.createLinearGradient(cx-dx*.5,ly-dy*.5,cx+dx*.5,ly+dy*.5);g.addColorStop(0,dim);g.addColorStop(.45,'rgba(255,214,70,.85)');g.addColorStop(1,lit);oc.fillStyle=g}oc.fillRect(0,0,W,H);if(wh>0){oc.fillStyle=`rgba(255,255,255,${wh})`;oc.fillRect(0,0,W,H)}oc.globalCompositeOperation='source-over'}
+ const dim=`rgba(38,54,104,${DM*1.3})`,lit='rgba(255,236,150,.13)';if(ly==null)oc.fillStyle=dim;else{const a=.3,n=Math.hypot(1,a),dx=-a/n*90,dy=1/n*90,g=oc.createLinearGradient(cx-dx*.5,ly-dy*.5,cx+dx*.5,ly+dy*.5);g.addColorStop(0,dim);g.addColorStop(.5,'rgba(255,226,130,.32)');g.addColorStop(1,lit);oc.fillStyle=g}oc.fillRect(0,0,W,H);if(wh>0){oc.fillStyle=`rgba(255,255,255,${wh})`;oc.fillRect(0,0,W,H)}oc.globalCompositeOperation='source-over'}
 const paste=()=>c.drawImage(OF,0,0),dimAll=()=>{c.fillStyle='rgba(38,54,104,'+DM+')';c.fillRect(0,0,W,H)},feet=(x,z)=>{c.fillStyle='rgba(40,25,20,.28)';c.beginPath();c.ellipse(x,FY+4,92,20,0,0,7);c.fill()};
 // 係は、窓とかぶらない右下に出す
-function clerkR(t,on,o){if(on>0)at(955,1195,.42*back(on),()=>c.drawImage(IM['l'+(o?'o':'n')],-350,-250-(o?14:0),700,600))}
+function clerkR(t,on,o,lo){if(on>0)at(lo?945:955,lo?1540:1195,.42*back(on),()=>c.drawImage(IM['l'+(o?'o':'n')],-350,-250-(o?14:0),700,600))}
 const mo=t=>TM.mouth[Math.floor(t*30)]>.045,who=(t,i)=>t>=S[i]&&t<E[i];
 // ---- 地球 ----
 const vn=(x,y,z)=>{const i=Math.floor(x),j=Math.floor(y),k=Math.floor(z),f=eio(x-i),g=eio(y-j),h=eio(z-k),q=(a,b,d)=>hash((i+a)*1.7+(j+b)*57.3+(k+d)*113.9);return mix(mix(mix(q(0,0,0),q(1,0,0),f),mix(q(0,1,0),q(1,1,0),f),g),mix(mix(q(0,0,1),q(1,0,1),f),mix(q(0,1,1),q(1,1,1),f),g),h)};
@@ -79,8 +80,8 @@ function earthC(x,y,r,w1,w2,w3){c.save();c.translate(x,y);let g=c.createRadialGr
  const[C,CJ]=cloud2();
  // 1回目: 下の半分を左から右へ。2回目: 上の半分を右から左へ（日本の上だけ ふき残す）
  const part=(y0,y1,u,dir)=>{if(u>=1)return;c.save();const q=-1.15*r+2.3*r*u;c.beginPath();if(dir>0){c.moveTo(u?q+r*.12:-2*r,y0*r);c.lineTo(2*r,y0*r);c.lineTo(2*r,y1*r);c.lineTo(u?q-r*.12:-2*r,y1*r)}else{c.moveTo(u?-q+r*.12:2*r,y0*r);c.lineTo(-2*r,y0*r);c.lineTo(-2*r,y1*r);c.lineTo(u?-q-r*.12:2*r,y1*r)}c.clip();c.drawImage(C,-r,-r,2*r,2*r);c.restore()};
- part(.02,1,w1,1);part(-1,.02,w2,-1);
- if(w3<1){const q=JX*r-SPOT*1.3*r+SPOT*2.6*r*w3;c.save();c.beginPath();c.rect(w3?q:-2*r,-2*r,4*r,4*r);c.clip();c.drawImage(CJ,-r,-r,2*r,2*r);c.restore()}
+ if(!w1)c.drawImage(C,-r,-r,2*r,2*r);else{part(.02,1,w1,1);part(-1,.023,w2,-1)}
+ if(w3<1){const q=JX*r-SPOT*1.3*r+SPOT*2.6*r*w3;c.save();c.beginPath();const X=y=>w3?q+.12*r*(JY*r-y)/(SPOT*r):-2*r;c.moveTo(X(-r),-r);c.lineTo(2*r,-r);c.lineTo(2*r,r);c.lineTo(X(r),r);c.closePath();c.clip();c.drawImage(CJ,-r,-r,2*r,2*r);c.restore()}
  c.restore();
  // ふいている はしの光
  const edge=(u,x0,x1,ya,yb)=>{if(u<=0||u>=1)return;c.save();c.beginPath();c.arc(0,0,r,0,7);c.clip();c.filter='blur(3px)';c.strokeStyle='#fff6b8';c.lineWidth=16;c.lineCap='round';const q=mix(x0,x1,u);c.beginPath();c.moveTo((q+.12)*r,ya*r);c.lineTo((q-.12)*r,yb*r);c.stroke();c.restore()};edge(w1,-1.15,1.15,.02,1);edge(w2,1.15,-1.15,-1,.02);edge(w3,JX-SPOT*1.3,JX+SPOT*1.3,JY-SPOT,JY+SPOT);
@@ -96,32 +97,34 @@ function inset(t,x,y,R,k){at(x,y,k,()=>{c.save();c.beginPath();c.arc(0,0,R,0,7);
 const X0=430; // はじめに立っている所
 // 手さぐり
 const grope=t=>({L:[-104+10*Math.sin(t*7),34+16*Math.cos(t*6)],eL:[-98,92],R:[104+10*Math.sin(t*7+1.6),30+16*Math.cos(t*6+1.9)],eR:[98,92]});
-function near(f,z,x,sway=0){cam(z,x,HY,CX+sway,700,f)}
+const CLY=760,CLOSE=t=>t<S[1]||t>=S[8]&&t<S[9]; // 顔の大写しの高さ。大写しの間は、字幕を頭の上へ出す
+sub=(f=>t=>{c.save();if(CLOSE(t))c.translate(0,-1010);f(t);c.restore()})(sub);
+function near(f,z,x,sway=0){cam(z,x,HY,CX+sway,CLY,f)}
 function main(t){DM=RT>=S[7]?.13:.05;
  if(RT<S[1]){ // 先に見せる場面: 顔の大写し
-  const k=pr(RT,0,TM.hi),sw=Math.sin(RT*19)*10*(RT<TM.hi-.1?1:0),o={L:[-80+9*Math.sin(RT*7),30+15*Math.cos(RT*6)],eL:[-84,98],R:[78+8*Math.sin(RT*7+1.6),28+15*Math.cos(RT*6+1.9)],eR:[78,98],fs:5*Math.sin(RT*5),g:{fog:1},mouth:RT<TM.hi&&(RT<.2||mo(RT))?'o':'grit',big:1,sw:.03*Math.sin(RT*6)};person(()=>near(()=>me(X0,YB,SC,o),1.9,X0,sw));near(()=>{home();},1.9,X0,sw);dimAll();paste();header();clerkR(RT,pr(RT,TM.hi-.05,TM.hi+.15),RT>=TM.hi&&mo(RT));return}
+  const k=pr(RT,0,TM.hi),sw=Math.sin(RT*19)*10*(RT<TM.hi-.1?1:0),o={L:[-80+9*Math.sin(RT*7),30+15*Math.cos(RT*6)],eL:[-84,98],R:[78+8*Math.sin(RT*7+1.6),28+15*Math.cos(RT*6+1.9)],eR:[78,98],fs:5*Math.sin(RT*5),g:{fog:1},mouth:RT<TM.hi&&(RT<.2||mo(RT))?'o':'grit',big:1,sw:.03*Math.sin(RT*6)};person(()=>near(()=>me(X0,YB,SC,o),1.9,X0,sw));near(()=>{home();},1.9,X0,sw);dimAll();paste();header();clerkR(RT,pr(RT,TM.hi-.05,TM.hi+.15),RT>=TM.hi&&mo(RT),1);return}
  if(t<S[5]){ // 苦情 → ふき取り → 見えるー！
-  const W0=TM.kyu,zi=eio(pr(t,S[3]+.1,S[3]+.7))*(1-eio(pr(t,S[4]-.12,S[4]+.12))),z=mix(1.18,2.15,zi),w=[eio(pr(t,W0+.15,W0+.45)),eio(pr(t,W0+.7,W0+1))],tk=talk(t,'client');
+  const W0=TM.kyu,zi=eio(pr(t,W0+.05,W0+.42))*(1-eio(pr(t,S[4]-.12,S[4]+.12))),z=mix(1.18,2.15,zi),w=[eio(pr(t,W0+.45,W0+.75)),eio(pr(t,W0+1,W0+1.3))],tk=talk(t,'client');
   let o,jy=0;if(t<S[2]+.1)o={L:[-118,-30+10*Math.sin(t*16)],eL:[-104,40],R:[72+4*Math.sin(t*16),-62],eR:[118,6],fs:0};
   else if(t<S[3]+.2){const u=back(pr(t,S[2]+.35,S[2]+.6))*(1-.0*t),g=grope(t),m2=(a,b)=>[mix(a[0],b[0],u),mix(a[1],b[1],u)];o={L:m2(g.L,[-150,-52+8*Math.sin(t*14)]),eL:m2(g.eL,[-104,14]),R:m2(g.R,[150,-52+8*Math.sin(t*14+1)]),eR:m2(g.eR,[104,14])};jy=-10*Math.abs(Math.sin(t*11))*u}
   else if(t<S[4])o={};
   else{const q=t-S[4];jy=-Math.max(0,Math.sin(Math.min(q,.9)/.45*Math.PI))*70;if(q>=.45&&q<.9)jy=-Math.abs(Math.sin(q/.45*Math.PI))*70;o={L:[-112,-96+8*Math.sin(t*15)],eL:[-96,-8],R:[112,-96+8*Math.sin(t*15+1)],eR:[96,-8],hop:jy<-4?1:0}}
   const see=w[1]>=1;o.g={fog:1,w};o.eye=see?'wide':'dot';o.mouth=tk?'o':t>=S[4]||see?'smile':t>=S[3]?'flat':'grit';o.big=1;
   const wy=mix(880,HY,zi),sy=mix(790,690,zi),C=f=>cam(z,X0+mix(40,0,zi),wy,CX,sy,f);person(()=>C(()=>me(X0,YB+jy,SC,o)));C(()=>{home();feet(X0)});dimAll();paste();
-  header();pop2(t,'キュッ',W0+.12,W0+.6,235,430,108);pop2(t,'キュッ',W0+.67,W0+1.2,855,430,108);if(t>=W0+1)for(const[x,y,d]of[[-85,-60,0],[150,-70,.1]])twinkle(CX+x,690+y,70,pr(t,W0+1+d,W0+1.5+d));
+  header();pop2(t,'キュッ',W0+.42,W0+.9,235,430,108);pop2(t,'キュッ',W0+.97,W0+1.5,855,430,108);if(t>=W0+1.3)for(const[x,y,d]of[[-85,-60,0],[150,-70,.1]])twinkle(CX+x,690+y,70,pr(t,W0+1.3+d,W0+1.8+d));
   clerkR(t,who(t,3)&&t<W0+.05?pr(t,S[3],S[3]+.15):0,mo(t));return}
  if(t<S[6]){ // 空の雲も同じ粒
-  const o={fs:13,eye:'dot',mouth:t>=TM.sora+.7?'smile':'flat',sw:.012*Math.sin(t*3)},C=f=>cam(1.02,X0,700,260,700,f);person(()=>C(()=>me(X0,YB,SC,o)));C(()=>{home();feet(X0)});dimAll();paste();header();inset(t,735,560,275,back(pr(t,S[5],S[5]+.25)));clerkR(t,pr(t,S[5],S[5]+.15),mo(t));return}
+  const o={fs:13,eye:'dot',mouth:t>=TM.sora+.7?'smile':'flat',sw:.012*Math.sin(t*3)},C=f=>cam(1.02,X0,700,260,700,f);person(()=>C(()=>me(X0,YB,SC,o)));C(()=>{home({bare:1});feet(X0)});dimAll();paste();header();inset(t,735,560,275,back(pr(t,S[5],S[5]+.25)));clerkR(t,pr(t,S[5],S[5]+.15),mo(t));return}
  if(t<S[7]){ // 地球
-  const A=TM.fuku;night();earthC(CX,690,mix(395,425,eio(pr(t,S[6],A+.3))),pr(t,A+.2,A+.75),pr(t,A+1,A+1.55),pr(t,A+1.9,A+2.22));header();
-  pop2(t,'キュッ',A+.2,A+.8,800,1080,128,{rot:.06});pop2(t,'キュッ',A+1,A+1.6,270,330,128);pop2(t,'キュッ',A+1.9,A+2.4,790,360,128,{rot:.06});
-  twinkle(CX+JX*425+70,690+JY*425-20,120,pr(t,A+2.25,A+2.85));twinkle(CX-210,690+190,80,pr(t,A+2.4,A+2.95));
+  const A=TM.fuku;night();earthC(CX,690,mix(395,425,eio(pr(t,S[6],A+.3))),pr(t,A+.2,A+.75),pr(t,A+1,A+1.55),eio(pr(t,A+2.05,A+3.15)));header();
+  pop2(t,'キュッ',A+.2,A+.8,800,1080,128,{rot:.06});pop2(t,'キュッ',A+1,A+1.6,270,330,128);pop2(t,'キューッ',A+2.1,S[7],790,360,128,{rot:.06});
+  twinkle(CX-210,690+190,80,pr(t,A+.8,A+1.35));twinkle(CX-190,500,80,pr(t,A+1.55,A+2.1));
   clerkR(t,who(t,6)&&t<A+.1?pr(t,S[6]+.3,S[6]+.45):0,mo(t));return}
  // 日なたが来る
- const T1=TM.hare+.7,HD=S[8]-.4,a=S[7]+.12,b=TM.hare0-.25,tr=trav(t,a,b,700,MX),q=pr(t,T1+.5,HD);
- const D=t<TM.hare?mix(45,7,Math.pow(pr(t,S[7]+.1,TM.hare),.45)):mix(7,0,pr(t,TM.hare,T1)),HT=y=>(FY-(YB+y*SC))/PM,mAt=y=>.5+HT(y)/TAN; // 体の高さ y に日が届く奥行き
+ const T1=TM.hare+.7,HD=S[8]-.4,a=S[7]+.75,b=TM.hare0-.2,tr=trav(t,a,b,700,MX),q=pr(t,T1+.5,HD);
+ const D=t<TM.hare?mix(45,7,Math.pow(pr(t,S[7]-.1,TM.hare),.6)):mix(7,0,pr(t,TM.hare,T1)),HT=y=>(FY-(YB+y*SC))/PM,mAt=y=>.5+HT(y)/TAN; // 体の高さ y に日が届く奥行き
  const mC=mAt(6),m=t<T1?0:t<T1+.5?.5*pr(t,T1,T1+.5):t<S[8]?mix(.5,mC,1-Math.pow(1-q,1.55)):mix(mC,3.1,eio(pr(t,S[8],S[8]+.5)));
- const hl=Math.max(0,(m-.5)*TAN)*PM,lyW=FY-hl,zi=eio(pr(t,T1+1.15,HD-.1)),z=mix(1,1.9,zi),wx=mix(CX,MX,zi),sy=700,wy=mix(700,HY,zi),C=f=>cam(z,wx,wy,CX,sy,f);
+ const hl=Math.max(0,(m-.5)*TAN)*PM,lyW=FY-hl,zi=eio(pr(t,T1+1.15,HD-.1)),z=mix(1,1.9,zi),wx=mix(CX,MX,zi),sy=mix(700,CLY,zi),wy=mix(700,HY,zi),C=f=>cam(z,wx,wy,CX,sy,f);
  const tn=S[8]+.2,wh=pr(t,S[8]+.5,S[8]+.8),sg=pr(t,TM.sg+.02,TM.sg+.14),un=pr(t,TM.sg+.05,TM.sg+.35);let o;const tk=talk(t,'client');
  if(t<b){o=null}
  else if(t<TM.hare+.22)o={fs:-16,eye:'wide',mouth:tk?'o':'smile',big:1,L:[-112,-96+8*Math.sin(t*15)],eL:[-98,-8],R:[112,-96+8*Math.sin(t*15+1)],eR:[98,-8]};
@@ -131,11 +134,11 @@ function main(t){DM=RT>=S[7]?.13:.05;
  else{const u=eio(pr(t,TM.sg+.03,TM.sg+.2));o={fs:0,eye:'dot',mouth:'flat',L:[mix(-52,-68,u),mix(-128,112,u)],eL:[mix(-122,-70,u),mix(-28,82,u)],R:[mix(106,68,u),mix(-20,112,u)],eR:[mix(104,70,u),82]}}
  if(o)o.g={dark:sg};
  person(()=>C(()=>{if(o)me(MX,YB,SC,o);else cust(tr.x,YB,SC,'ok',{wk:tr.wk,talk:false,shirt:COAT,on:fs=>{wear(fs,{wk:1});glasses(fs,{})}})}),m>.5?sy+(lyW-wy)*z:null,CX+(MX-wx)*z,PM*z,.16*wh*(1-un));
- C(()=>{home({cl:0,D:t<T1?D:0,m:t<T1?null:m});feet(o?MX:tr.x)});dimAll();C(()=>patch(m,o));
+ C(()=>{home({cl:0,sl:t<TM.hare?mix(.07,.30,(45-D)/38):t<T1?mix(.30,.38,(7-D)/7):.38+.2*pr(t,T1,T1+.5),D:t<T1?D:0,m:t<T1?null:m});feet(o?MX:tr.x)});dimAll();C(()=>patch(m,o));
  if(wh>0){c.fillStyle=`rgba(255,255,255,${wh*mix(.97,.35,un)})`;c.fillRect(0,0,W,H)}paste();header();
  if(t>=S[8]+.1&&t<S[8]+.55)at(770,410,back(pr(t,S[8]+.1,S[8]+.25)),()=>tx('ん？',0,0,120,WH,{f:DG}));
- pop2(t,'スチャッ',TM.sg+.02,TM.stamp,790,420,112);if(sg>=1)twinkle(CX+110,620,80,pr(t,TM.sg+.15,TM.sg+.6));
- clerkR(t,pr(t,TM.sg-.02,TM.sg+.12),mo(t))}
-play(main,()=>[[S[3]-.2,S[3]],[TM.kyu+.1,S[4]],[S[6],S[6]+.45],[TM.fuku+.15,TM.hare0],[TM.hare+.4,TM.mabu]]);
+ pop2(t,'スチャッ',TM.sg+.02,TM.stamp,790,420,112);if(sg>=1)twinkle(CX+110,680,80,pr(t,TM.sg+.15,TM.sg+.6));
+ clerkR(t,pr(t,TM.sg-.02,TM.sg+.12),mo(t),1)}
+play(main,()=>[[S[3]-.2,S[3]],[TM.kyu+.04,S[4]],[S[6],S[6]+.45],[TM.fuku+.15,TM.hare0],[TM.hare+.4,TM.mabu]]);
 // 題名の画面は、言い終わる少し前に部屋へもどす。最後は、レンズが黒くなるのを見せてからハンコ
 {const r0=window.render;window.render=t=>{RT=t;const own=t>=TM.beat1-.45&&t<S[2]||t>=S[9]&&t<TM.stamp-.12;if(!own)return r0(t);c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;main(t);sub(t)}}
