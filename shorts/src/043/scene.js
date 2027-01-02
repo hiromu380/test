@@ -104,14 +104,14 @@ function main(t){DM=RT>=S[7]?.13:.05;
  if(RT<S[1]){ // 先に見せる場面: 顔の大写し
   const k=pr(RT,0,TM.hi),sw=Math.sin(RT*19)*10*(RT<TM.hi-.1?1:0),o={L:[-80+9*Math.sin(RT*7),30+15*Math.cos(RT*6)],eL:[-84,98],R:[78+8*Math.sin(RT*7+1.6),28+15*Math.cos(RT*6+1.9)],eR:[78,98],fs:5*Math.sin(RT*5),g:{fog:1},mouth:RT<TM.hi&&(RT<.2||mo(RT))?'o':'grit',big:1,sw:.03*Math.sin(RT*6)};person(()=>near(()=>me(X0,YB,SC,o),1.9,X0,sw));near(()=>{home();},1.9,X0,sw);dimAll();paste();header();clerkR(RT,pr(RT,TM.hi-.05,TM.hi+.15),RT>=TM.hi&&mo(RT),1);return}
  if(t<S[5]){ // 苦情 → ふき取り → 見えるー！
-  const W0=TM.kyu,zi=eio(pr(t,W0+.05,W0+.42))*(1-eio(pr(t,S[4]-.12,S[4]+.12))),z=mix(1.18,2.15,zi),w=[eio(pr(t,W0+.45,W0+.75)),eio(pr(t,W0+1,W0+1.3))],tk=talk(t,'client');
+  const W0=TM.kyu,zi=eio(pr(t,W0+.05,W0+.42))*(1-eio(pr(t,S[4]-.3,S[4]-.05))),z=mix(1.18,2.15,zi),w=[eio(pr(t,W0+.45,W0+.75)),eio(pr(t,W0+1,W0+1.3))],tk=talk(t,'client');
   let o,jy=0;if(t<S[2]+.1)o={L:[-118,-30+10*Math.sin(t*16)],eL:[-104,40],R:[72+4*Math.sin(t*16),-62],eR:[118,6],fs:0};
   else if(t<S[3]+.2){const u=back(pr(t,S[2]+.35,S[2]+.6))*(1-.0*t),g=grope(t),m2=(a,b)=>[mix(a[0],b[0],u),mix(a[1],b[1],u)];o={L:m2(g.L,[-150,-52+8*Math.sin(t*14)]),eL:m2(g.eL,[-104,14]),R:m2(g.R,[150,-52+8*Math.sin(t*14+1)]),eR:m2(g.eR,[104,14])};jy=-10*Math.abs(Math.sin(t*11))*u}
   else if(t<S[4])o={};
   else{const q=t-S[4];jy=-Math.max(0,Math.sin(Math.min(q,.9)/.45*Math.PI))*70;if(q>=.45&&q<.9)jy=-Math.abs(Math.sin(q/.45*Math.PI))*70;o={L:[-112,-96+8*Math.sin(t*15)],eL:[-96,-8],R:[112,-96+8*Math.sin(t*15+1)],eR:[96,-8],hop:jy<-4?1:0}}
   const see=w[1]>=1;o.g={fog:1,w};o.eye=see?'wide':'dot';o.mouth=tk?'o':t>=S[4]||see?'smile':t>=S[3]?'flat':'grit';o.big=1;
   const wy=mix(880,HY,zi),sy=mix(790,690,zi),C=f=>cam(z,X0+mix(40,0,zi),wy,CX,sy,f);person(()=>C(()=>me(X0,YB+jy,SC,o)));C(()=>{home();feet(X0)});dimAll();paste();
-  header();pop2(t,'キュッ',W0+.42,W0+.9,235,430,108);pop2(t,'キュッ',W0+.97,W0+1.5,855,430,108);if(t>=W0+1.3)for(const[x,y,d]of[[-85,-60,0],[150,-70,.1]])twinkle(CX+x,690+y,70,pr(t,W0+1.3+d,W0+1.8+d));
+  header();pop2(t,'キュッ',W0+.42,W0+.9,235,430,108);pop2(t,'キュッ',W0+.97,W0+1.5,872,418,104);if(t>=W0+1.25)for(const[x,y,d]of[[-85,-60,0],[150,-70,.05]])twinkle(CX+x,690+y,70,pr(t,W0+1.25+d,W0+1.54+d));
   clerkR(t,who(t,3)&&t<W0+.05?pr(t,S[3],S[3]+.15):0,mo(t));return}
  if(t<S[6]){ // 空の雲も同じ粒
   const o={fs:13,eye:'dot',mouth:t>=TM.sora+.7?'smile':'flat',sw:.012*Math.sin(t*3)},C=f=>cam(1.02,X0,700,260,700,f);person(()=>C(()=>me(X0,YB,SC,o)));C(()=>{home({bare:1});feet(X0)});dimAll();paste();header();inset(t,735,560,275,back(pr(t,S[5],S[5]+.25)));clerkR(t,pr(t,S[5],S[5]+.15),mo(t));return}
@@ -121,7 +121,7 @@ function main(t){DM=RT>=S[7]?.13:.05;
   twinkle(CX-210,690+190,80,pr(t,A+.8,A+1.35));twinkle(CX-190,500,80,pr(t,A+1.55,A+2.1));
   clerkR(t,who(t,6)&&t<A+.1?pr(t,S[6]+.3,S[6]+.45):0,mo(t));return}
  // 日なたが来る
- const T1=TM.hare+.7,HD=S[8]-.4,a=S[7]+.75,b=TM.hare0-.2,tr=trav(t,a,b,700,MX),q=pr(t,T1+.5,HD);
+ const T1=TM.hare+.7,HD=S[8]-.4,a=S[7]+.75,b=TM.hare0-.2,tr=trav(t,a,b,600,MX),q=pr(t,T1+.5,HD);
  const D=t<TM.hare?mix(45,7,Math.pow(pr(t,S[7]-.1,TM.hare),.6)):mix(7,0,pr(t,TM.hare,T1)),HT=y=>(FY-(YB+y*SC))/PM,mAt=y=>.5+HT(y)/TAN; // 体の高さ y に日が届く奥行き
  const mC=mAt(6),m=t<T1?0:t<T1+.5?.5*pr(t,T1,T1+.5):t<S[8]?mix(.5,mC,1-Math.pow(1-q,1.55)):mix(mC,3.1,eio(pr(t,S[8],S[8]+.5)));
  const hl=Math.max(0,(m-.5)*TAN)*PM,lyW=FY-hl,zi=eio(pr(t,T1+1.15,HD-.1)),z=mix(1,1.9,zi),wx=mix(CX,MX,zi),sy=mix(700,CLY,zi),wy=mix(700,HY,zi),C=f=>cam(z,wx,wy,CX,sy,f);
@@ -131,10 +131,11 @@ function main(t){DM=RT>=S[7]?.13:.05;
  else if(t<tn){const u=eio(pr(t,TM.hare+.22,TM.hare+.5)),p=(a,b)=>[mix(a[0],b[0],u),mix(a[1],b[1],u)];o={fs:mix(-16,13,u),eye:'happy',mouth:'smile',L:p([-112,-96],[-56,-52]),eL:p([-98,-8],[-112,14]),R:p([112,-96],[76,-50]),eR:p([98,-8],[112,18]),sw:.045*Math.sin((t-TM.hare)*5)*u}}
  else if(t<S[8]+.55){const u=eio(pr(t,tn,tn+.22));o={fs:mix(13,-14,u),eye:'wide',mouth:'flat',L:[-76,-50],eL:[-112,18],R:[60,-50],eR:[112,18]}}
  else if(t<TM.sg){const r=Math.sin(t*17)*5;o={fs:-5+4*Math.sin(t*5),eye:'shut',mouth:tk?'o':'grit',big:1,L:[-52,-128+r],eL:[-122,-28],R:[106+r,-20],eR:[104,70],sw:.03*Math.sin(t*6)}}
- else{const u=eio(pr(t,TM.sg+.03,TM.sg+.2));o={fs:0,eye:'dot',mouth:'flat',L:[mix(-52,-68,u),mix(-128,112,u)],eL:[mix(-122,-70,u),mix(-28,82,u)],R:[mix(106,68,u),mix(-20,112,u)],eR:[mix(104,70,u),82]}}
+ else{const u=eio(pr(t,TM.sg+.03,TM.sg+.28)),lu=1-(1-u)**3,arm=(x,a,b,p,q)=>{const e=[x+mix(a[1],b[1],lu)*Math.cos(mix(a[0],b[0],u)),48+mix(a[1],b[1],lu)*Math.sin(mix(a[0],b[0],u))],f=mix(p[0],q[0],u),l=mix(p[1],q[1],lu);return[e,[e[0]+l*Math.cos(f),e[1]+l*Math.sin(f)]]}; // 腕は、肩とひじの角度で回して下ろす（とちゅうで ちぢまない）
+  const[eL,L]=arm(-47,[3.93,107],[2.17,46],[5.32,122],[1.50,36]),[eR,R]=arm(47,[.37,61],[.97,46],[-1.55,90],[1.64,36]);o={fs:0,eye:'dot',mouth:'flat',L,eL,R,eR}}
  if(o)o.g={dark:sg};
  person(()=>C(()=>{if(o)me(MX,YB,SC,o);else cust(tr.x,YB,SC,'ok',{wk:tr.wk,talk:false,shirt:COAT,on:fs=>{wear(fs,{wk:1});glasses(fs,{})}})}),m>.5?sy+(lyW-wy)*z:null,CX+(MX-wx)*z,PM*z,.16*wh*(1-un));
- C(()=>{home({cl:0,sl:t<TM.hare?mix(.07,.30,(45-D)/38):t<T1?mix(.30,.38,(7-D)/7):.38+.2*pr(t,T1,T1+.5),D:t<T1?D:0,m:t<T1?null:m});feet(o?MX:tr.x)});dimAll();C(()=>patch(m,o));
+ C(()=>{home({cl:0,sl:t<TM.hare?mix(.07,.30,(45-D)/38):t<T1?mix(.30,.325,(7-D)/7):.325+.105*pr(m,0,mAt(70)),D:t<T1?D:0,m:t<T1?null:m});feet(o?MX:tr.x)});dimAll();C(()=>patch(m,o));
  if(wh>0){c.fillStyle=`rgba(255,255,255,${wh*mix(.97,.35,un)})`;c.fillRect(0,0,W,H)}paste();header();
  if(t>=S[8]+.1&&t<S[8]+.55)at(770,410,back(pr(t,S[8]+.1,S[8]+.25)),()=>tx('ん？',0,0,120,WH,{f:DG}));
  pop2(t,'スチャッ',TM.sg+.02,TM.stamp,790,420,112);if(sg>=1)twinkle(CX+110,680,80,pr(t,TM.sg+.15,TM.sg+.6));
